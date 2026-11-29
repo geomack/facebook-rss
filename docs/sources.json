@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-11-29T03:05:42+00:00",
-  "run_id": "46218719626",
+  "built_at": "2026-11-29T13:29:49+00:00",
+  "run_id": "46267662500",
   "sources": [
     {
       "feed": "facebook",
@@ -23,18 +23,18 @@
       "source": "https://www.facebook.com/peter.chernyshov",
       "enabled": true,
       "checked": true,
-      "found": 4,
+      "found": 3,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 22,
+      "in_feed": 23,
       "latest": {
-        "url": "https://www.facebook.com/reel/40180174781628863",
-        "date": "2026-11-27T19:30:53+00:00",
-        "title": "Кого б ви найняли керувати університетом?"
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0heJhDxsGiiczjdVX263Cp42ghnGj7PxSz8AkjuDneJXdMErioDb3maJowBFnE4Csl",
+        "date": "2026-11-29T13:29:49+00:00",
+        "title": "Як диванний експерт із геоекономіки заявляю: забудьте про нафту, ставки ФРС і вибори — світом…"
       },
       "error": null
     },
@@ -81,16 +81,16 @@
       "source": "murex77",
       "enabled": true,
       "checked": true,
-      "found": 12,
+      "found": 14,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 7,
       "updated": 0,
-      "in_feed": 106,
+      "in_feed": 113,
       "latest": {
-        "url": "https://t.me/murex77/12512",
-        "date": "2026-11-28T05:55:35+00:00",
-        "title": "Ну что - есть в канале органисты или любители органной музыки?"
+        "url": "https://t.me/murex77/12519",
+        "date": "2026-11-29T08:17:33+00:00",
+        "title": "Последний раз слушал альбом целиком ещё когда на Горбушке CD покупал."
       },
       "error": null
     }
