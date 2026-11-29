@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-11-29T13:29:49+00:00",
-  "run_id": "46267662500",
+  "built_at": "2026-11-29T21:48:58+00:00",
+  "run_id": "46314137504",
   "sources": [
     {
       "feed": "facebook",
@@ -23,12 +23,13 @@
       "source": "https://www.facebook.com/peter.chernyshov",
       "enabled": true,
       "checked": true,
-      "found": 3,
-      "selected": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 23,
       "latest": {
@@ -36,7 +37,7 @@
         "date": "2026-11-29T13:29:49+00:00",
         "title": "Як диванний експерт із геоекономіки заявляю: забудьте про нафту, ставки ФРС і вибори — світом…"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -81,16 +82,16 @@
       "source": "murex77",
       "enabled": true,
       "checked": true,
-      "found": 14,
+      "found": 13,
       "selected": 12,
       "access_attempts": [],
-      "new": 7,
+      "new": 1,
       "updated": 0,
-      "in_feed": 113,
+      "in_feed": 114,
       "latest": {
-        "url": "https://t.me/murex77/12519",
-        "date": "2026-11-29T08:17:33+00:00",
-        "title": "Последний раз слушал альбом целиком ещё когда на Горбушке CD покупал."
+        "url": "https://t.me/murex77/12521",
+        "date": "2026-11-29T16:02:50+00:00",
+        "title": "Мне стало интересно, что же там такого было на выставке, что так вывело из себя Никиту Сергеевича."
       },
       "error": null
     }
