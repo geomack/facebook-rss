@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-11-30T03:30:32+00:00",
-  "run_id": "46347400654",
+  "built_at": "2026-11-30T15:39:28+00:00",
+  "run_id": "46452638190",
   "sources": [
     {
       "feed": "facebook",
@@ -30,11 +30,11 @@
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 24,
+      "in_feed": 25,
       "latest": {
-        "url": "https://www.facebook.com/reel/3816425175172887",
-        "date": "2026-11-30T03:30:32+00:00",
-        "title": "Що університет зробив зі своєю автономією?"
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02KMNEAbJQARjn2JF7imqN9VrsrxpEfu3p7DyF6JK1XM9UadJUDGCAvroBKKvS2zvQl",
+        "date": "2026-11-30T15:39:28+00:00",
+        "title": "30 листопада – два дні народження, один з яких для мене набагато важливіший."
       },
       "error": null
     },
@@ -65,13 +65,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 66,
+      "in_feed": 67,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/598",
-        "date": "2026-11-27T12:41:07+00:00",
-        "title": "З'явився традиційний рейтинг довіри до польських політиків від IBRiS для видання Onet."
+        "url": "https://t.me/prykhodkopolska/599",
+        "date": "2026-11-30T07:13:28+00:00",
+        "title": "Щодо самопідпалу молодого українця в центрі Варшави."
       },
       "error": null
     },
@@ -84,13 +84,13 @@
       "found": 13,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 6,
       "updated": 0,
-      "in_feed": 114,
+      "in_feed": 120,
       "latest": {
-        "url": "https://t.me/murex77/12521",
-        "date": "2026-11-29T16:02:50+00:00",
-        "title": "Мне стало интересно, что же там такого было на выставке, что так вывело из себя Никиту Сергеевича."
+        "url": "https://t.me/murex77/12534",
+        "date": "2026-11-30T04:07:29+00:00",
+        "title": "Даже не знаю какую перекличку проводить."
       },
       "error": null
     }
