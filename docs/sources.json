@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-11-30T15:39:28+00:00",
-  "run_id": "46452638190",
+  "built_at": "2026-12-01T06:59:15+00:00",
+  "run_id": "46594589787",
   "sources": [
     {
       "feed": "facebook",
@@ -23,7 +23,7 @@
       "source": "https://www.facebook.com/peter.chernyshov",
       "enabled": true,
       "checked": true,
-      "found": 4,
+      "found": 5,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
@@ -32,8 +32,8 @@
       "updated": 0,
       "in_feed": 25,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02KMNEAbJQARjn2JF7imqN9VrsrxpEfu3p7DyF6JK1XM9UadJUDGCAvroBKKvS2zvQl",
-        "date": "2026-11-30T15:39:28+00:00",
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0Foj3FRg3K7Kb2zpCFocAudmTutLMRmtkSyfKwgGieYcPUqnmtZE5zR2949VFEymQl",
+        "date": "2026-12-01T06:59:15+00:00",
         "title": "30 листопада – два дні народження, один з яких для мене набагато важливіший."
       },
       "error": null
@@ -65,7 +65,7 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 67,
       "latest": {
@@ -81,16 +81,16 @@
       "source": "murex77",
       "enabled": true,
       "checked": true,
-      "found": 13,
+      "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 6,
+      "new": 11,
       "updated": 0,
-      "in_feed": 120,
+      "in_feed": 131,
       "latest": {
-        "url": "https://t.me/murex77/12534",
-        "date": "2026-11-30T04:07:29+00:00",
-        "title": "Даже не знаю какую перекличку проводить."
+        "url": "https://t.me/murex77/12547",
+        "date": "2026-12-01T04:34:26+00:00",
+        "title": "Дорогие математики, расскажите где учились, по какой теме защищались, работаете ли по профессии."
       },
       "error": null
     }
