@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-01T06:59:15+00:00",
-  "run_id": "46594589787",
+  "built_at": "2026-12-02T05:53:29+00:00",
+  "run_id": "46820316657",
   "sources": [
     {
       "feed": "facebook",
@@ -32,8 +32,8 @@
       "updated": 0,
       "in_feed": 25,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0Foj3FRg3K7Kb2zpCFocAudmTutLMRmtkSyfKwgGieYcPUqnmtZE5zR2949VFEymQl",
-        "date": "2026-12-01T06:59:15+00:00",
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02KBDDsT2fLsmjZizx6HZ6mTQD4Y7otxpTHNV4SMfk618CA8WQwehBJc2tu73rgdhXl",
+        "date": "2026-12-02T05:53:29+00:00",
         "title": "30 листопада – два дні народження, один з яких для мене набагато важливіший."
       },
       "error": null
@@ -65,13 +65,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 67,
+      "in_feed": 68,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/599",
-        "date": "2026-11-30T07:13:28+00:00",
-        "title": "Щодо самопідпалу молодого українця в центрі Варшави."
+        "url": "https://t.me/prykhodkopolska/600",
+        "date": "2026-12-01T13:35:07+00:00",
+        "title": "🇵🇱 Польща представила власну «Теорію перемоги»."
       },
       "error": null
     },
@@ -84,13 +84,13 @@
       "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 11,
+      "new": 10,
       "updated": 0,
-      "in_feed": 131,
+      "in_feed": 141,
       "latest": {
-        "url": "https://t.me/murex77/12547",
-        "date": "2026-12-01T04:34:26+00:00",
-        "title": "Дорогие математики, расскажите где учились, по какой теме защищались, работаете ли по профессии."
+        "url": "https://t.me/murex77/12557",
+        "date": "2026-12-02T04:11:22+00:00",
+        "title": "Дорогие басисты, станьте фронтменами (и фронтвуменами) в комментах, чтобы (ага!) быть объятыми…"
       },
       "error": null
     }
