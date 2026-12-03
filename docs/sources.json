@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-02T05:53:29+00:00",
-  "run_id": "46820316657",
+  "built_at": "2026-12-03T07:42:05+00:00",
+  "run_id": "47059927579",
   "sources": [
     {
       "feed": "facebook",
@@ -23,18 +23,18 @@
       "source": "https://www.facebook.com/peter.chernyshov",
       "enabled": true,
       "checked": true,
-      "found": 5,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 25,
+      "in_feed": 26,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02KBDDsT2fLsmjZizx6HZ6mTQD4Y7otxpTHNV4SMfk618CA8WQwehBJc2tu73rgdhXl",
-        "date": "2026-12-02T05:53:29+00:00",
-        "title": "30 листопада – два дні народження, один з яких для мене набагато важливіший."
+        "url": "https://www.facebook.com/reel/1854689365842970",
+        "date": "2026-12-03T07:42:05+00:00",
+        "title": "Заради якої пари ви б поїхали в університет, якщо теорію можна вивчити вдома?"
       },
       "error": null
     },
@@ -65,13 +65,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 2,
       "updated": 0,
-      "in_feed": 68,
+      "in_feed": 70,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/600",
-        "date": "2026-12-01T13:35:07+00:00",
-        "title": "🇵🇱 Польща представила власну «Теорію перемоги»."
+        "url": "https://t.me/prykhodkopolska/602",
+        "date": "2026-12-02T15:15:53+00:00",
+        "title": "Дональд Туск провів розмову з Володимиром Зеленським."
       },
       "error": null
     },
@@ -81,16 +81,16 @@
       "source": "murex77",
       "enabled": true,
       "checked": true,
-      "found": 18,
+      "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 10,
-      "updated": 0,
-      "in_feed": 141,
+      "new": 7,
+      "updated": 2,
+      "in_feed": 148,
       "latest": {
-        "url": "https://t.me/murex77/12557",
-        "date": "2026-12-02T04:11:22+00:00",
-        "title": "Дорогие басисты, станьте фронтменами (и фронтвуменами) в комментах, чтобы (ага!) быть объятыми…"
+        "url": "https://t.me/murex77/12564",
+        "date": "2026-12-03T04:08:22+00:00",
+        "title": "(Что хотят парни по мнению девушек"
       },
       "error": null
     }
