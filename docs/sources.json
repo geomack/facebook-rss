@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-04T06:52:53+00:00",
-  "run_id": "47284603974",
+  "built_at": "2026-12-04T17:05:55+00:00",
+  "run_id": "47383058932",
   "sources": [
     {
       "feed": "facebook",
@@ -30,11 +30,11 @@
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 27,
+      "in_feed": 28,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0u844r5D6wY4KrxRVjpWAziCgCtdRZJpE14CTgYX7Vc8fxpJRNMbAk1RVRq1Sov7Pl",
-        "date": "2026-12-04T06:52:53+00:00",
-        "title": "51-й штат Америки, «напіввагітний» Китай і пастка алгоритмів: як три світові гіганти врізалися в…"
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02hPTMjpoTucuC65NuKDoARy4JuGs8EoL2DDxX9cSQtZjYQdfWy9qBMatkGRJNzJJ5l",
+        "date": "2026-12-04T17:05:55+00:00",
+        "title": "Університет купив стенд."
       },
       "error": null
     },
@@ -65,7 +65,7 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 71,
       "latest": {
@@ -84,8 +84,8 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 9,
-      "updated": 0,
+      "new": 0,
+      "updated": 1,
       "in_feed": 157,
       "latest": {
         "url": "https://t.me/murex77/12573",
