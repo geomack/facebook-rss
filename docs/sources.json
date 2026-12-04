@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-03T07:42:05+00:00",
-  "run_id": "47059927579",
+  "built_at": "2026-12-04T06:52:53+00:00",
+  "run_id": "47284603974",
   "sources": [
     {
       "feed": "facebook",
@@ -30,11 +30,11 @@
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 26,
+      "in_feed": 27,
       "latest": {
-        "url": "https://www.facebook.com/reel/1854689365842970",
-        "date": "2026-12-03T07:42:05+00:00",
-        "title": "Заради якої пари ви б поїхали в університет, якщо теорію можна вивчити вдома?"
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0u844r5D6wY4KrxRVjpWAziCgCtdRZJpE14CTgYX7Vc8fxpJRNMbAk1RVRq1Sov7Pl",
+        "date": "2026-12-04T06:52:53+00:00",
+        "title": "51-й штат Америки, «напіввагітний» Китай і пастка алгоритмів: як три світові гіганти врізалися в…"
       },
       "error": null
     },
@@ -65,13 +65,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 2,
+      "new": 1,
       "updated": 0,
-      "in_feed": 70,
+      "in_feed": 71,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/602",
-        "date": "2026-12-02T15:15:53+00:00",
-        "title": "Дональд Туск провів розмову з Володимиром Зеленським."
+        "url": "https://t.me/prykhodkopolska/603",
+        "date": "2026-12-03T11:14:48+00:00",
+        "title": "У Варшаві вчора відбулася цікава зустріч."
       },
       "error": null
     },
@@ -84,13 +84,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 7,
-      "updated": 2,
-      "in_feed": 148,
+      "new": 9,
+      "updated": 0,
+      "in_feed": 157,
       "latest": {
-        "url": "https://t.me/murex77/12564",
-        "date": "2026-12-03T04:08:22+00:00",
-        "title": "(Что хотят парни по мнению девушек"
+        "url": "https://t.me/murex77/12573",
+        "date": "2026-12-04T06:21:05+00:00",
+        "title": "От канала отписалось три подписчика."
       },
       "error": null
     }
