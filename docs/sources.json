@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-05T10:52:33+00:00",
-  "run_id": "47511502766",
+  "built_at": "2026-12-05T20:38:58+00:00",
+  "run_id": "47566547095",
   "sources": [
     {
       "feed": "facebook",
@@ -28,7 +28,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 28,
       "latest": {
@@ -84,13 +84,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 8,
+      "new": 1,
       "updated": 0,
-      "in_feed": 165,
+      "in_feed": 166,
       "latest": {
-        "url": "https://t.me/murex77/12581",
-        "date": "2026-12-05T06:17:13+00:00",
-        "title": "Немного вязкого джаза для промёрзшей, серой, облачной субботы."
+        "url": "https://t.me/murex77/12582",
+        "date": "2026-12-05T16:02:01+00:00",
+        "title": "Заряжал пост поздно ночью, пришлось пойти съесть котлету."
       },
       "error": null
     }
