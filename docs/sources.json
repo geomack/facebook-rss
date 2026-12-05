@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-05T01:02:47+00:00",
-  "run_id": "47458613955",
+  "built_at": "2026-12-05T10:52:33+00:00",
+  "run_id": "47511502766",
   "sources": [
     {
       "feed": "facebook",
@@ -28,12 +28,12 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
       "in_feed": 28,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02hPTMjpoTucuC65NuKDoARy4JuGs8EoL2DDxX9cSQtZjYQdfWy9qBMatkGRJNzJJ5l",
-        "date": "2026-12-04T17:05:55+00:00",
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0dqpApfB74WhvgCkZKMEapFRdbur61jgJC4yMKCQNLDTWQapHwTrjge1GJmp9thPYl",
+        "date": "2026-12-05T10:52:33+00:00",
         "title": "Університет купив стенд."
       },
       "error": null
@@ -84,13 +84,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 8,
       "updated": 0,
-      "in_feed": 157,
+      "in_feed": 165,
       "latest": {
-        "url": "https://t.me/murex77/12573",
-        "date": "2026-12-04T06:21:05+00:00",
-        "title": "От канала отписалось три подписчика."
+        "url": "https://t.me/murex77/12581",
+        "date": "2026-12-05T06:17:13+00:00",
+        "title": "Немного вязкого джаза для промёрзшей, серой, облачной субботы."
       },
       "error": null
     }
