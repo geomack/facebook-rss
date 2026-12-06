@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-05T20:38:58+00:00",
-  "run_id": "47566547095",
+  "built_at": "2026-12-06T03:19:04+00:00",
+  "run_id": "47602551318",
   "sources": [
     {
       "feed": "facebook",
@@ -28,12 +28,12 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
       "in_feed": 28,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0dqpApfB74WhvgCkZKMEapFRdbur61jgJC4yMKCQNLDTWQapHwTrjge1GJmp9thPYl",
-        "date": "2026-12-05T10:52:33+00:00",
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02hhFt1L6vurxo5s5ReaJreTUCTHvx41SZbgiFmXAqHxZhiASh76wXhBJiL4mKJkSWl",
+        "date": "2026-12-06T03:19:04+00:00",
         "title": "Університет купив стенд."
       },
       "error": null
@@ -84,7 +84,7 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 166,
       "latest": {
