@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-07T15:36:49+00:00",
-  "run_id": "47856007845",
+  "built_at": "2026-12-08T05:07:55+00:00",
+  "run_id": "47991696493",
   "sources": [
     {
       "feed": "facebook",
@@ -23,7 +23,7 @@
       "source": "https://www.facebook.com/peter.chernyshov",
       "enabled": true,
       "checked": true,
-      "found": 3,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
@@ -32,8 +32,8 @@
       "updated": 0,
       "in_feed": 29,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid023eZLVTZv7gMvkYnhEUNBgBEjBYBAqr6DKsA6phg5iQQtaszWAEqdLjRAk87vzEGfl",
-        "date": "2026-12-07T15:36:49+00:00",
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid03723X7UvY9MAhy9X19u6vr1ecsvm4UejSZkpryq9mpatQesX3NMUNWH2WgSnXa4knl",
+        "date": "2026-12-08T05:07:55+00:00",
         "title": "Ювілейний Weekly WIRL №100!"
       },
       "error": null
@@ -81,16 +81,16 @@
       "source": "murex77",
       "enabled": true,
       "checked": true,
-      "found": 20,
+      "found": 13,
       "selected": 12,
       "access_attempts": [],
       "new": 7,
       "updated": 0,
-      "in_feed": 180,
+      "in_feed": 187,
       "latest": {
-        "url": "https://t.me/murex77/12596",
-        "date": "2026-12-07T04:08:33+00:00",
-        "title": "Заставшие СССР могут поделиться своими детскими (и не очень) воспоминаниями."
+        "url": "https://t.me/murex77/12610",
+        "date": "2026-12-08T04:07:36+00:00",
+        "title": "Дорогие художники, с нетерпением ждём вас в комментариях."
       },
       "error": null
     }
