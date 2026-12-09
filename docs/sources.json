@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-09T04:51:41+00:00",
-  "run_id": "48231537516",
+  "built_at": "2026-12-09T21:16:22+00:00",
+  "run_id": "48407046103",
   "sources": [
     {
       "feed": "facebook",
@@ -28,12 +28,12 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
       "in_feed": 30,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid025zXSxFVXcab9w5a95qhYRWxHkJC4btrebcwwcK4V7kNJ9UAodBbDuznHGgcUio6Kl",
-        "date": "2026-12-08T18:41:41+00:00",
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0xvjUSHxwaSQXf75LRUxMksvFYtPwLjM4utr6UaSarQ1d7Vz96eoepRs7GuGAxarl",
+        "date": "2026-12-09T21:16:22+00:00",
         "title": "Падіння BITCOIN в 3 рази: чи настав кінець ери крипти?"
       },
       "error": null
@@ -65,13 +65,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 2,
       "updated": 0,
-      "in_feed": 72,
+      "in_feed": 74,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/604",
-        "date": "2026-12-08T17:38:50+00:00",
-        "title": "🇵🇱🇨🇳 Прем'єр Польщі Дональд Туск перебуває з офіційним візитом у Китаї."
+        "url": "https://t.me/prykhodkopolska/606",
+        "date": "2026-12-09T15:02:40+00:00",
+        "title": "На узбережжі Балтійського моря в Польщі знайшли уламки безпілотника."
       },
       "error": null
     },
@@ -84,8 +84,8 @@
       "found": 17,
       "selected": 12,
       "access_attempts": [],
-      "new": 10,
-      "updated": 0,
+      "new": 0,
+      "updated": 2,
       "in_feed": 197,
       "latest": {
         "url": "https://t.me/murex77/12620",
