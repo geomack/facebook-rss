@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-10T10:29:46+00:00",
-  "run_id": "48525427202",
+  "built_at": "2026-12-11T05:58:17+00:00",
+  "run_id": "48724497221",
   "sources": [
     {
       "feed": "facebook",
@@ -23,12 +23,12 @@
       "source": "https://www.facebook.com/peter.chernyshov",
       "enabled": true,
       "checked": true,
-      "found": 4,
-      "selected": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "no_articles"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 30,
       "latest": {
@@ -47,14 +47,13 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "no_articles"
       ],
       "new": 0,
       "updated": 0,
       "in_feed": 0,
       "latest": null,
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "telegram",
@@ -65,13 +64,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 2,
       "updated": 0,
-      "in_feed": 75,
+      "in_feed": 77,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/607",
-        "date": "2026-12-10T08:32:27+00:00",
-        "title": "На узбережжі Балтійського моря в Польщі знайшли уламки безпілотника."
+        "url": "https://t.me/prykhodkopolska/609",
+        "date": "2026-12-10T20:08:38+00:00",
+        "title": "🇵🇱🇨🇳 Прем'єр Польщі Дональд Туск перебуває з офіційним візитом у Китаї."
       },
       "error": null
     },
@@ -84,13 +83,13 @@
       "found": 15,
       "selected": 12,
       "access_attempts": [],
-      "new": 7,
+      "new": 5,
       "updated": 0,
-      "in_feed": 204,
+      "in_feed": 209,
       "latest": {
-        "url": "https://t.me/murex77/12632",
-        "date": "2026-12-10T04:08:27+00:00",
-        "title": "Так, ну что? Кто какие читы из Дума до сих пор наизусть помнит?"
+        "url": "https://t.me/murex77/12637",
+        "date": "2026-12-11T04:06:39+00:00",
+        "title": "Как-то у меня закончились мемы по теме."
       },
       "error": null
     }
