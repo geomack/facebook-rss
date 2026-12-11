@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-11T05:58:17+00:00",
-  "run_id": "48724497221",
+  "built_at": "2026-12-11T23:41:21+00:00",
+  "run_id": "48899802308",
   "sources": [
     {
       "feed": "facebook",
@@ -23,17 +23,17 @@
       "source": "https://www.facebook.com/peter.chernyshov",
       "enabled": true,
       "checked": true,
-      "found": 0,
-      "selected": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "no_articles"
+        "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
       "in_feed": 30,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid025pNSf7DnnyEjNtoZJLW73859X6YeBxQaNt3xnJEWfmMf7vEnCQUAoruV4zgnVkYCl",
-        "date": "2026-12-10T10:29:46+00:00",
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02GjFjwbRwoE7dY5BSdEdiMJwo8324zK6FYrcmvfkWWVmUxaxgvLGzTEJzowuqZY5l",
+        "date": "2026-12-11T23:41:21+00:00",
         "title": "Падіння BITCOIN в 3 рази: чи настав кінець ери крипти?"
       },
       "error": null
@@ -47,13 +47,14 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
-        "no_articles"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
       "in_feed": 0,
       "latest": null,
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "telegram",
@@ -64,13 +65,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 2,
+      "new": 1,
       "updated": 0,
-      "in_feed": 77,
+      "in_feed": 78,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/609",
-        "date": "2026-12-10T20:08:38+00:00",
-        "title": "🇵🇱🇨🇳 Прем'єр Польщі Дональд Туск перебуває з офіційним візитом у Китаї."
+        "url": "https://t.me/prykhodkopolska/610",
+        "date": "2026-12-11T13:19:32+00:00",
+        "title": "Останнє цього року парламентське опитування від Загальнопольської дослідницької групи OGB…"
       },
       "error": null
     },
@@ -83,7 +84,7 @@
       "found": 15,
       "selected": 12,
       "access_attempts": [],
-      "new": 5,
+      "new": 0,
       "updated": 0,
       "in_feed": 209,
       "latest": {
