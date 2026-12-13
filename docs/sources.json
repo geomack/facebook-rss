@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-12T14:54:38+00:00",
-  "run_id": "48988064425",
+  "built_at": "2026-12-13T06:29:29+00:00",
+  "run_id": "49076826405",
   "sources": [
     {
       "feed": "facebook",
@@ -23,21 +23,20 @@
       "source": "https://www.facebook.com/peter.chernyshov",
       "enabled": true,
       "checked": true,
-      "found": 0,
-      "selected": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 30,
+      "in_feed": 31,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02GjFjwbRwoE7dY5BSdEdiMJwo8324zK6FYrcmvfkWWVmUxaxgvLGzTEJzowuqZY5l",
-        "date": "2026-12-11T23:41:21+00:00",
-        "title": "Падіння BITCOIN в 3 рази: чи настав кінець ери крипти?"
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0roBcsN9Ye2gQFBDFDJphm7n5XSPjqZvcsJCcd56A4ocdPuScrjGHMPD4THkDBPrRl",
+        "date": "2026-12-13T06:29:29+00:00",
+        "title": "Чому в Авіаційному менше першокурсників, ніж у 2023 році?"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -66,13 +65,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 2,
       "updated": 0,
-      "in_feed": 78,
+      "in_feed": 79,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/610",
-        "date": "2026-12-11T13:19:32+00:00",
-        "title": "Останнє цього року парламентське опитування від Загальнопольської дослідницької групи OGB…"
+        "url": "https://t.me/prykhodkopolska/612",
+        "date": "2026-12-12T15:42:37+00:00",
+        "title": "🇺🇦🇵🇱 Відбулася телефонна розмова президента Зеленського з прем'єром Туском."
       },
       "error": null
     },
@@ -82,16 +81,16 @@
       "source": "murex77",
       "enabled": true,
       "checked": true,
-      "found": 15,
+      "found": 20,
       "selected": 12,
       "access_attempts": [],
       "new": 6,
       "updated": 0,
-      "in_feed": 215,
+      "in_feed": 221,
       "latest": {
-        "url": "https://t.me/murex77/12643",
-        "date": "2026-12-12T04:07:28+00:00",
-        "title": "Кто на какую концовку чекап прошёл?"
+        "url": "https://t.me/murex77/12650",
+        "date": "2026-12-13T04:07:26+00:00",
+        "title": "(Макс Планк - отец квантовой механики."
       },
       "error": null
     }
