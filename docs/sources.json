@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-15T12:47:40+00:00",
-  "run_id": "49543244706",
+  "built_at": "2026-12-16T07:01:03+00:00",
+  "run_id": "49739726795",
   "sources": [
     {
       "feed": "facebook",
@@ -23,18 +23,18 @@
       "source": "https://www.facebook.com/peter.chernyshov",
       "enabled": true,
       "checked": true,
-      "found": 5,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 32,
+      "in_feed": 33,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0NZMuFfJmQ4StH8W34rvXcJkrYaMkT2we5SWBhg4p7YQzgGBsojcGP72CoR3Ne3bwl",
-        "date": "2026-12-15T12:47:40+00:00",
-        "title": "Диванний тур Україною триває: цього разу везу свій диван у Тернопіль!"
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0ww125kEFpVKPQ5AXVjzMisWvubdqCStmqWzTH9PZqpYpaxYztBP8nguafseLKhHzl",
+        "date": "2026-12-16T07:01:03+00:00",
+        "title": "Дві пляшки на трьох чи три на п’ятьох?"
       },
       "error": null
     },
@@ -62,16 +62,16 @@
       "source": "prykhodkopolska",
       "enabled": true,
       "checked": true,
-      "found": 18,
+      "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 4,
+      "new": 2,
       "updated": 0,
-      "in_feed": 63,
+      "in_feed": 55,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/622",
-        "date": "2026-12-15T08:58:46+00:00",
-        "title": "Польща отримала запрошення або запевнення щодо участі в наступних самітах G20."
+        "url": "https://t.me/prykhodkopolska/624",
+        "date": "2026-12-15T14:43:11+00:00",
+        "title": "Україні передали першу цієї зими партію обладнання, закупленого в межах благодійної акції «Тепло з…"
       },
       "error": null
     },
@@ -84,13 +84,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 5,
-      "updated": 0,
-      "in_feed": 237,
+      "new": 8,
+      "updated": 1,
+      "in_feed": 245,
       "latest": {
-        "url": "https://t.me/murex77/12666",
-        "date": "2026-12-15T04:06:24+00:00",
-        "title": "Закон квадрата - куба: при увеличении линейных размеров тела в k раз масса и объём растут…"
+        "url": "https://t.me/murex77/12674",
+        "date": "2026-12-16T04:09:27+00:00",
+        "title": "А ещё сегодня день рождения Филипа Киндреда Дика."
       },
       "error": null
     }
