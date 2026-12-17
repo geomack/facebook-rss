@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-17T01:27:06+00:00",
-  "run_id": "49950589663",
+  "built_at": "2026-12-17T08:33:13+00:00",
+  "run_id": "50011077486",
   "sources": [
     {
       "feed": "facebook",
@@ -67,7 +67,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 55,
+      "in_feed": 48,
       "latest": {
         "url": "https://t.me/prykhodkopolska/628",
         "date": "2026-12-16T14:57:48+00:00",
@@ -84,13 +84,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 7,
       "updated": 0,
-      "in_feed": 245,
+      "in_feed": 252,
       "latest": {
-        "url": "https://t.me/murex77/12674",
-        "date": "2026-12-16T04:09:27+00:00",
-        "title": "А ещё сегодня день рождения Филипа Киндреда Дика."
+        "url": "https://t.me/murex77/12681",
+        "date": "2026-12-17T07:05:59+00:00",
+        "title": "Обожаю Ника Кейва и выкладывать музыку именно с видео, поэтому не могу пройти мимо недавно…"
       },
       "error": null
     }
