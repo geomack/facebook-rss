@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-17T08:33:13+00:00",
-  "run_id": "50011077486",
+  "built_at": "2026-12-17T16:40:54+00:00",
+  "run_id": "50103737083",
   "sources": [
     {
       "feed": "facebook",
@@ -28,13 +28,13 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 34,
+      "in_feed": 35,
       "latest": {
-        "url": "https://www.facebook.com/reel/2534120957116925",
-        "date": "2026-12-16T18:59:27+00:00",
-        "title": "Цього разу до університету викликаємо батьків!"
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0BYbKXxnGtGwPPGAuSBSTuDZ6w6Fu3EH3Fy3K43n1MyXHrR1xbbQEeWaAu4kjuysol",
+        "date": "2026-12-17T16:40:54+00:00",
+        "title": "40 тисяч учасників не подолали поріг з математики."
       },
       "error": null
     },
@@ -65,13 +65,13 @@
       "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 2,
       "updated": 0,
-      "in_feed": 48,
+      "in_feed": 50,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/628",
-        "date": "2026-12-16T14:57:48+00:00",
-        "title": "Посол Василь Боднар невдовзі завершує свою дипломатичну місію в Польщі."
+        "url": "https://t.me/prykhodkopolska/630",
+        "date": "2026-12-17T13:14:52+00:00",
+        "title": "За кібератакою на найбільший польський енергетичний концерн Orlen, найімовірніше, стоять російські…"
       },
       "error": null
     },
@@ -84,9 +84,9 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 7,
-      "updated": 0,
-      "in_feed": 252,
+      "new": 0,
+      "updated": 1,
+      "in_feed": 250,
       "latest": {
         "url": "https://t.me/murex77/12681",
         "date": "2026-12-17T07:05:59+00:00",
