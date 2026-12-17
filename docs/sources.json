@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-16T18:59:27+00:00",
-  "run_id": "49878455379",
+  "built_at": "2026-12-17T01:27:06+00:00",
+  "run_id": "49950589663",
   "sources": [
     {
       "feed": "facebook",
@@ -28,7 +28,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 34,
       "latest": {
@@ -65,7 +65,7 @@
       "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 2,
+      "new": 0,
       "updated": 0,
       "in_feed": 55,
       "latest": {
@@ -85,7 +85,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 245,
       "latest": {
         "url": "https://t.me/murex77/12674",
