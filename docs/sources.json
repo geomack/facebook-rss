@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-18T16:21:39+00:00",
-  "run_id": "50336646771",
+  "built_at": "2026-12-18T22:08:12+00:00",
+  "run_id": "50398421148",
   "sources": [
     {
       "feed": "facebook",
@@ -28,7 +28,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 36,
       "latest": {
@@ -65,7 +65,7 @@
       "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 51,
       "latest": {
