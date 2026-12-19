@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-19T08:00:56+00:00",
-  "run_id": "50462708828",
+  "built_at": "2026-12-19T14:17:25+00:00",
+  "run_id": "50497769336",
   "sources": [
     {
       "feed": "facebook",
@@ -30,11 +30,11 @@
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 36,
+      "in_feed": 37,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02oamJS52uCRJjLsjFVzfsXhyWP1udDkKzSdtDrhVC5mgdPm6uSoEpV8tY8VjKsKsDl",
-        "date": "2026-12-19T08:00:56+00:00",
-        "title": "ШІ зламав шифр генія: як Claude за два дні розкопав 663 теореми у таємних зошитах Курта Геделя"
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02mp7C2oDrNGKAi269PvL57eEp5HN7HC6udSL2rvwSeGj8s8Fz2rwbR8F6N6bZfkLZl",
+        "date": "2026-12-19T14:17:25+00:00",
+        "title": "Мій диван уперше з’їздив до Тернополя: звідки там узялася корова японського походження, якій не…"
       },
       "error": null
     },
@@ -84,7 +84,7 @@
       "found": 7,
       "selected": 7,
       "access_attempts": [],
-      "new": 7,
+      "new": 0,
       "updated": 0,
       "in_feed": 249,
       "latest": {
