@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-19T01:24:26+00:00",
-  "run_id": "50424839001",
+  "built_at": "2026-12-19T08:00:56+00:00",
+  "run_id": "50462708828",
   "sources": [
     {
       "feed": "facebook",
@@ -23,21 +23,20 @@
       "source": "https://www.facebook.com/peter.chernyshov",
       "enabled": true,
       "checked": true,
-      "found": 0,
-      "selected": 0,
+      "found": 3,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
       "in_feed": 36,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0jjKbFQ75Lw5F7up7JbDXMBvLSvKSy8fP59Pr2kE6vvLNFjFh4chEpsVzi8zkaiYml",
-        "date": "2026-12-18T16:21:39+00:00",
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02oamJS52uCRJjLsjFVzfsXhyWP1udDkKzSdtDrhVC5mgdPm6uSoEpV8tY8VjKsKsDl",
+        "date": "2026-12-19T08:00:56+00:00",
         "title": "ШІ зламав шифр генія: як Claude за два дні розкопав 663 теореми у таємних зошитах Курта Геделя"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -82,16 +81,16 @@
       "source": "murex77",
       "enabled": true,
       "checked": true,
-      "found": 20,
-      "selected": 12,
+      "found": 7,
+      "selected": 7,
       "access_attempts": [],
-      "new": 0,
+      "new": 7,
       "updated": 0,
       "in_feed": 249,
       "latest": {
-        "url": "https://t.me/murex77/12689",
-        "date": "2026-12-18T04:38:09+00:00",
-        "title": "А ещё 18 декабря 1997 года была представлена Nokia 6110 с классическим вариантом игры #змейка Есть…"
+        "url": "https://t.me/murex77/12710",
+        "date": "2026-12-19T04:11:12+00:00",
+        "title": "Распрастраните."
       },
       "error": null
     }
