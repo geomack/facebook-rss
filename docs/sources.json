@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-21T15:40:54+00:00",
-  "run_id": "50836524123",
+  "built_at": "2026-12-21T23:05:22+00:00",
+  "run_id": "50921069992",
   "sources": [
     {
       "feed": "facebook",
@@ -23,12 +23,12 @@
       "source": "https://www.facebook.com/peter.chernyshov",
       "enabled": true,
       "checked": true,
-      "found": 3,
+      "found": 5,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 39,
       "latest": {
@@ -65,9 +65,9 @@
       "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 2,
+      "new": 0,
       "updated": 0,
-      "in_feed": 51,
+      "in_feed": 50,
       "latest": {
         "url": "https://t.me/prykhodkopolska/633",
         "date": "2026-12-21T12:12:23+00:00",
@@ -81,16 +81,16 @@
       "source": "murex77",
       "enabled": true,
       "checked": true,
-      "found": 17,
+      "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 2,
-      "in_feed": 249,
+      "new": 1,
+      "updated": 1,
+      "in_feed": 250,
       "latest": {
-        "url": "https://t.me/murex77/12730",
-        "date": "2026-12-21T04:11:12+00:00",
-        "title": "#колядки"
+        "url": "https://t.me/murex77/12731",
+        "date": "2026-12-21T16:02:16+00:00",
+        "title": "А ещё сегодня день рождения Фрэнка Винсента Заппы."
       },
       "error": null
     }
