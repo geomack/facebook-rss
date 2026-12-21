@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-20T23:39:48+00:00",
-  "run_id": "50695862579",
+  "built_at": "2026-12-21T05:50:47+00:00",
+  "run_id": "50738193374",
   "sources": [
     {
       "feed": "facebook",
@@ -81,16 +81,16 @@
       "source": "murex77",
       "enabled": true,
       "checked": true,
-      "found": 11,
-      "selected": 11,
+      "found": 17,
+      "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 9,
       "updated": 0,
       "in_feed": 251,
       "latest": {
-        "url": "https://t.me/murex77/12721",
-        "date": "2026-12-20T04:08:08+00:00",
-        "title": "#сигаразигмунда"
+        "url": "https://t.me/murex77/12730",
+        "date": "2026-12-21T04:11:12+00:00",
+        "title": "#колядки"
       },
       "error": null
     }
