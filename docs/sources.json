@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-21T23:05:22+00:00",
-  "run_id": "50921069992",
+  "built_at": "2026-12-22T06:49:45+00:00",
+  "run_id": "50993856789",
   "sources": [
     {
       "feed": "facebook",
@@ -28,12 +28,12 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
       "in_feed": 39,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0Tii7149pn1LRQa373dUZD6Yg3Jjzn6VoMT68UthD1EvFJ5TmhZA1KsNdfrCrNpp3l",
-        "date": "2026-12-21T15:40:54+00:00",
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02Xa9pBj5edNDvFaXEL2qXGh3V3Eb3f74TpYwgGC64qDz7F7futpkLmJkfZccuRQxvl",
+        "date": "2026-12-22T06:49:45+00:00",
         "title": "Король конвеєра пішов у підмайстри: навіщо Toyota вкладає $2 млрд у «китайський» Lexus?!"
       },
       "error": null
@@ -67,7 +67,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 50,
+      "in_feed": 49,
       "latest": {
         "url": "https://t.me/prykhodkopolska/633",
         "date": "2026-12-21T12:12:23+00:00",
@@ -81,16 +81,16 @@
       "source": "murex77",
       "enabled": true,
       "checked": true,
-      "found": 18,
+      "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 1,
-      "in_feed": 250,
+      "new": 7,
+      "updated": 0,
+      "in_feed": 251,
       "latest": {
-        "url": "https://t.me/murex77/12731",
-        "date": "2026-12-21T16:02:16+00:00",
-        "title": "А ещё сегодня день рождения Фрэнка Винсента Заппы."
+        "url": "https://t.me/murex77/12739",
+        "date": "2026-12-22T04:08:08+00:00",
+        "title": "Дорогие энергетики, электрики, электромонтёры, инженеры, операторы, диспетчеры и все, кто…"
       },
       "error": null
     }
