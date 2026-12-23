@@ -137,6 +137,44 @@ def enabled_sources():
     return facebook_names, telegram_names
 
 
+LOGIN_FAILURE_LIMIT = 3
+
+
+def update_source_health(pages_config, observations, now):
+    """Disable Facebook sources Facebook keeps refusing anonymously.
+
+    A source that hits the login wall LOGIN_FAILURE_LIMIT builds in a row
+    is switched off instead of staying enabled and silently dead. The
+    counter lives in pages.json so it survives between builds; a
+    successful collection resets it. Returns (changed, auto_disabled).
+    """
+    by_name = {page.get("name"): page for page in observations}
+    changed = False
+    auto_disabled = []
+    for entry in pages_config.get("pages", []):
+        if not entry.get("enabled", True):
+            continue
+        observation = by_name.get(entry.get("name"))
+        if observation is None:
+            continue
+        if observation.get("error") == "FACEBOOK_LOGIN_REQUIRED":
+            failures = int(entry.get("login_failures") or 0) + 1
+            entry["login_failures"] = failures
+            changed = True
+            if failures >= LOGIN_FAILURE_LIMIT:
+                entry["enabled"] = False
+                entry["auto_disabled"] = True
+                entry["auto_disabled_at"] = now
+                auto_disabled.append(entry.get("name"))
+        elif not observation.get("error"):
+            if entry.get("login_failures") or entry.get("auto_disabled"):
+                entry["login_failures"] = 0
+                entry.pop("auto_disabled", None)
+                entry.pop("auto_disabled_at", None)
+                changed = True
+    return changed, auto_disabled
+
+
 def load_existing():
     if not STATE.exists():
         return {}
@@ -294,6 +332,13 @@ def process(observations):
     STATE.parent.mkdir(parents=True, exist_ok=True)
     FEED.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps(kept, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    pages_config = json.loads((ROOT / "pages.json").read_text(encoding="utf-8"))
+    health_changed, auto_disabled = update_source_health(pages_config, observations, now)
+    if health_changed:
+        (ROOT / "pages.json").write_text(
+            json.dumps(pages_config, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if auto_disabled:
+        print(f"SOURCES_AUTO_DISABLED: {auto_disabled}", flush=True)
     facebook_names, telegram_names = enabled_sources()
     facebook_items, telegram_items = [], []
     for item in kept:
@@ -353,6 +398,8 @@ def process(observations):
             sources.append({
                 "feed": kind, "name": entry["name"], "source": source,
                 "enabled": entry.get("enabled", True), "checked": key in results[kind],
+                "auto_disabled": bool(entry.get("auto_disabled")),
+                "login_failures": int(entry.get("login_failures") or 0),
                 "found": row.get("found", 0), "selected": row.get("selected", 0),
                 "access_attempts": row.get("access_attempts", []),
                 "new": new_by_source[kind, key], "updated": updated_by_source[kind, key],

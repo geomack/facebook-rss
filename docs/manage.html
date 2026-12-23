@@ -13,7 +13,12 @@ section,details{background:var(--panel);border:1px solid var(--line);border-radi
 form,.controls{display:flex;align-items:end;gap:.75rem;flex-wrap:wrap} label{display:grid;gap:.25rem} label.wide{flex:1;min-width:min(100%,15rem)} input,select,button{font:inherit;padding:.5rem .65rem;border:1px solid var(--line);border-radius:.45rem;background:var(--panel);color:inherit}
 button{cursor:pointer} button.primary{background:#03665c;color:white;border-color:#03665c} button:disabled{opacity:.55;cursor:default}
 table{border-collapse:collapse;width:100%;font-size:.91rem} th,td{padding:.55rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top} th{white-space:nowrap} .scroll{overflow:auto} td:first-child{min-width:12rem}
+tr.highlight td{background:rgba(3,102,92,.12)}
 .status-error{color:#a23022}.status-ok{color:var(--accent)} #progress:empty{display:none} summary{cursor:pointer}
+#detected{min-height:1.5em;margin:.35rem 0 0}
+#verdict{border-radius:.6rem;padding:.8rem 1rem;margin:1rem 0}
+.verdict-ok{background:rgba(3,102,92,.14);border:1px solid var(--accent)}
+.verdict-bad{background:rgba(162,48,34,.12);border:1px solid #a23022}
 @media(prefers-color-scheme:dark){:root{color:#e5ecee;background:#121c23;--panel:#1b2932;--line:#344955;--muted:#a6b7bf;--accent:#82ddd0}.status-error{color:#ffaaa0}}
 </style>
 <script src="manage.js" defer></script>
@@ -23,22 +28,28 @@ table{border-collapse:collapse;width:100%;font-size:.91rem} th,td{padding:.55rem
 <nav><a href="feed.xml">Facebook RSS</a><a href="telegram.xml">Telegram RSS</a></nav>
 <section aria-labelledby="add-title">
 <h2 id="add-title">Добавить источник</h2>
+<p class="muted">Вставь ссылку на публичную страницу Facebook или канал Telegram. Тул сам определит, что это, добавит источник, соберёт RSS и честно скажет, заработало или Facebook этот профиль анонимно не отдаёт.</p>
 <form id="add">
-<label>Лента<select name="feed" id="feed"><option value="telegram">Telegram</option><option value="facebook">Facebook</option></select></label>
-<label class="wide">Адрес<input name="source" id="source" required placeholder="@username или ссылка t.me" autocomplete="off"></label>
-<label class="wide">Название <small>по желанию</small><input name="name" maxlength="120"></label>
+<label class="wide">Ссылка<input name="source" id="source" required placeholder="facebook.com/имя или t.me/канал или @канал" autocomplete="off" inputmode="url"></label>
+<label>Название <small>по желанию</small><input name="name" maxlength="120"></label>
 <button class="primary">Добавить и проверить</button>
 </form>
+<p id="detected" role="status"></p>
+<p id="verdict" role="status" hidden></p>
+<p><small>Быстрый способ с компьютера: перетащи эту ссылку в панель закладок браузера, потом открывай профиль в Facebook и нажимай закладку, ссылка подставится сама: <a id="bookmarklet" href="#">Добавить в RSS</a></small></p>
 </section>
 <details id="access"><summary>Подключить управление</summary>
-<p>Для добавления, отключения и запуска сборки нужен токен GitHub с доступом только к <code>geomack/facebook-rss</code> и правом <strong>Actions → Read and write</strong>. Страница держит токен в памяти вкладки и отправляет его только в API GitHub.</p>
+<p>Для добавления, отключения и запуска сборки нужен токен GitHub с доступом только к <code>geomack/facebook-rss</code> и правом <strong>Actions → Read and write</strong>. Токен сохраняется только на этом устройстве, в хранилище браузера, и отправляется только в API GitHub. На чужом компьютере не сохраняй.</p>
 <p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Создать fine-grained token в GitHub</a></p>
 <label class="wide">Токен GitHub<input id="token" type="password" autocomplete="off" spellcheck="false"></label>
+<p id="token-state" class="muted" role="status"></p>
+<button id="forget-token" type="button" hidden>Забыть токен на этом устройстве</button>
 </details>
 <section aria-labelledby="source-title">
 <div class="controls"><h2 id="source-title">Источники и результаты</h2><button id="refresh">Обновить ленты</button></div>
 <p id="progress" role="status"></p>
 <p id="last" class="muted" role="status">Загружаю отчёт…</p>
 <div class="scroll"><table><thead><tr><th scope="col">Источник</th><th scope="col">Статус</th><th scope="col">Найдено</th><th scope="col">Новых</th><th scope="col">Изменено</th><th scope="col">В RSS</th><th scope="col">Действие</th></tr></thead><tbody id="sources"></tbody></table></div>
+<p><small>Отключение убирает записи источника из текущей версии RSS. Некоторые ридеры сохраняют уже загруженные записи у себя. Повторное добавление той же ссылки снова включает источник.</small></p>
 </section>
 </main></body></html>

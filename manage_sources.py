@@ -25,18 +25,28 @@ def source_key(feed, value):
     url = urlsplit(value if "://" in value else "https://" + value)
     path = url.path.rstrip("/")
     if url.scheme not in ("http", "https") or url.netloc.casefold() not in (
-        "facebook.com", "www.facebook.com", "m.facebook.com"
+        "facebook.com", "www.facebook.com", "m.facebook.com",
+        "web.facebook.com", "mbasic.facebook.com",
     ) or not path:
         raise ValueError("Enter the URL of a public Facebook page or profile.")
     if path.casefold() == "/profile.php":
         ids = parse_qs(url.query).get("id", [])
         if len(ids) != 1 or not re.fullmatch(r"[0-9]+", ids[0]):
             raise ValueError("The Facebook profile URL must include its numeric ID.")
-        path = "/profile.php?id=" + ids[0]
-    elif (not re.fullmatch(r"/[A-Za-z0-9._-]+", path)
-          or path.casefold() in {"/reel", "/photo", "/watch", "/share", "/login", "/groups"}):
+        return "https://www.facebook.com/profile.php?id=" + ids[0]
+    parts = [part for part in path.split("/") if part]
+    reserved = {"reel", "reels", "photo", "photos", "watch", "share", "login",
+                "groups", "events", "marketplace", "gaming", "help", "settings",
+                "bookmarks", "feed", "friends", "notifications", "messages",
+                "stories", "people", "pages", "hashtag"}
+    subpages = {"posts", "videos", "reel", "reels", "photo", "photos",
+                "permalink", "about", "live", "events"}
+    if (not parts or not re.fullmatch(r"[A-Za-z0-9._-]+", parts[0])
+            or parts[0].casefold() in reserved
+            or (len(parts) > 1 and parts[1].casefold() not in subpages)):
         raise ValueError("Enter the direct page or profile URL from Facebook.")
-    return "https://www.facebook.com" + path.casefold()
+    # A link to one of the profile's posts still identifies the profile.
+    return "https://www.facebook.com/" + parts[0].casefold()
 
 
 def main():
@@ -65,6 +75,12 @@ def main():
         entry["enabled"] = False
     elif entry is not None:
         entry["enabled"] = True
+        # Re-adding a source is a fresh start for its health counter.
+        entry.pop("login_failures", None)
+        entry.pop("auto_disabled", None)
+        entry.pop("auto_disabled_at", None)
+        if args.name.strip():
+            entry["name"] = args.name.strip()
     else:
         name = args.name.strip() or (
             "@" + key if args.feed == "telegram" else key.rsplit("/", 1)[-1]

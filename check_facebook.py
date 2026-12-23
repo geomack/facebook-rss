@@ -10,6 +10,21 @@ OUTPUT_FILE = Path('results/facebook_browser_test.json')
 POST_PATTERNS = ('/posts/', '/videos/', '/reel/', '/permalink/', '/photo/', 'story_fbid=', '/watch/?v=')
 
 
+def candidate_urls(url):
+    """Routes to try for one profile, best first.
+
+    The profile root sometimes answers a signed-out visitor with a login
+    wall while the /posts route still shows public posts, and vice versa,
+    so collection tries the root first and falls back to /posts.
+    """
+    parsed = urlparse(url)
+    path = parsed.path.rstrip('/')
+    urls = [url]
+    if re.fullmatch(r'/[A-Za-z0-9._-]+', path or '') and path.casefold() != '/profile.php':
+        urls.append('https://www.facebook.com' + path + '/posts')
+    return urls
+
+
 def top_level_articles(page):
     return page.locator('[role="article"]').filter(
         has_not=page.locator('xpath=ancestor::*[@role="article"]')
@@ -135,41 +150,39 @@ def main():
             context = browser.new_context(locale='en-US', viewport={'width': 1365, 'height': 900})
             page = context.new_page()
             try:
-                response = page.goto(url, wait_until='domcontentloaded', timeout=45000)
-                page.wait_for_timeout(3500)
-                dismissed = dismiss_initial_login_prompt(page)
-                print(f'INITIAL_LOGIN_DISMISSED: {dismissed}', flush=True)
-                unavailable_message = "This page isn't available right now"
-                if unavailable_message.lower() in page.locator('body').inner_text(timeout=10000).lower():
-                    print(f'SOURCE_RETRY: {name}: Facebook temporarily unavailable; reloading once', flush=True)
-                    response = page.reload(wait_until='domcontentloaded', timeout=45000)
-                    page.wait_for_timeout(4000)
-                    dismissed_after_retry = dismiss_initial_login_prompt(page)
-                    print(f'RETRY_LOGIN_DISMISSED: {dismissed_after_retry}', flush=True)
-                body_now = page.locator('body').inner_text(timeout=10000)
-                if unavailable_message.lower() in body_now.lower():
-                    print(f'SOURCE_UNAVAILABLE: {name}: Facebook returned an unavailable page despite HTTP 200', flush=True)
-                    results.append({
-                        'name': name,
-                        'url': url,
-                        'status': response.status if response else None,
-                        'error': 'FACEBOOK_PAGE_UNAVAILABLE',
-                        'articles_found': 0,
-                        'posts': [],
-                    })
-                    continue
-                access_attempts = [page_access(page, body_now)]
-                if access_attempts[0] == "login_required":
-                    response = page.reload(wait_until='domcontentloaded', timeout=45000)
+                access_attempts = []
+                response = None
+                access = None
+                for candidate in candidate_urls(url):
+                    response = page.goto(candidate, wait_until='domcontentloaded', timeout=45000)
                     page.wait_for_timeout(3500)
-                    dismiss_initial_login_prompt(page)
+                    dismissed = dismiss_initial_login_prompt(page)
+                    print(f'INITIAL_LOGIN_DISMISSED: {dismissed}', flush=True)
+                    unavailable_message = "This page isn't available right now"
+                    if unavailable_message.lower() in page.locator('body').inner_text(timeout=10000).lower():
+                        print(f'SOURCE_RETRY: {name}: Facebook temporarily unavailable; reloading once', flush=True)
+                        response = page.reload(wait_until='domcontentloaded', timeout=45000)
+                        page.wait_for_timeout(4000)
+                        dismissed_after_retry = dismiss_initial_login_prompt(page)
+                        print(f'RETRY_LOGIN_DISMISSED: {dismissed_after_retry}', flush=True)
                     body_now = page.locator('body').inner_text(timeout=10000)
-                    access_attempts.append(page_access(page, body_now))
+                    access = page_access(page, body_now)
+                    if access == "login_required":
+                        response = page.reload(wait_until='domcontentloaded', timeout=45000)
+                        page.wait_for_timeout(3500)
+                        dismiss_initial_login_prompt(page)
+                        body_now = page.locator('body').inner_text(timeout=10000)
+                        access = page_access(page, body_now)
+                    access_attempts.append(access)
+                    print(f'FACEBOOK_ACCESS_ROUTE: {name}: {candidate} -> {access}', flush=True)
+                    if access in ("articles_visible", "no_articles"):
+                        break
                 print(f'FACEBOOK_ACCESS: {name}: {access_attempts}', flush=True)
-                if access_attempts[-1] in ("login_required", "unavailable"):
+                if access in ("login_required", "unavailable"):
                     results.append({
                         'name': name, 'url': url,
-                        'error': ('FACEBOOK_LOGIN_REQUIRED' if access_attempts[-1] == "login_required"
+                        'status': response.status if response else None,
+                        'error': ('FACEBOOK_LOGIN_REQUIRED' if access == "login_required"
                                   else 'FACEBOOK_PAGE_UNAVAILABLE'),
                         'access_attempts': access_attempts, 'articles_found': 0, 'posts': [],
                     })
