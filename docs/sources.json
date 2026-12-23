@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-22T21:32:10+00:00",
-  "run_id": "51175100289",
+  "built_at": "2026-12-23T02:32:18+00:00",
+  "run_id": "51228843871",
   "sources": [
     {
       "feed": "facebook",
@@ -28,12 +28,12 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
       "in_feed": 39,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02Xa9pBj5edNDvFaXEL2qXGh3V3Eb3f74TpYwgGC64qDz7F7futpkLmJkfZccuRQxvl",
-        "date": "2026-12-22T06:49:45+00:00",
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0TYZ6hut5xNRxrweeRN31h8Q4yqzfuKbG4U2bQRUVy8xtooyUFTadS59vKCN93VcNl",
+        "date": "2026-12-23T02:32:18+00:00",
         "title": "Король конвеєра пішов у підмайстри: навіщо Toyota вкладає $2 млрд у «китайський» Lexus?!"
       },
       "error": null
