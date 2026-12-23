@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-23T02:32:18+00:00",
-  "run_id": "51228843871",
+  "built_at": "2026-12-23T11:35:58+00:00",
+  "run_id": "51322235206",
   "sources": [
     {
       "feed": "facebook",
@@ -28,7 +28,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 39,
       "latest": {
@@ -65,13 +65,13 @@
       "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 50,
+      "in_feed": 47,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/634",
-        "date": "2026-12-22T10:41:04+00:00",
-        "title": "🇺🇦🇵🇱 Дипломат Олександр Міщенко стане новим послом України в Польщі."
+        "url": "https://t.me/prykhodkopolska/635",
+        "date": "2026-12-23T09:21:08+00:00",
+        "title": "Агентство внутрішньої безпеки Польщі затримало чотирьох поляків у справі про підпали на замовлення…"
       },
       "error": null
     },
@@ -84,13 +84,13 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 0,
-      "in_feed": 250,
+      "new": 6,
+      "updated": 1,
+      "in_feed": 253,
       "latest": {
-        "url": "https://t.me/murex77/12739",
-        "date": "2026-12-22T04:08:08+00:00",
-        "title": "Дорогие энергетики, электрики, электромонтёры, инженеры, операторы, диспетчеры и все, кто…"
+        "url": "https://t.me/murex77/12745",
+        "date": "2026-12-23T04:07:08+00:00",
+        "title": "А как у вас дела, дорогие подписчики?"
       },
       "error": null
     }
