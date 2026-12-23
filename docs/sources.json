@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-23T17:15:15+00:00",
-  "run_id": "51391489716",
+  "built_at": "2026-12-23T19:07:02+00:00",
+  "run_id": "51414251977",
   "sources": [
     {
       "feed": "facebook",
@@ -30,6 +30,7 @@
       "found": 5,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -66,11 +67,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -80,7 +82,7 @@
         "date": "2026-12-23T17:11:44+00:00",
         "title": "Я продолжаю ходить с работой в Лувр."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -89,13 +91,14 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 1,
       "latest": {
@@ -103,7 +106,7 @@
         "date": "2026-12-23T17:15:15+00:00",
         "title": "Однажды Георгий подтвердил на 100%, что повар из него никакой."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -112,17 +115,18 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
       "in_feed": 0,
       "latest": null,
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "telegram",
@@ -135,13 +139,13 @@
       "found": 15,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 49,
+      "in_feed": 50,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/640",
-        "date": "2026-12-23T15:22:45+00:00",
-        "title": "Премʼєр Дональд Туск про терор росіян напередодні запланованого припинення вогню."
+        "url": "https://t.me/prykhodkopolska/641",
+        "date": "2026-12-23T18:02:23+00:00",
+        "title": "Польські винищувачі перехопили російський літак-розвідник Су-24МР над Балтійським морем."
       },
       "error": null
     },
@@ -158,7 +162,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 251,
+      "in_feed": 250,
       "latest": {
         "url": "https://t.me/murex77/12745",
         "date": "2026-12-23T04:07:08+00:00",
