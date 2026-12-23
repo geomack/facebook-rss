@@ -8,7 +8,8 @@
     {
       "enabled": true,
       "name": "Peter Chernyshov",
-      "url": "https://www.facebook.com/peter.chernyshov"
+      "url": "https://www.facebook.com/peter.chernyshov",
+      "login_failures": 1
     },
     {
       "enabled": false,
@@ -23,7 +24,8 @@
     {
       "enabled": true,
       "name": "George Zotov",
-      "url": "https://www.facebook.com/george.zotov.5"
+      "url": "https://www.facebook.com/george.zotov.5",
+      "login_failures": 1
     },
     {
       "enabled": true,
