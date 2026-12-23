@@ -69,7 +69,11 @@ def clean_text(raw, name, *, article_text=True):
 
     relative = r"(?:(?:about\s+)?(?:a|an|one|\d+)\s+(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)\s+ago|just now|yesterday|\d+[smhdwy])"
     absolute = r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+\w+\s+\d{1,2},?\s+\d{4}\s+at\s+.+"
-    header = re.compile(rf"(?:{relative}|{absolute}|AI (?:content|info))", re.I)
+    # Signed-out headers also look like "2h, 2 hours ago, view post".
+    header = re.compile(
+        rf"(?:{relative}(?:\s*,\s*{relative})?(?:\s*,\s*view post)?|{absolute}"
+        rf"|AI (?:content|info)|view post|follow|following|public|shared with public)",
+        re.I)
     check_in = bool(lines and lines[0].startswith(name + " is at "))
     while lines and (
         not lines[0] or lines[0] in (name, "·") or header.fullmatch(lines[0])
@@ -93,6 +97,8 @@ def clean_text(raw, name, *, article_text=True):
                      or re.fullmatch(r"(?:view|see) (?:\d+ |more |all )?comments?", lines[-1], re.I)):
         had_controls |= lines.pop().casefold() != "see less"
     if had_controls and lines and re.fullmatch(r"\d+(?:[.,]\d+)?[KM]?", lines[-1], re.I):
+        lines.pop()
+    while lines and (not lines[-1] or lines[-1] in (name, "·") or header.fullmatch(lines[-1])):
         lines.pop()
     return "\n".join(lines).strip()
 
@@ -140,13 +146,16 @@ def enabled_sources():
 LOGIN_FAILURE_LIMIT = 3
 
 
-def update_source_health(pages_config, observations, now):
+def update_source_health(pages_config, observations, now, productive_names=()):
     """Disable Facebook sources Facebook keeps refusing anonymously.
 
     A source that hits the login wall LOGIN_FAILURE_LIMIT builds in a row
-    is switched off instead of staying enabled and silently dead. The
-    counter lives in pages.json so it survives between builds; a
-    successful collection resets it. Returns (changed, auto_disabled).
+    and has never produced a post is switched off instead of staying
+    enabled and silently dead. A source with posts already in the feed
+    is never auto-disabled: Facebook blocks are often temporary and the
+    next build may collect again. The counter lives in pages.json so it
+    survives between builds; a successful collection resets it.
+    Returns (changed, auto_disabled).
     """
     by_name = {page.get("name"): page for page in observations}
     changed = False
@@ -161,7 +170,7 @@ def update_source_health(pages_config, observations, now):
             failures = int(entry.get("login_failures") or 0) + 1
             entry["login_failures"] = failures
             changed = True
-            if failures >= LOGIN_FAILURE_LIMIT:
+            if failures >= LOGIN_FAILURE_LIMIT and entry.get("name") not in productive_names:
                 entry["enabled"] = False
                 entry["auto_disabled"] = True
                 entry["auto_disabled_at"] = now
@@ -333,7 +342,10 @@ def process(observations):
     FEED.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps(kept, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     pages_config = json.loads((ROOT / "pages.json").read_text(encoding="utf-8"))
-    health_changed, auto_disabled = update_source_health(pages_config, observations, now)
+    productive_names = {item.get("source") for item in kept
+                        if item.get("source_type") != "telegram" and item.get("text")}
+    health_changed, auto_disabled = update_source_health(
+        pages_config, observations, now, productive_names)
     if health_changed:
         (ROOT / "pages.json").write_text(
             json.dumps(pages_config, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

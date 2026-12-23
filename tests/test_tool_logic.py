@@ -88,12 +88,32 @@ class SourceHealthTest(unittest.TestCase):
         self.assertTrue(config["pages"][0]["enabled"])
         self.assertEqual(config["pages"][0]["login_failures"], 1)
 
+    def test_productive_source_is_never_auto_disabled(self):
+        config = self.config(failures=5)
+        changed, disabled = rss_monitor.update_source_health(
+            config, [{"name": "Dead", "error": "FACEBOOK_LOGIN_REQUIRED"}],
+            "2026-12-23T00:00:00+00:00", productive_names={"Dead"})
+        self.assertEqual(disabled, [])
+        self.assertTrue(config["pages"][0]["enabled"])
+
     def test_success_resets_counter(self):
         config = self.config(failures=2)
         changed, disabled = rss_monitor.update_source_health(
             config, [{"name": "Dead", "error": None}], "2026-12-23T00:00:00+00:00")
         self.assertTrue(changed)
         self.assertEqual(config["pages"][0]["login_failures"], 0)
+
+
+class CleanTextTest(unittest.TestCase):
+    def test_signed_out_metadata_only_post_becomes_empty(self):
+        raw = "2h, 2 hours ago, view post\nWednesday, December 23, 2026 at 2:11 PM\n2h\n\n·"
+        self.assertEqual(rss_monitor.clean_text(raw, "Саша Кац"), "")
+
+    def test_real_text_survives_header_cleaning(self):
+        raw = "Peter Chernyshov\n2h\nНастоящий текст поста про Toyota и Lexus."
+        self.assertEqual(
+            rss_monitor.clean_text(raw, "Peter Chernyshov"),
+            "Настоящий текст поста про Toyota и Lexus.")
 
 
 if __name__ == "__main__":
