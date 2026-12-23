@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-23T17:11:44+00:00",
-  "run_id": "51390698016",
+  "built_at": "2026-12-23T17:15:15+00:00",
+  "run_id": "51391489716",
   "sources": [
     {
       "feed": "facebook",
@@ -26,12 +26,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 5,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -41,7 +40,7 @@
         "date": "2026-12-23T02:32:18+00:00",
         "title": "Король конвеєра пішов у підмайстри: навіщо Toyota вкладає $2 млрд у «китайський» Lexus?!"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -71,10 +70,9 @@
       "found": 3,
       "selected": 1,
       "access_attempts": [
-        "login_required",
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 1,
       "latest": {
@@ -91,18 +89,21 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 3,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 0,
-      "latest": null,
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "in_feed": 1,
+      "latest": {
+        "url": "https://www.facebook.com/reel/1534667821965546",
+        "date": "2026-12-23T17:15:15+00:00",
+        "title": "Однажды Георгий подтвердил на 100%, что повар из него никакой."
+      },
+      "error": null
     },
     {
       "feed": "facebook",
@@ -112,19 +113,15 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 4,
+      "found": 3,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
-      "in_feed": 1,
-      "latest": {
-        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid0Bzb485XSYvCFRDZq9gssHDMSHg34vS2yGhRToLbGJxPQqytCg8LdcuFk3DkTQ7col",
-        "date": "2026-12-23T17:11:44+00:00",
-        "title": "2h, 2 hours ago, view post"
-      },
+      "in_feed": 0,
+      "latest": null,
       "error": null
     },
     {
@@ -138,7 +135,7 @@
       "found": 15,
       "selected": 12,
       "access_attempts": [],
-      "new": 2,
+      "new": 0,
       "updated": 0,
       "in_feed": 49,
       "latest": {
