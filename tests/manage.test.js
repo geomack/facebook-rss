@@ -20,5 +20,6 @@ assert.strictEqual(verdictFor({ name: 'A', error: null, found: 5, selected: 2, i
 assert.strictEqual(verdictFor({ name: 'B', error: 'FACEBOOK_LOGIN_REQUIRED' }).ok, false);
 assert.ok(verdictFor({ name: 'B', error: 'FACEBOOK_LOGIN_REQUIRED' }).text.includes('не отдаёт'));
 assert.strictEqual(verdictFor({ name: 'C', error: null, found: 3, selected: 0, in_feed: 0 }).ok, false);
+assert.strictEqual(verdictFor({ name: 'D', error: null, found: 3, selected: 1, in_feed: 0 }).ok, false);
 
 console.log('manage.js tests OK');

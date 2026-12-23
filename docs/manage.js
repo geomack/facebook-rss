@@ -66,7 +66,7 @@ function verdictFor(row) {
     return { ok: false, text: '«' + row.name + '»: не удалось прочитать источник в этой сборке. ' +
       'Он остался включённым, следующая сборка попробует снова.' };
   }
-  if (row.selected > 0 || row.in_feed > 0) {
+  if (row.in_feed > 0) {
     return { ok: true, text: '«' + row.name + '» работает: в этой сборке найдено постов ' + row.found +
       ', в RSS сейчас ' + row.in_feed + '. Новые посты будут появляться сами.' };
   }
@@ -110,7 +110,7 @@ if (typeof document !== 'undefined') {
     if (row.error) return errorLabels[row.error] || 'Ошибка чтения источника';
     if (!row.checked) return 'Нет результата';
     if (row.found === 0) return 'Посты не найдены';
-    if (row.selected === 0) return 'Нет подходящих текстовых постов';
+    if (row.selected === 0 || row.in_feed === 0) return 'Нет подходящих текстовых постов';
     if (row.new || row.updated) return 'Работает, есть изменения';
     return 'Работает, без изменений';
   }
