@@ -116,5 +116,40 @@ class CleanTextTest(unittest.TestCase):
             "Настоящий текст поста про Toyota и Lexus.")
 
 
+class DeduplicateTest(unittest.TestCase):
+    def test_rediscovery_keeps_earliest_url_and_date(self):
+        text = "Я продолжаю ходить с работой в Лувр. Не поверите, кого я встретил в Египетском зале."
+        old = {"url": "https://www.facebook.com/borisakunin/posts/pfbidOLD",
+               "source": "Акунин", "text": text, "first_seen": "2026-12-23T17:11:44+00:00"}
+        new = {"url": "https://www.facebook.com/borisakunin/posts/pfbidNEW",
+               "source": "Акунин", "text": text, "first_seen": "2026-12-24T08:58:28+00:00"}
+        kept, removed = rss_monitor.deduplicate_facebook_posts([new, old])
+        self.assertEqual(removed, 1)
+        self.assertEqual(len(kept), 1)
+        self.assertEqual(kept[0]["url"], old["url"])
+        self.assertEqual(kept[0]["first_seen"], old["first_seen"])
+
+    def test_series_posts_with_same_opening_phrase_stay_separate(self):
+        a = {"url": "https://www.facebook.com/x/posts/1", "source": "Z",
+             "text": "Однажды Георгий беседовал на Кубе со сторонниками Соединённых Штатов Америки. Дальше текст.",
+             "first_seen": "2026-12-24T00:00:00+00:00"}
+        b = {"url": "https://www.facebook.com/x/posts/2", "source": "Z",
+             "text": "Однажды Георгий подтвердил на 100%, что повар из него никакой. Дальше другой текст.",
+             "first_seen": "2026-12-24T01:00:00+00:00"}
+        kept, removed = rss_monitor.deduplicate_facebook_posts([a, b])
+        self.assertEqual((len(kept), removed), (2, 0))
+
+
+class SourceFeedTest(unittest.TestCase):
+    def test_slug_and_icon(self):
+        self.assertEqual(
+            rss_monitor.source_slug("facebook", "https://www.facebook.com/george.zotov.5"),
+            "george-zotov-5")
+        self.assertEqual(rss_monitor.source_slug("telegram", "prykhodkopolska"),
+                         "prykhodkopolska")
+        icon = rss_monitor.source_icon_svg("Акунин Чхартишвили", "borisakunin")
+        self.assertIn("АЧ", icon)
+
+
 if __name__ == "__main__":
     unittest.main()

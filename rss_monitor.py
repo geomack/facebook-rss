@@ -191,7 +191,34 @@ def load_existing():
     return {item["url"]: item for item in data if isinstance(item, dict) and item.get("url")}
 
 
-def build_feed(items, *, title, site_url, feed_url, description, icon_url):
+def source_slug(kind, source):
+    """File-safe slug for a per-source feed, from its address."""
+    if kind == "telegram":
+        raw = source.strip().lstrip("@")
+    else:
+        parsed = urlsplit(source)
+        raw = parsed.path.strip("/").split("/")[0] if parsed.path.strip("/") else "profile"
+        if raw == "profile.php":
+            raw = "profile-" + (parse_qs(parsed.query).get("id", [""])[0])
+    slug = re.sub(r"[^a-z0-9]+", "-", raw.casefold()).strip("-")
+    return slug or "source"
+
+
+def source_icon_svg(name, slug):
+    """Initials icon so each author or channel looks distinct in readers."""
+    words = [word for word in re.split(r"\s+", name.strip()) if word]
+    initials = "".join(word[0] for word in words[:2]).upper() or "?"
+    hue = sum(slug.encode("utf-8")) % 360
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">'
+        f'<rect width="256" height="256" rx="48" fill="hsl({hue},45%,38%)"/>'
+        f'<text x="128" y="158" font-family="system-ui,sans-serif" font-size="104" '
+        f'font-weight="700" fill="#ffffff" text-anchor="middle">{escape(initials)}</text></svg>\n'
+    )
+
+
+def build_feed(items, *, title, site_url, feed_url, description, icon_url,
+               author_prefix=False):
     rss = ET.Element("rss", version="2.0")
     channel = ET.SubElement(rss, "channel")
     info = {
@@ -211,7 +238,10 @@ def build_feed(items, *, title, site_url, feed_url, description, icon_url):
     ET.SubElement(channel, "lastBuildDate").text = format_datetime(datetime.now(timezone.utc))
     for item in sorted(items, key=feed_date, reverse=True)[:MAX_FEED]:
         node = ET.SubElement(channel, "item")
-        ET.SubElement(node, "title").text = post_title(item)
+        title_text = post_title(item)
+        if author_prefix:
+            title_text = f"{item['source']}: {title_text}"
+        ET.SubElement(node, "title").text = title_text
         ET.SubElement(node, "{" + DC_NS + "}creator").text = item["source"]
         ET.SubElement(node, "link").text = item["url"]
         ET.SubElement(node, "guid", isPermaLink="true").text = item["url"]
@@ -221,38 +251,55 @@ def build_feed(items, *, title, site_url, feed_url, description, icon_url):
         ET.SubElement(node, "{" + CONTENT_NS + "}encoded").text = html
     return ET.tostring(rss, encoding="utf-8", xml_declaration=True)
 
-def deduplicate_facebook_posts(items):
-    """Collapse exact repeated Facebook text from the same source.
+def facebook_identity_key(source, text):
+    """Stable identity of a Facebook post, independent of its permalink.
 
-    Keep the newest permalink. Telegram is intentionally excluded because
-    album messages can legitimately share the same caption.
+    Facebook hands out different pfbid permalink variants for the same
+    post on different collections. Keying identity by URL alone made
+    every rediscovery a new RSS item, so readers showed duplicates.
+    The opening of the normalized text identifies the post instead.
+    Short generic texts keep URL identity so daily greetings survive.
     """
     import unicodedata
 
+    normalized = unicodedata.normalize("NFKC", str(text or ""))
+    normalized = re.sub(r"\s+", " ", normalized).strip().casefold()
+    if len(normalized) < 40:
+        return None
+    return (source, normalized[:240])
+
+
+def deduplicate_facebook_posts(items):
+    """Collapse repeated Facebook posts from the same source.
+
+    Keep the EARLIEST copy: its permalink and first_seen date are what
+    readers already downloaded, so the item stays the same item instead
+    of reappearing as new. Telegram is excluded because album messages
+    can legitimately share the same caption.
+    """
     kept_by_key = {}
     removed = 0
     for item in items:
         if item.get("source_type") == "telegram":
             key = ("telegram", item.get("url"))
         else:
-            text = unicodedata.normalize("NFKC", str(item.get("text", "")))
-            text = re.sub(r"\s+", " ", text).strip().casefold()
-            # Avoid collapsing short generic posts such as "Nice shades."
-            if len(text) < 80:
-                key = ("facebook-url", item.get("url"))
-            else:
-                key = ("facebook-text", item.get("source", ""), text)
+            identity = facebook_identity_key(item.get("source", ""), item.get("text", ""))
+            key = ("facebook-text",) + identity if identity else ("facebook-url", item.get("url"))
 
         previous = kept_by_key.get(key)
         if previous is None:
             kept_by_key[key] = item
             continue
 
-        # Retain the most recently discovered post and its working permalink.
-        previous_date = previous.get("published_at") or previous.get("first_seen", "")
-        current_date = item.get("published_at") or item.get("first_seen", "")
-        if current_date >= previous_date:
+        previous_date = previous.get("first_seen", "")
+        current_date = item.get("first_seen", "")
+        if current_date < previous_date:
+            # Earlier copy wins identity; keep the fuller text.
+            if len(item.get("text", "")) < len(previous.get("text", "")):
+                item = {**item, "text": previous["text"]}
             kept_by_key[key] = item
+        elif len(item.get("text", "")) > len(previous.get("text", "")):
+            previous["text"] = item["text"]
         removed += 1
 
     return list(kept_by_key.values()), removed
@@ -266,6 +313,15 @@ def process(observations):
         if not saved.get("message_only"):
             saved["text"] = clean_text(saved.get("text", ""), saved.get("source", "Facebook"))
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    # Identity index so a rediscovered post under a new permalink variant
+    # merges into the item readers already have instead of duplicating.
+    identity_index = {}
+    for saved in existing.values():
+        if saved.get("source_type") == "telegram":
+            continue
+        identity = facebook_identity_key(saved.get("source", ""), saved.get("text", ""))
+        if identity and identity not in identity_index:
+            identity_index[identity] = saved
     new, unavailable = 0, 0
     new_by_source, updated_by_source = Counter(), Counter()
     results = {"facebook": {}, "telegram": {}}
@@ -290,20 +346,28 @@ def process(observations):
             content = clean_text(post.get("text"), source, article_text=not message_only)
             if not content or (not message_only and content.lower() in ("like", "comment", "share")):
                 continue
-            if link not in existing:
-                existing[link] = {
+            identity = facebook_identity_key(source, content)
+            known = existing.get(link) or (identity_index.get(identity) if identity else None)
+            if known is None:
+                item = {
                     "url": link,
                     "source": source,
                     "text": content,
                     "first_seen": now,
                     "message_only": message_only,
                 }
+                existing[link] = item
+                if identity:
+                    identity_index[identity] = item
                 new += 1
                 new_by_source["facebook", source] += 1
-            elif message_only or not existing[link].get("message_only"):
-                if content != existing[link].get("text"):
+            elif message_only or not known.get("message_only"):
+                # Same post again: keep its original URL and first_seen,
+                # only take the fuller text if this copy has more.
+                if len(content) > len(known.get("text", "")):
+                    known["text"] = content
                     updated_by_source["facebook", source] += 1
-                existing[link].update(source=source, text=content, message_only=message_only)
+                known["message_only"] = message_only
     telegram_candidates = 0
     telegram_new = 0
     tg_results = ROOT / "results" / "telegram_posts.json"
@@ -376,7 +440,7 @@ def process(observations):
     FEED.write_bytes(build_feed(
         facebook_items, title="Facebook",
         feed_url="https://geomack.github.io/facebook-rss/feed.xml",
-        **facebook_settings
+        author_prefix=True, **facebook_settings
     ))
     FEED_TEST.write_bytes(build_feed(
         facebook_items, title="Facebook",
@@ -386,7 +450,7 @@ def process(observations):
     TELEGRAM_FEED.write_bytes(build_feed(
         telegram_items, title="Telegram",
         feed_url="https://geomack.github.io/facebook-rss/telegram.xml",
-        **telegram_settings
+        author_prefix=True, **telegram_settings
     ))
     for path in (FEED, FEED_TEST, TELEGRAM_FEED):
         ET.parse(path)
@@ -407,8 +471,27 @@ def process(observations):
             latest = matching[0] if matching else None
             row = results[kind].get(key, {})
             error = row.get("error")
+            # Per-source feed with the author's own name and icon, so a
+            # reader subscription is recognisable instead of "Facebook".
+            slug = source_slug(kind, source)
+            feed_file = f"feed-{slug}.xml"
+            icon_file = f"icons/{slug}.svg"
+            own_items = matching if entry.get("enabled", True) else []
+            (ROOT / "docs" / "icons").mkdir(parents=True, exist_ok=True)
+            (ROOT / "docs" / icon_file).write_text(
+                source_icon_svg(entry["name"], slug), encoding="utf-8")
+            (ROOT / "docs" / feed_file).write_bytes(build_feed(
+                own_items, title=entry["name"],
+                site_url=source if kind == "facebook" else f"https://t.me/{source}",
+                feed_url=f"https://geomack.github.io/facebook-rss/{feed_file}",
+                description=("Public Facebook page posts" if kind == "facebook"
+                             else "Public Telegram channel messages"),
+                icon_url=f"https://geomack.github.io/facebook-rss/{icon_file}",
+            ))
+            ET.parse(ROOT / "docs" / feed_file)
             sources.append({
                 "feed": kind, "name": entry["name"], "source": source,
+                "feed_file": feed_file,
                 "enabled": entry.get("enabled", True), "checked": key in results[kind],
                 "auto_disabled": bool(entry.get("auto_disabled")),
                 "login_failures": int(entry.get("login_failures") or 0),

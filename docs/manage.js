@@ -126,6 +126,12 @@ if (typeof document !== 'undefined') {
       const address = document.createElement('small');
       address.textContent = (row.feed === 'facebook' ? 'Facebook · ' : 'Telegram · @') + row.source;
       label.append(title, document.createElement('br'), address);
+      if (row.feed_file) {
+        const ownFeed = document.createElement('a');
+        ownFeed.href = row.feed_file;
+        ownFeed.textContent = 'RSS только этого источника';
+        label.append(document.createElement('br'), ownFeed);
+      }
       if (row.latest) {
         const url = new URL(row.latest.url);
         if (url.protocol === 'https:' && ['t.me', 'www.facebook.com'].includes(url.hostname)) {
