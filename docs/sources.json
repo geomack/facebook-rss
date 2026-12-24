@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-24T15:58:56+00:00",
-  "run_id": "51619589116",
+  "built_at": "2026-12-24T16:00:38+00:00",
+  "run_id": "51619736414",
   "sources": [
     {
       "feed": "facebook",
@@ -26,12 +26,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -41,7 +40,7 @@
         "date": "2026-12-24T15:56:50+00:00",
         "title": "Зелена бухгалтерія Європи: заводи поїхали в Азію, а Китай за 4 роки спалив більше вугілля, ніж…"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -67,12 +66,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 3,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -82,7 +80,7 @@
         "date": "2026-12-24T08:58:28+00:00",
         "title": "Я продолжаю ходить с работой в Лувр."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -91,12 +89,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -106,7 +103,7 @@
         "date": "2026-12-24T15:56:50+00:00",
         "title": "Однажды Георгий продолжил размышления накануне 35-летия распада СССР."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -115,18 +112,17 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
       "in_feed": 0,
       "latest": null,
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "telegram",
