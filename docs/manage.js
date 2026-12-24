@@ -209,6 +209,7 @@ if (typeof document !== 'undefined') {
     }
     busy = true;
     byId('refresh').disabled = addForm.querySelector('button').disabled = true;
+    addForm.querySelector('button').textContent = 'Работаю, жди вердикт…';
     render();
     let runId;
     try {
@@ -257,6 +258,7 @@ if (typeof document !== 'undefined') {
     } finally {
       busy = false;
       byId('refresh').disabled = addForm.querySelector('button').disabled = false;
+      addForm.querySelector('button').textContent = 'Добавить и проверить';
       render();
     }
   }
