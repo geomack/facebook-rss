@@ -28,9 +28,11 @@ MAX_STORED = 2000
 MAX_FEED = 300
 CONTENT_NS = "http://purl.org/rss/1.0/modules/content/"
 DC_NS = "http://purl.org/dc/elements/1.1/"
+MEDIA_NS = "http://search.yahoo.com/mrss/"
 ATOM_NS = "http://www.w3.org/2005/Atom"
 ET.register_namespace("content", CONTENT_NS)
 ET.register_namespace("dc", DC_NS)
+ET.register_namespace("media", MEDIA_NS)
 ET.register_namespace("atom", ATOM_NS)
 
 
@@ -123,7 +125,11 @@ def post_html(item):
         for paragraph in paragraphs if paragraph.strip()
     )
 
-    if telegram and item.get("media"):
+    for image_url in item.get("images") or []:
+        if str(image_url).startswith("https://"):
+            html += ('<p><img src="' + escape(image_url, quote=True) +
+                     '" alt="" style="max-width:100%"/></p>')
+    if telegram and item.get("media") and not item.get("images"):
         html += '<p><a href="' + escape(item["url"], quote=True) + '">Открыть медиа в Telegram</a></p>'
     return html
 
@@ -249,6 +255,10 @@ def build_feed(items, *, title, site_url, feed_url, description, icon_url,
         html = post_html(item)
         ET.SubElement(node, "description").text = html
         ET.SubElement(node, "{" + CONTENT_NS + "}encoded").text = html
+        images = [u for u in (item.get("images") or []) if str(u).startswith("https://")]
+        if images:
+            ET.SubElement(node, "enclosure", url=images[0], type="image/jpeg", length="0")
+            ET.SubElement(node, "{" + MEDIA_NS + "}content", url=images[0], medium="image")
     return ET.tostring(rss, encoding="utf-8", xml_declaration=True)
 
 def facebook_identity_key(source, text):
@@ -344,6 +354,9 @@ def process(observations):
                 continue
             message_only = bool(post.get("message_only"))
             content = clean_text(post.get("text"), source, article_text=not message_only)
+            images = [u for u in (post.get("images") or []) if str(u).startswith("https://")][:10]
+            if not content and images:
+                content = "Фото"
             if not content or (not message_only and content.lower() in ("like", "comment", "share")):
                 continue
             identity = facebook_identity_key(source, content)
@@ -355,6 +368,7 @@ def process(observations):
                     "text": content,
                     "first_seen": now,
                     "message_only": message_only,
+                    "images": images,
                 }
                 existing[link] = item
                 if identity:
@@ -367,6 +381,8 @@ def process(observations):
                 if len(content) > len(known.get("text", "")):
                     known["text"] = content
                     updated_by_source["facebook", source] += 1
+                if images and images != known.get("images"):
+                    known["images"] = images
                 known["message_only"] = message_only
     telegram_candidates = 0
     telegram_new = 0
@@ -395,7 +411,7 @@ def process(observations):
                     telegram_new += 1
                     new_by_source["telegram", source_id] += 1
                 else:
-                    if any(item.get(field) != existing[url].get(field) for field in ("text", "media")):
+                    if any(item.get(field) != existing[url].get(field) for field in ("text", "media", "images")):
                         updated_by_source["telegram", source_id] += 1
                     existing[url].update(item)
     print(f"TELEGRAM_RSS: candidates={telegram_candidates} new={telegram_new}", flush=True)

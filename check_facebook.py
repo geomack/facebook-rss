@@ -66,7 +66,14 @@ def article_data(article, base_url):
         catch { return null; }
       }).filter(Boolean);
       const postLinks = links.filter(h => /\/posts\/|\/videos\/|\/reel\/|\/permalink\/|\/photo\/|story_fbid=|\/watch\/\?v=/.test(h));
-      return {text: message ? message.innerText.trim() : text, message_only: Boolean(message), links: [...new Set(postLinks)], nested_comments: nested.length};
+      const images = [...new Set([...root.querySelectorAll('img')]
+        .filter(img => img.closest('[role="article"]') === root)
+        .map(img => ({src: img.currentSrc || img.src || '',
+                      size: Math.max(img.naturalWidth || 0, img.naturalHeight || 0,
+                                     img.width || 0, img.height || 0)}))
+        .filter(x => x.src.includes('fbcdn') && x.size >= 200)
+        .map(x => x.src))].slice(0, 10);
+      return {text: message ? message.innerText.trim() : text, message_only: Boolean(message), links: [...new Set(postLinks)], images, nested_comments: nested.length};
     }''', base_url)
 
 
@@ -212,7 +219,8 @@ def main():
                             continue
                         text = data.get('text', '').strip()
                         links = data.get('links', [])
-                        if not text or not links:
+                        images = data.get('images', [])
+                        if (not text and not images) or not links:
                             continue
                         # A Facebook permalink, not a nested comment, must be present.
                         primary = next((link.split('?')[0] for link in links if
@@ -230,11 +238,14 @@ def main():
                             'expanded': expanded,
                             'still_truncated': still_truncated,
                             'post_links': links,
+                            'images': images,
                             'nested_comments': data.get('nested_comments', 0),
                         }
                         old = extracted_by_key.get(primary)
                         if old is None or (old['still_truncated'] and not still_truncated) or (
-                            old['still_truncated'] == still_truncated and len(text) > old['length']
+                            old['still_truncated'] == still_truncated and
+                            (len(text) > old['length'] or
+                             (len(text) == old['length'] and len(images) > len(old.get('images', []))))
                         ):
                             extracted_by_key[primary] = post
                     print(f'SCROLL_{scroll + 1}: dom_articles={count} unique_posts={len(extracted_by_key)}', flush=True)

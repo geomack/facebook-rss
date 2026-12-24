@@ -153,3 +153,20 @@ class SourceFeedTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ImagesTest(unittest.TestCase):
+    def test_post_html_includes_images(self):
+        html = rss_monitor.post_html({"text": "Текст", "url": "https://example.com/p",
+                                      "images": ["https://scontent.xx.fbcdn.net/a.jpg"]})
+        self.assertIn('<img src="https://scontent.xx.fbcdn.net/a.jpg"', html)
+
+    def test_feed_has_enclosure(self):
+        item = {"text": "Текст поста", "url": "https://example.com/p", "source": "Автор",
+                "first_seen": "2026-12-24T10:00:00+00:00",
+                "images": ["https://cdn.example.com/a.jpg"]}
+        xml = rss_monitor.build_feed([item], title="Facebook", site_url="https://facebook.com/",
+                                     feed_url="https://example.com/feed.xml",
+                                     description="d", icon_url="https://example.com/i.svg")
+        self.assertIn(b'enclosure', xml)
+        self.assertIn(b'https://cdn.example.com/a.jpg', xml)

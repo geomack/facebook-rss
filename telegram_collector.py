@@ -51,6 +51,11 @@ def collect_channel(channel, initial_limit):
             (".tgme_widget_message_poll", "Опрос"),
         )
         media = next((label for selector, label in media_kinds if node.select_one(selector)), None)
+        images = []
+        for wrap in node.select(".tgme_widget_message_photo_wrap, .tgme_widget_message_video_thumb"):
+            match = re.search(r"url\(['\"]?([^'\")]+)", wrap.get("style", ""))
+            if match and match.group(1) not in images:
+                images.append(match.group(1))
         if not content and not media:
             continue
         content = content or media
@@ -70,6 +75,7 @@ def collect_channel(channel, initial_limit):
             "text": content,
             "published_at": published,
             "media": media,
+            "images": images[:10],
         }
     entries = sorted(items.values(), key=lambda x: int(x["url"].rsplit("/", 1)[-1]))
     if not nodes and not soup.select_one(".tgme_channel_info"):
