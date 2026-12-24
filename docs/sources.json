@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-24T19:39:21+00:00",
-  "run_id": "51654196883",
+  "built_at": "2026-12-24T21:38:33+00:00",
+  "run_id": "51671315696",
   "sources": [
     {
       "feed": "facebook",
@@ -28,12 +28,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -43,7 +42,7 @@
         "date": "2026-12-24T15:56:50+00:00",
         "title": "Зелена бухгалтерія Європи: заводи поїхали в Азію, а Китай за 4 роки спалив більше вугілля, ніж…"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -71,12 +70,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 3,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -86,7 +84,7 @@
         "date": "2026-12-24T08:58:28+00:00",
         "title": "Я продолжаю ходить с работой в Лувр."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -96,12 +94,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -111,7 +108,7 @@
         "date": "2026-12-24T15:56:50+00:00",
         "title": "Однажды Георгий продолжил размышления накануне 35-летия распада СССР."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -121,22 +118,21 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 3,
+      "in_feed": 4,
       "latest": {
-        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid037zx9h1aETQLJau6zPJYJrpmNYaKJGeZe3oxKydAKZxLQiBRyhjPh1RNqYLwM84t9l",
-        "date": "2026-12-24T17:39:12+00:00",
-        "title": "Фото"
+        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid082ox8uCj6uQb686adx5Rn6nGvDYCSd3Jic9KjLidXUXZAXyrdSm6WSAEM6Bg8tuxl",
+        "date": "2026-12-24T21:38:33+00:00",
+        "title": "+2"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -146,12 +142,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 3,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -161,7 +156,7 @@
         "date": "2026-12-24T17:20:50+00:00",
         "title": "Alex Grigoryev"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "telegram",
