@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-24T08:58:28+00:00",
-  "run_id": "51550389732",
+  "built_at": "2026-12-24T15:56:50+00:00",
+  "run_id": "51619320411",
   "sources": [
     {
       "feed": "facebook",
@@ -27,18 +27,18 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 5,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 39,
+      "in_feed": 40,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02XPzotaouomiLsHW7GzbWLmib5FXPsppbXSX1DnGQvKv4PBCzYdcNsmyTjHveoSjxl",
-        "date": "2026-12-24T08:58:28+00:00",
-        "title": "Король конвеєра пішов у підмайстри: навіщо Toyota вкладає $2 млрд у «китайський» Lexus?!"
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02dWGw9GouH5zG2nCP7p5UjaLLziDgSSorSipSjCy61tAAM5JCheqEe5u7vjiQ6KvMl",
+        "date": "2026-12-24T15:56:50+00:00",
+        "title": "Зелена бухгалтерія Європи: заводи поїхали в Азію, а Китай за 4 роки спалив більше вугілля, ніж…"
       },
       "error": null
     },
@@ -72,7 +72,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 1,
       "latest": {
@@ -97,11 +97,11 @@
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 2,
+      "in_feed": 3,
       "latest": {
-        "url": "https://www.facebook.com/george.zotov.5/posts/pfbid02JKRYvrRMMVZDs5XhjHHmm3yEPmA7vg9BbJDsMRC6CXrg7X3VwW4cwW9ksRUgFBc7l",
-        "date": "2026-12-24T08:58:28+00:00",
-        "title": "Однажды Георгий беседовал на Кубе со сторонниками Соединённых Штатов Америки."
+        "url": "https://www.facebook.com/george.zotov.5/posts/pfbid0umk1E7Dy4Boh5PVRbCrMry4hUqqUazehTitUKw1FJK8fTf3PCJ45DFvae6Kxh5agl",
+        "date": "2026-12-24T15:56:50+00:00",
+        "title": "Однажды Георгий продолжил размышления накануне 35-летия распада СССР."
       },
       "error": null
     },
@@ -113,7 +113,7 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 3,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
@@ -132,16 +132,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 15,
+      "found": 17,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 5,
       "updated": 0,
       "in_feed": 49,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/641",
-        "date": "2026-12-23T18:02:23+00:00",
-        "title": "Польські винищувачі перехопили російський літак-розвідник Су-24МР над Балтійським морем."
+        "url": "https://t.me/prykhodkopolska/646",
+        "date": "2026-12-24T15:11:06+00:00",
+        "title": "«Різдво приносить надію."
       },
       "error": null
     },
@@ -156,7 +156,7 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 7,
+      "new": 0,
       "updated": 0,
       "in_feed": 251,
       "latest": {
