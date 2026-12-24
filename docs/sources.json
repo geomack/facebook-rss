@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-24T00:30:04+00:00",
-  "run_id": "51473169145",
+  "built_at": "2026-12-24T08:58:28+00:00",
+  "run_id": "51550389732",
   "sources": [
     {
       "feed": "facebook",
@@ -26,22 +26,21 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 5,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
       "in_feed": 39,
       "latest": {
-        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid0TYZ6hut5xNRxrweeRN31h8Q4yqzfuKbG4U2bQRUVy8xtooyUFTadS59vKCN93VcNl",
-        "date": "2026-12-23T02:32:18+00:00",
+        "url": "https://www.facebook.com/peter.chernyshov/posts/pfbid02XPzotaouomiLsHW7GzbWLmib5FXPsppbXSX1DnGQvKv4PBCzYdcNsmyTjHveoSjxl",
+        "date": "2026-12-24T08:58:28+00:00",
         "title": "Король конвеєра пішов у підмайстри: навіщо Toyota вкладає $2 млрд у «китайський» Lexus?!"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -67,22 +66,21 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 3,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
       "in_feed": 1,
       "latest": {
-        "url": "https://www.facebook.com/borisakunin/posts/pfbid07ReKSQYCKr1qPT33vm2d3T5H5rmDruGd1oWN8ydQCXAMHYWd3YQgjxk2UjBFWnRol",
-        "date": "2026-12-23T17:11:44+00:00",
+        "url": "https://www.facebook.com/borisakunin/posts/pfbid02BH62d5U2BEMw3tyBPepzFXjPmwN8GASWqmSkuoYax1pbJ88H8kojJNgeWx6NCabal",
+        "date": "2026-12-24T08:58:28+00:00",
         "title": "Я продолжаю ходить с работой в Лувр."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -91,22 +89,21 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 1,
+      "in_feed": 2,
       "latest": {
-        "url": "https://www.facebook.com/reel/1534667821965546",
-        "date": "2026-12-23T17:15:15+00:00",
-        "title": "Однажды Георгий подтвердил на 100%, что повар из него никакой."
+        "url": "https://www.facebook.com/george.zotov.5/posts/pfbid02JKRYvrRMMVZDs5XhjHHmm3yEPmA7vg9BbJDsMRC6CXrg7X3VwW4cwW9ksRUgFBc7l",
+        "date": "2026-12-24T08:58:28+00:00",
+        "title": "Однажды Георгий беседовал на Кубе со сторонниками Соединённых Штатов Америки."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -115,18 +112,17 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 3,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
       "in_feed": 0,
       "latest": null,
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "telegram",
@@ -141,7 +137,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 50,
+      "in_feed": 49,
       "latest": {
         "url": "https://t.me/prykhodkopolska/641",
         "date": "2026-12-23T18:02:23+00:00",
@@ -160,13 +156,13 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 7,
       "updated": 0,
-      "in_feed": 250,
+      "in_feed": 251,
       "latest": {
-        "url": "https://t.me/murex77/12745",
-        "date": "2026-12-23T04:07:08+00:00",
-        "title": "А как у вас дела, дорогие подписчики?"
+        "url": "https://t.me/murex77/12753",
+        "date": "2026-12-24T04:08:07+00:00",
+        "title": "(С тех пор как мой дом сгорел,"
       },
       "error": null
     }
