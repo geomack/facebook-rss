@@ -36,7 +36,8 @@
     {
       "name": "Alex Grygoriev",
       "url": "https://www.facebook.com/grigusa",
-      "enabled": true
+      "enabled": true,
+      "login_failures": 1
     }
   ],
   "posts_per_page": 3
