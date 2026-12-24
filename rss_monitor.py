@@ -91,6 +91,8 @@ def clean_text(raw, name, *, article_text=True):
                 or line.casefold().startswith("all reactions:")):
             lines = lines[:index]
             break
+    lines = [line for line in lines
+             if not line.casefold().startswith("accounts with a verified badge")]
     controls = {"see less", "like", "comment", "share"}
     while lines and not lines[-1]:
         lines.pop()
@@ -102,6 +104,13 @@ def clean_text(raw, name, *, article_text=True):
         lines.pop()
     while lines and (not lines[-1] or lines[-1] in (name, "·") or header.fullmatch(lines[-1])):
         lines.pop()
+    # Profile/cover picture changes are not posts worth an RSS item.
+    junk = re.compile(
+        r"updated (?:his|her|their) (?:profile|cover) picture\.?|"
+        r"added a new photo\.?|is feeling \w+\.?", re.I)
+    rest = [line for line in lines if not junk.fullmatch(line)]
+    if len(rest) < len(lines) and sum(len(line.split()) for line in rest) <= 6:
+        return ""
     return "\n".join(lines).strip()
 
 

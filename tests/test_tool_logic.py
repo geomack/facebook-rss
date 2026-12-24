@@ -170,3 +170,15 @@ class ImagesTest(unittest.TestCase):
                                      description="d", icon_url="https://example.com/i.svg")
         self.assertIn(b'enclosure', xml)
         self.assertIn(b'https://cdn.example.com/a.jpg', xml)
+
+
+class JunkPostTest(unittest.TestCase):
+    def test_profile_picture_update_is_not_a_post(self):
+        raw = ("Alex Grigoryev\nAccounts with a verified badge have been authenticated "
+               "and can be Meta Verified subscribers or notable persons or brands.\n"
+               "updated his profile picture.")
+        self.assertEqual(rss_monitor.clean_text(raw, "Alex Grygoriev"), "")
+
+    def test_real_text_survives_badge_line(self):
+        raw = "Автор\nAccounts with a verified badge have been authenticated.\nНастоящий текст поста."
+        self.assertIn("Настоящий текст", rss_monitor.clean_text(raw, "Автор"))
