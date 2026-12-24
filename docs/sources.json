@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-24T23:03:30+00:00",
-  "run_id": "51682833297",
+  "built_at": "2026-12-24T23:38:42+00:00",
+  "run_id": "51687499822",
   "sources": [
     {
       "feed": "facebook",
@@ -119,17 +119,17 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 3,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 5,
+      "in_feed": 6,
       "latest": {
-        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid0KWSpLAK5WmxDRa7X2ZVHpabiKxY97PTBvMB8rwGV2RmosPDEMrjySjEfpqYpPxfjl",
-        "date": "2026-12-24T23:03:30+00:00",
+        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid0D6FwAhpFU7qhAtwxPjzUkvobimTV748r3PssxyjKLTRFtSHCUL6C4CSb3Czvhtixl",
+        "date": "2026-12-24T23:38:42+00:00",
         "title": "Фото"
       },
       "error": null
@@ -148,7 +148,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 3,
       "latest": {
