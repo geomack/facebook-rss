@@ -35,7 +35,8 @@ function dispatchRssBuild() {
   });
   var code = response.getResponseCode();
   Logger.log('workflow_dispatch -> HTTP ' + code);
-  if (code !== 204) {
+  // Older API versions answer 204, newer ones 200 with run details.
+  if (code !== 200 && code !== 204) {
     throw new Error('GitHub dispatch failed: HTTP ' + code + ' ' + response.getContentText());
   }
 }
