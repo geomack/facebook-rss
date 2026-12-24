@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-24T16:17:23+00:00",
-  "run_id": "51622744392",
+  "built_at": "2026-12-24T16:35:24+00:00",
+  "run_id": "51625271004",
   "sources": [
     {
       "feed": "facebook",
@@ -119,18 +119,18 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 3,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 1,
+      "in_feed": 2,
       "latest": {
-        "url": "https://www.facebook.com/reel/3874939522656844",
-        "date": "2026-12-24T16:17:23+00:00",
-        "title": "Ho ho ready for a ride yes"
+        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid02NdjWKNGoB6ASv9PBzjhPNBs8eMMj6epkEhXTVn1Sg9kP3Z9CdzMveJesih3bhvSul",
+        "date": "2026-12-24T16:35:24+00:00",
+        "title": "Фото"
       },
       "error": null
     },
@@ -148,13 +148,13 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
-      "updated": 0,
+      "new": 0,
+      "updated": 1,
       "in_feed": 1,
       "latest": {
         "url": "https://www.facebook.com/grigusa/posts/4344332342366109:1064006110083314",
         "date": "2026-12-24T16:17:23+00:00",
-        "title": "Alex Grigoryev"
+        "title": "Фото"
       },
       "error": null
     },
@@ -171,7 +171,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 12,
       "in_feed": 49,
       "latest": {
         "url": "https://t.me/prykhodkopolska/646",
@@ -193,7 +193,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 12,
       "in_feed": 251,
       "latest": {
         "url": "https://t.me/murex77/12753",
