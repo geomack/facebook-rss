@@ -102,6 +102,7 @@ if (typeof document !== 'undefined') {
   let busy = false;
   let sources = [];
   let highlightSource = '';
+  let showDisabled = false;
   const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
 
   function sourceStatus(row) {
@@ -117,7 +118,12 @@ if (typeof document !== 'undefined') {
 
   function render() {
     table.replaceChildren();
+    const disabledCount = sources.filter(row => !row.enabled).length;
+    byId('toggle-disabled').textContent = showDisabled
+      ? 'Скрыть отключённые (' + disabledCount + ')'
+      : 'Показать отключённые (' + disabledCount + ')';
     for (const row of sources) {
+      if (!row.enabled && !showDisabled) continue;
       const tr = table.insertRow();
       if (highlightSource && row.source === highlightSource) tr.className = 'highlight';
       const label = tr.insertCell();
@@ -318,6 +324,10 @@ if (typeof document !== 'undefined') {
     }
   });
   byId('refresh').addEventListener('click', () => run({ action: 'refresh' }));
+  byId('toggle-disabled').addEventListener('click', () => {
+    showDisabled = !showDisabled;
+    render();
+  });
 
   /* Token: saved on this device only, sent only to api.github.com. */
   function refreshTokenState() {
