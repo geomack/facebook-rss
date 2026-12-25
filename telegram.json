@@ -9,6 +9,11 @@
       "name": "Mems",
       "username": "murex77",
       "enabled": true
+    },
+    {
+      "name": "Пьяный мастер",
+      "username": "drunken_masta",
+      "enabled": true
     }
   ],
   "initial_posts_per_channel": 12

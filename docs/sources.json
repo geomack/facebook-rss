@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-25T10:41:37+00:00",
-  "run_id": "51771916022",
+  "built_at": "2026-12-25T11:00:56+00:00",
+  "run_id": "51774150368",
   "sources": [
     {
       "feed": "facebook",
@@ -82,7 +82,7 @@
       "latest": {
         "url": "https://www.facebook.com/reel/1870689643973458",
         "date": "2026-12-25T09:38:43+00:00",
-        "title": "Как-то так:"
+        "title": "Фото"
       },
       "error": null
     },
@@ -94,11 +94,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -108,7 +109,7 @@
         "date": "2026-12-25T07:40:07+00:00",
         "title": "Однажды Георгий исследовал Гавану в католическое Рождество."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -130,7 +131,7 @@
       "latest": {
         "url": "https://www.facebook.com/reel/1200179039135453",
         "date": "2026-12-25T09:38:43+00:00",
-        "title": "0:00 / 0:21"
+        "title": "Фото"
       },
       "error": null
     },
@@ -154,7 +155,7 @@
       "latest": {
         "url": "https://www.facebook.com/grigusa/posts/pfbid0gqFW2cKq93XXpDjzQR4HzVKFPajJEdPZUSqTYQCqAKZxkhtzm7Xt4yWp7RyE2Q6Hl",
         "date": "2026-12-24T23:03:30+00:00",
-        "title": "Alex Grigoryev"
+        "title": "Фото"
       },
       "error": null
     },
@@ -190,13 +191,14 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 1,
       "latest": {
@@ -204,7 +206,7 @@
         "date": "2026-12-25T10:41:37+00:00",
         "title": "Когда забыл отключить звук камеры"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "telegram",
@@ -220,7 +222,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 47,
+      "in_feed": 46,
       "latest": {
         "url": "https://t.me/prykhodkopolska/646",
         "date": "2026-12-24T15:11:06+00:00",
@@ -242,11 +244,33 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 253,
+      "in_feed": 242,
       "latest": {
         "url": "https://t.me/murex77/12764",
         "date": "2026-12-25T06:54:29+00:00",
         "title": "Энергичный трек, что бы хватило сил на последнюю пятницу года."
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Пьяный мастер",
+      "source": "drunken_masta",
+      "feed_file": "feed-drunken-masta.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 17,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 12,
+      "latest": {
+        "url": "https://t.me/drunken_masta/7893",
+        "date": "2026-12-25T10:10:05+00:00",
+        "title": "«ВинЛаб» провел опрос о новогодних предпочтениях россиян, результаты которого порадовали и нас"
       },
       "error": null
     }
