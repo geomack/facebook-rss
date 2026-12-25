@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-25T11:05:58+00:00",
-  "run_id": "51774842481",
+  "built_at": "2026-12-25T11:10:02+00:00",
+  "run_id": "51775261339",
   "sources": [
     {
       "feed": "facebook",
@@ -100,7 +100,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 5,
       "latest": {
@@ -190,11 +190,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -204,7 +205,7 @@
         "date": "2026-12-25T10:41:37+00:00",
         "title": "Когда забыл отключить звук камеры"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "telegram",
@@ -220,7 +221,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 46,
+      "in_feed": 44,
       "latest": {
         "url": "https://t.me/prykhodkopolska/646",
         "date": "2026-12-24T15:11:06+00:00",
@@ -242,7 +243,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 242,
+      "in_feed": 232,
       "latest": {
         "url": "https://t.me/murex77/12764",
         "date": "2026-12-25T06:54:29+00:00",
@@ -269,6 +270,28 @@
         "url": "https://t.me/drunken_masta/7893",
         "date": "2026-12-25T10:10:05+00:00",
         "title": "«ВинЛаб» провел опрос о новогодних предпочтениях россиян, результаты которого порадовали и нас"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Khavr History",
+      "source": "khavrhistory",
+      "feed_file": "feed-khavrhistory.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 18,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 12,
+      "latest": {
+        "url": "https://t.me/KhavrHistory/11294",
+        "date": "2026-12-25T09:04:19+00:00",
+        "title": "Древнейшая книга Европы сохранилась благодаря тому, что была сожжена на костре македонского…"
       },
       "error": null
     }
