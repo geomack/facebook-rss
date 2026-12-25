@@ -39,6 +39,11 @@
       "url": "https://www.facebook.com/grigusa",
       "enabled": true,
       "login_failures": 0
+    },
+    {
+      "name": "Serg Marco",
+      "url": "https://www.facebook.com/serg.marco",
+      "enabled": true
     }
   ],
   "posts_per_page": 3
