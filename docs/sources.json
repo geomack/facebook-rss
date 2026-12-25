@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-25T15:50:03+00:00",
-  "run_id": "51809541594",
+  "built_at": "2026-12-25T17:39:48+00:00",
+  "run_id": "51823001230",
   "sources": [
     {
       "feed": "facebook",
@@ -71,7 +71,7 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 5,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
@@ -119,17 +119,17 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 5,
+      "found": 3,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 10,
+      "in_feed": 11,
       "latest": {
-        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid0PsbV7BRmK8kZrsHz12BFrXw56sUGatH4RUnXBFppp8n1vcFYLGkHqca42sWtpdnkl",
-        "date": "2026-12-25T15:50:03+00:00",
+        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid0X2GR3wo8AzmuBiUZMfofPuE5rVVvPHVKjhzqyry19suNXBwD9xBJbWT65foVxwzDl",
+        "date": "2026-12-25T17:39:48+00:00",
         "title": "Фото"
       },
       "error": null
@@ -190,22 +190,21 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 3,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 2,
+      "in_feed": 3,
       "latest": {
-        "url": "https://www.facebook.com/duhovnosti/posts/pfbid02jMvH6og6M1RisJkaQHxrbzwJcwGGu9QGLsH4CGLrNheZVtaocXHjpwYFWE2iJP18l",
-        "date": "2026-12-25T13:39:25+00:00",
-        "title": "Фото"
+        "url": "https://www.facebook.com/duhovnosti/posts/pfbid0TRnRqpNG5Pr6gw5JYRP8hek7zCoeNzhWCt9WzANoveJnvy8X9gtMXccE3BNchyaZl",
+        "date": "2026-12-25T17:39:48+00:00",
+        "title": "Что еще надо для счастья?"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "telegram",
