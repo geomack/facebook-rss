@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-25T11:39:25+00:00",
-  "run_id": "51778929551",
+  "built_at": "2026-12-25T13:39:25+00:00",
+  "run_id": "51793448949",
   "sources": [
     {
       "feed": "facebook",
@@ -71,7 +71,7 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 4,
+      "found": 5,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
@@ -191,18 +191,19 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 4,
+      "found": 3,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 1,
+      "in_feed": 2,
       "latest": {
-        "url": "https://www.facebook.com/duhovnosti/posts/pfbid09wmWW3erAUkbX2eyPTFdsoeYzW8PdrvYfnYFXZ2rr6YanxzSfqXkMX4jJoSrKKf1l",
-        "date": "2026-12-25T10:41:37+00:00",
-        "title": "Когда забыл отключить звук камеры"
+        "url": "https://www.facebook.com/duhovnosti/posts/pfbid02jMvH6og6M1RisJkaQHxrbzwJcwGGu9QGLsH4CGLrNheZVtaocXHjpwYFWE2iJP18l",
+        "date": "2026-12-25T13:39:25+00:00",
+        "title": "Фото"
       },
       "error": null
     },
@@ -242,7 +243,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 232,
+      "in_feed": 231,
       "latest": {
         "url": "https://t.me/murex77/12764",
         "date": "2026-12-25T06:54:29+00:00",
@@ -259,16 +260,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 17,
+      "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 0,
-      "in_feed": 12,
+      "new": 1,
+      "updated": 1,
+      "in_feed": 13,
       "latest": {
-        "url": "https://t.me/drunken_masta/7893",
-        "date": "2026-12-25T10:10:05+00:00",
-        "title": "«ВинЛаб» провел опрос о новогодних предпочтениях россиян, результаты которого порадовали и нас"
+        "url": "https://t.me/drunken_masta/7895",
+        "date": "2026-12-25T12:35:09+00:00",
+        "title": "Эволюция Виталия Милонова за два года: от борделя до храма."
       },
       "error": null
     },
