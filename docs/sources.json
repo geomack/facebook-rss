@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-25T01:38:37+00:00",
-  "run_id": "51702966687",
+  "built_at": "2026-12-25T03:38:37+00:00",
+  "run_id": "51718227231",
   "sources": [
     {
       "feed": "facebook",
@@ -124,7 +124,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 7,
       "latest": {
@@ -193,7 +193,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 5,
       "in_feed": 251,
       "latest": {
         "url": "https://t.me/murex77/12753",
