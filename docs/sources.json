@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-25T11:00:56+00:00",
-  "run_id": "51774150368",
+  "built_at": "2026-12-25T11:05:58+00:00",
+  "run_id": "51774842481",
   "sources": [
     {
       "feed": "facebook",
@@ -94,22 +94,21 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 4,
+      "in_feed": 5,
       "latest": {
-        "url": "https://www.facebook.com/george.zotov.5/posts/pfbid0f3B2DU4cQFZitatmzemF3AyuZQ2ypeFsGJ2bRqoQnHYECMZxE8eA9Ckpoe71Qj14l",
-        "date": "2026-12-25T07:40:07+00:00",
-        "title": "Однажды Георгий исследовал Гавану в католическое Рождество."
+        "url": "https://www.facebook.com/george.zotov.5/posts/pfbid02saJgpsMD5dnx9zKW1fxAfUYTwAMmfkKLDcLXH31XnLkXuGfNayQ76GCerM8kqYvl",
+        "date": "2026-12-25T11:05:58+00:00",
+        "title": "Однажды Георгий ещё раз поблагодарил читателей за помощь проекту к 35-летию распада СССР."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -191,12 +190,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -206,7 +204,7 @@
         "date": "2026-12-25T10:41:37+00:00",
         "title": "Когда забыл отключить звук камеры"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "telegram",
@@ -264,7 +262,7 @@
       "found": 17,
       "selected": 12,
       "access_attempts": [],
-      "new": 12,
+      "new": 0,
       "updated": 0,
       "in_feed": 12,
       "latest": {
