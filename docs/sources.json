@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-25T03:38:37+00:00",
-  "run_id": "51718227231",
+  "built_at": "2026-12-25T05:38:39+00:00",
+  "run_id": "51733136750",
   "sources": [
     {
       "feed": "facebook",
@@ -119,7 +119,7 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 5,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
@@ -172,7 +172,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 49,
+      "in_feed": 47,
       "latest": {
         "url": "https://t.me/prykhodkopolska/646",
         "date": "2026-12-24T15:11:06+00:00",
@@ -192,13 +192,13 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 5,
-      "in_feed": 251,
+      "new": 10,
+      "updated": 2,
+      "in_feed": 253,
       "latest": {
-        "url": "https://t.me/murex77/12753",
-        "date": "2026-12-24T04:08:07+00:00",
-        "title": "(С тех пор как мой дом сгорел,"
+        "url": "https://t.me/murex77/12763",
+        "date": "2026-12-25T04:11:07+00:00",
+        "title": "А какие ошибки выжившего вы допускали в этом году?"
       },
       "error": null
     }
