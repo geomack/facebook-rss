@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-25T05:38:39+00:00",
-  "run_id": "51733136750",
+  "built_at": "2026-12-25T06:21:30+00:00",
+  "run_id": "51738521813",
   "sources": [
     {
       "feed": "facebook",
@@ -118,11 +118,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -132,7 +133,7 @@
         "date": "2026-12-25T01:38:37+00:00",
         "title": "Фото"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -142,11 +143,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -156,7 +158,7 @@
         "date": "2026-12-24T23:03:30+00:00",
         "title": "Alex Grigoryev"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "telegram",
@@ -192,8 +194,8 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 10,
-      "updated": 2,
+      "new": 0,
+      "updated": 0,
       "in_feed": 253,
       "latest": {
         "url": "https://t.me/murex77/12763",
