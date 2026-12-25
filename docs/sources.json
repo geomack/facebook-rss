@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-25T15:39:19+00:00",
-  "run_id": "51808224743",
+  "built_at": "2026-12-25T15:50:03+00:00",
+  "run_id": "51809541594",
   "sources": [
     {
       "feed": "facebook",
@@ -119,17 +119,17 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 4,
+      "found": 5,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 9,
+      "in_feed": 10,
       "latest": {
-        "url": "https://www.facebook.com/reel/1200179039135453",
-        "date": "2026-12-25T09:38:43+00:00",
+        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid0PsbV7BRmK8kZrsHz12BFrXw56sUGatH4RUnXBFppp8n1vcFYLGkHqca42sWtpdnkl",
+        "date": "2026-12-25T15:50:03+00:00",
         "title": "Фото"
       },
       "error": null
@@ -190,11 +190,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -204,7 +205,7 @@
         "date": "2026-12-25T13:39:25+00:00",
         "title": "Фото"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "telegram",
@@ -219,7 +220,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 44,
       "latest": {
         "url": "https://t.me/prykhodkopolska/646",
@@ -262,8 +263,8 @@
       "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 1,
+      "new": 0,
+      "updated": 0,
       "in_feed": 14,
       "latest": {
         "url": "https://t.me/drunken_masta/7897",
