@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-25T13:39:25+00:00",
-  "run_id": "51793448949",
+  "built_at": "2026-12-25T15:39:19+00:00",
+  "run_id": "51808224743",
   "sources": [
     {
       "feed": "facebook",
@@ -194,10 +194,9 @@
       "found": 3,
       "selected": 1,
       "access_attempts": [
-        "login_required",
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 2,
       "latest": {
@@ -243,7 +242,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 231,
+      "in_feed": 230,
       "latest": {
         "url": "https://t.me/murex77/12764",
         "date": "2026-12-25T06:54:29+00:00",
@@ -265,11 +264,11 @@
       "access_attempts": [],
       "new": 1,
       "updated": 1,
-      "in_feed": 13,
+      "in_feed": 14,
       "latest": {
-        "url": "https://t.me/drunken_masta/7895",
-        "date": "2026-12-25T12:35:09+00:00",
-        "title": "Эволюция Виталия Милонова за два года: от борделя до храма."
+        "url": "https://t.me/drunken_masta/7897",
+        "date": "2026-12-25T14:50:12+00:00",
+        "title": "Онищенко потребовал запретить детское шампанское"
       },
       "error": null
     },
