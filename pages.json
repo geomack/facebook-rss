@@ -32,13 +32,13 @@
       "enabled": true,
       "name": "Саша Кац",
       "url": "https://www.facebook.com/sasa.kac.126165",
-      "login_failures": 1
+      "login_failures": 0
     },
     {
       "name": "Alex Grygoriev",
       "url": "https://www.facebook.com/grigusa",
       "enabled": true,
-      "login_failures": 1
+      "login_failures": 0
     }
   ],
   "posts_per_page": 3
