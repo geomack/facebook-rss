@@ -209,43 +209,75 @@ if (typeof document !== 'undefined') {
     }
     busy = true;
     byId('refresh').disabled = addForm.querySelector('button').disabled = true;
-    addForm.querySelector('button').textContent = 'Работаю, жди вердикт…';
     render();
+    const startedAt = Date.now();
+    const elapsed = () => Math.floor((Date.now() - startedAt) / 1000);
+    const say = text => {
+      progress.textContent = text + ' Прошло ' + elapsed() + ' с.';
+      addForm.querySelector('button').textContent = 'Работаю… ' + elapsed() + ' с';
+    };
     let runId;
     try {
-      progress.textContent = 'Запускаю сборку…';
-      const started = await github('/actions/workflows/rss.yml/dispatches', token, {
-        ref: 'main', inputs, return_run_details: true
-      });
-      runId = started.workflow_run_id;
-      if (!runId) throw new Error('GitHub принял запуск. Результат появится в таблице после публикации.');
-      const expires = Date.now() + 12 * 60 * 1000;
-      while (Date.now() < expires) {
-        await delay(6000);
-        const data = await github('/actions/runs/' + runId, token);
-        if (data.status !== 'completed') {
-          progress.textContent = data.status === 'in_progress' ? 'Проверяю источники и собираю RSS…' : 'Сборка в очереди…';
-          continue;
-        }
-        if (data.conclusion !== 'success') throw new Error(
-          data.conclusion === 'cancelled' ? 'Запуск отменён.' : 'Сборка завершилась с ошибкой (' + data.conclusion + ').'
-        );
-        progress.textContent = 'Сборка готова. Жду публикации RSS…';
-        const published = await report().catch(() => null);
-        if (published && Number(published.run_id) === Number(runId)) {
-          progress.textContent = 'RSS опубликован. Новых записей в этой сборке: ' +
-            sources.reduce((total, row) => total + row.new, 0) + '.';
-          if (addedSource) {
+      // Builds run strictly one at a time and GitHub cancels a queued run
+      // when a newer one queues behind the same group, so a cancelled add
+      // is re-dispatched automatically instead of dying silently.
+      for (let attempt = 1; attempt <= 4; attempt++) {
+        say(attempt === 1 ? 'Запускаю сборку…' :
+          'Предыдущий запуск вытеснила другая сборка, запускаю снова, попытка ' + attempt + '…');
+        const started = await github('/actions/workflows/rss.yml/dispatches', token, {
+          ref: 'main', inputs, return_run_details: true
+        });
+        runId = started.workflow_run_id;
+        if (!runId) throw new Error('GitHub принял запуск, но не вернул его номер. Обнови страницу через пару минут.');
+        const expires = Date.now() + 15 * 60 * 1000;
+        let cancelled = false;
+        while (Date.now() < expires) {
+          await delay(5000);
+          // The source may already be published by a parallel build; that
+          // is success even if this exact run has not finished.
+          const published = await report().catch(() => null);
+          const row = addedSource && sources.find(r => r.source === addedSource);
+          if (row && row.checked && published &&
+              new Date(published.built_at).getTime() >= startedAt - 120000) {
+            progress.textContent = 'Готово за ' + elapsed() + ' с. RSS опубликован.';
             highlightSource = addedSource;
             render();
-            showVerdict(verdictFor(sources.find(row => row.source === addedSource)));
+            showVerdict(verdictFor(row));
             const rowEl = table.querySelector('.highlight');
             if (rowEl) rowEl.scrollIntoView({ block: 'center', behavior: 'smooth' });
+            return true;
           }
-          return true;
+          const data = await github('/actions/runs/' + runId, token);
+          if (data.status !== 'completed') {
+            say(data.status === 'in_progress'
+              ? 'Проверяю источники и собираю RSS…'
+              : 'Сборка в очереди за другой сборкой, это нормально…');
+            continue;
+          }
+          if (data.conclusion === 'cancelled') { cancelled = true; break; }
+          if (data.conclusion !== 'success') throw new Error(
+            'Сборка завершилась с ошибкой (' + data.conclusion + ').');
+          say('Сборка готова, жду публикации RSS…');
+          const after = await report().catch(() => null);
+          if (after && Number(after.run_id) === Number(runId)) {
+            progress.textContent = 'Готово за ' + elapsed() + ' с. RSS опубликован.';
+            if (addedSource) {
+              highlightSource = addedSource;
+              render();
+              showVerdict(verdictFor(sources.find(r => r.source === addedSource)));
+            }
+            return true;
+          }
         }
+        if (!cancelled) break;
       }
-      throw new Error('Публикация ещё не подтверждена. Таблица продолжит обновляться.');
+      const row = addedSource && sources.find(r => r.source === addedSource);
+      if (row) {
+        showVerdict(verdictFor(row));
+        progress.textContent = 'Источник в таблице ниже, вердикт выше. Сборка заняла дольше обычного.';
+        return true;
+      }
+      throw new Error('Сборка заняла дольше 15 минут. Источник мог добавиться, обнови страницу и посмотри таблицу.');
     } catch (error) {
       progress.textContent = error.message;
       if (runId) {
