@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-25T07:40:07+00:00",
-  "run_id": "51748645926",
+  "built_at": "2026-12-25T09:38:43+00:00",
+  "run_id": "51764143252",
   "sources": [
     {
       "feed": "facebook",
@@ -71,18 +71,18 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 3,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 1,
+      "in_feed": 2,
       "latest": {
-        "url": "https://www.facebook.com/borisakunin/posts/pfbid02BH62d5U2BEMw3tyBPepzFXjPmwN8GASWqmSkuoYax1pbJ88H8kojJNgeWx6NCabal",
-        "date": "2026-12-24T08:58:28+00:00",
-        "title": "Я продолжаю ходить с работой в Лувр."
+        "url": "https://www.facebook.com/reel/1870689643973458",
+        "date": "2026-12-25T09:38:43+00:00",
+        "title": "Как-то так:"
       },
       "error": null
     },
@@ -100,7 +100,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 4,
       "latest": {
@@ -119,18 +119,18 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 3,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 8,
+      "in_feed": 9,
       "latest": {
-        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid0bvRwg3ybxEMfx61kjyAxV3crjrneMQbTyrgwgEbzNxynBFjRdF7tcSg8jdUJH53cl",
-        "date": "2026-12-25T07:40:07+00:00",
-        "title": "Фото"
+        "url": "https://www.facebook.com/reel/1200179039135453",
+        "date": "2026-12-25T09:38:43+00:00",
+        "title": "0:00 / 0:21"
       },
       "error": null
     },
@@ -171,7 +171,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 47,
       "latest": {
         "url": "https://t.me/prykhodkopolska/646",
@@ -192,7 +192,7 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 253,
       "latest": {
