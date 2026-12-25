@@ -331,6 +331,9 @@ def process(observations):
             continue
         if not saved.get("message_only"):
             saved["text"] = clean_text(saved.get("text", ""), saved.get("source", "Facebook"))
+        if saved.get("images") and "\n" not in saved.get("text", "") \
+                and len(saved.get("text", "").split()) <= 3:
+            saved["text"] = "Фото"
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     # Identity index so a rediscovered post under a new permalink variant
     # merges into the item readers already have instead of duplicating.
@@ -364,8 +367,11 @@ def process(observations):
             message_only = bool(post.get("message_only"))
             content = clean_text(post.get("text"), source, article_text=not message_only)
             images = [u for u in (post.get("images") or []) if str(u).startswith("https://")][:10]
-            if not content and images:
-                content = "Фото"
+            if images and (not content or len(content.split()) <= 3):
+                # Name-only leftovers of profile-picture updates and the
+                # like: publish the photo itself, not a fake text post.
+                if not content or "\n" not in content:
+                    content = "Фото"
             if not content or (not message_only and content.lower() in ("like", "comment", "share")):
                 continue
             identity = facebook_identity_key(source, content)
