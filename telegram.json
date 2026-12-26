@@ -54,6 +54,11 @@
       "name": "Контент Антона Тарасова",
       "username": "undisrupttg",
       "enabled": true
+    },
+    {
+      "name": "Душнильные беруши",
+      "username": "berdushi",
+      "enabled": true
     }
   ],
   "initial_posts_per_channel": 12

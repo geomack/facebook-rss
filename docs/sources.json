@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T22:15:38+00:00",
-  "run_id": "52016440634",
+  "built_at": "2026-12-26T22:17:59+00:00",
+  "run_id": "52016510621",
   "sources": [
     {
       "feed": "facebook",
@@ -119,12 +119,12 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 3,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 19,
       "latest": {
@@ -190,11 +190,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -204,7 +205,7 @@
         "date": "2026-12-26T22:08:25+00:00",
         "title": "Начинай своё утро с похода в правильный магазин"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "telegram",
@@ -219,8 +220,8 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 12,
-      "in_feed": 44,
+      "updated": 0,
+      "in_feed": 43,
       "latest": {
         "url": "https://t.me/prykhodkopolska/650",
         "date": "2026-12-26T21:15:46+00:00",
@@ -241,8 +242,8 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 12,
-      "in_feed": 190,
+      "updated": 0,
+      "in_feed": 189,
       "latest": {
         "url": "https://t.me/murex77/12770",
         "date": "2026-12-26T04:07:07+00:00",
@@ -263,7 +264,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 12,
+      "updated": 0,
       "in_feed": 14,
       "latest": {
         "url": "https://t.me/drunken_masta/7897",
@@ -307,7 +308,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 12,
+      "updated": 0,
       "in_feed": 13,
       "latest": {
         "url": "https://t.me/kaostap/10179",
@@ -329,7 +330,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 12,
+      "updated": 0,
       "in_feed": 13,
       "latest": {
         "url": "https://t.me/disruptors_official/4259",
@@ -351,7 +352,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 12,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -369,7 +370,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 12,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -387,7 +388,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 12,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/undisruptwork/224",
@@ -409,7 +410,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 12,
+      "updated": 0,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/anxious_productivity/768",
@@ -431,12 +432,34 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 12,
+      "updated": 0,
       "in_feed": 8,
       "latest": {
         "url": "https://t.me/undisrupttg/365",
         "date": "2026-12-15T14:14:00+00:00",
         "title": "Конец года, чего только ни летит мне в личку."
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Душнильные беруши",
+      "source": "berdushi",
+      "feed_file": "feed-berdushi.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 20,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 2,
+      "latest": {
+        "url": "https://t.me/berdushi/454",
+        "date": "2026-12-18T06:53:24+00:00",
+        "title": "мем взят из @cringedep"
       },
       "error": null
     }
