@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T11:05:20+00:00",
-  "run_id": "51938383692",
+  "built_at": "2026-12-26T11:39:10+00:00",
+  "run_id": "51942115603",
   "sources": [
     {
       "feed": "facebook",
@@ -166,12 +166,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -181,7 +180,7 @@
         "date": "2026-12-25T10:23:04+00:00",
         "title": "Новий мідлстрайк Thor полетів поповнювати особовий склад Хельхейма."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -191,12 +190,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -206,7 +204,7 @@
         "date": "2026-12-26T09:39:10+00:00",
         "title": "Когда соревнуешься с другом, кто дольше сможет не дышать"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "telegram",
@@ -221,7 +219,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 44,
       "latest": {
         "url": "https://t.me/prykhodkopolska/646",
@@ -265,7 +263,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 1,
       "in_feed": 14,
       "latest": {
         "url": "https://t.me/drunken_masta/7897",
@@ -286,7 +284,7 @@
       "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 13,
       "latest": {
