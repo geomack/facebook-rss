@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-25T23:39:06+00:00",
-  "run_id": "51865251287",
+  "built_at": "2026-12-26T01:40:18+00:00",
+  "run_id": "51878489205",
   "sources": [
     {
       "feed": "facebook",
@@ -32,6 +32,7 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -74,6 +75,7 @@
       "found": 5,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -98,6 +100,7 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -122,9 +125,10 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 12,
       "latest": {
@@ -146,9 +150,10 @@
       "found": 3,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 4,
       "latest": {
@@ -170,6 +175,7 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -194,6 +200,7 @@
       "found": 5,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
