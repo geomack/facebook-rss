@@ -9,7 +9,7 @@
       "enabled": true,
       "name": "Peter Chernyshov",
       "url": "https://www.facebook.com/peter.chernyshov",
-      "login_failures": 1
+      "login_failures": 0
     },
     {
       "enabled": false,
@@ -20,13 +20,13 @@
       "enabled": true,
       "name": "Акунин Чхартишвили",
       "url": "https://www.facebook.com/borisakunin",
-      "login_failures": 1
+      "login_failures": 0
     },
     {
       "enabled": true,
       "name": "George Zotov",
       "url": "https://www.facebook.com/george.zotov.5",
-      "login_failures": 1
+      "login_failures": 0
     },
     {
       "enabled": true,
@@ -38,13 +38,13 @@
       "name": "Alex Grygoriev",
       "url": "https://www.facebook.com/grigusa",
       "enabled": true,
-      "login_failures": 1
+      "login_failures": 0
     },
     {
       "name": "Serg Marco",
       "url": "https://www.facebook.com/serg.marco",
       "enabled": true,
-      "login_failures": 1
+      "login_failures": 0
     },
     {
       "name": "Духовность †",
