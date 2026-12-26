@@ -182,3 +182,14 @@ class JunkPostTest(unittest.TestCase):
     def test_real_text_survives_badge_line(self):
         raw = "Автор\nAccounts with a verified badge have been authenticated.\nНастоящий текст поста."
         self.assertIn("Настоящий текст", rss_monitor.clean_text(raw, "Автор"))
+
+
+class TelegramReplyAndVideoTest(unittest.TestCase):
+    def test_post_html_video_player(self):
+        html = rss_monitor.post_html({
+            "text": "Видео", "url": "https://t.me/x/1", "source_type": "telegram",
+            "videos": ["https://cdn.example.com/v.mp4"],
+            "images": ["https://cdn.example.com/p.jpg"]})
+        self.assertIn('<video controls', html)
+        self.assertIn('src="https://cdn.example.com/v.mp4"', html)
+        self.assertIn('poster="https://cdn.example.com/p.jpg"', html)

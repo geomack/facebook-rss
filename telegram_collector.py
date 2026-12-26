@@ -36,7 +36,12 @@ def collect_channel(channel, initial_limit):
         post_id = node.get("data-post", "")
         if not re.fullmatch(re.escape(username) + r"/\d+", post_id, flags=re.I):
             continue
-        content_node = node.select_one(".tgme_widget_message_text") or node.select_one(".tgme_widget_message_caption")
+        # A reply/quote block also carries .tgme_widget_message_text
+        # (js-message_reply_text) and comes first in the DOM; the post's
+        # own text is js-message_text. Picking the first match published
+        # the quoted post instead of the actual one.
+        content_node = (node.select_one(".tgme_widget_message_text.js-message_text")
+                        or node.select_one(".tgme_widget_message_caption"))
         content = ""
         if content_node is not None:
             for line_break in content_node.find_all("br"):
@@ -56,6 +61,11 @@ def collect_channel(channel, initial_limit):
             match = re.search(r"url\(['\"]?([^'\")]+)", wrap.get("style", ""))
             if match and match.group(1) not in images:
                 images.append(match.group(1))
+        videos = []
+        for video in node.select("video[src]"):
+            src = video.get("src", "")
+            if src.startswith("https://") and src not in videos:
+                videos.append(src)
         if not content and not media:
             continue
         content = content or media
@@ -76,6 +86,7 @@ def collect_channel(channel, initial_limit):
             "published_at": published,
             "media": media,
             "images": images[:10],
+            "videos": videos[:4],
         }
     entries = sorted(items.values(), key=lambda x: int(x["url"].rsplit("/", 1)[-1]))
     if not nodes and not soup.select_one(".tgme_channel_info"):

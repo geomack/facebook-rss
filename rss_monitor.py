@@ -134,11 +134,18 @@ def post_html(item):
         for paragraph in paragraphs if paragraph.strip()
     )
 
-    for image_url in item.get("images") or []:
-        if str(image_url).startswith("https://"):
-            html += ('<p><img src="' + escape(image_url, quote=True) +
-                     '" alt="" style="max-width:100%"/></p>')
-    if telegram and item.get("media") and not item.get("images"):
+    videos = [u for u in (item.get("videos") or []) if str(u).startswith("https://")]
+    images = [u for u in (item.get("images") or []) if str(u).startswith("https://")]
+    for index, video_url in enumerate(videos):
+        poster = (' poster="' + escape(images[index], quote=True) + '"'
+                  if index < len(images) else "")
+        html += ('<p><video controls preload="metadata" src="' +
+                 escape(video_url, quote=True) + '"' + poster +
+                 ' style="max-width:100%"></video></p>')
+    for image_url in images[len(videos):] if videos else images:
+        html += ('<p><img src="' + escape(image_url, quote=True) +
+                 '" alt="" style="max-width:100%"/></p>')
+    if telegram and item.get("media") and not images and not videos:
         html += '<p><a href="' + escape(item["url"], quote=True) + '">Открыть медиа в Telegram</a></p>'
     return html
 
@@ -264,8 +271,12 @@ def build_feed(items, *, title, site_url, feed_url, description, icon_url,
         html = post_html(item)
         ET.SubElement(node, "description").text = html
         ET.SubElement(node, "{" + CONTENT_NS + "}encoded").text = html
+        videos = [u for u in (item.get("videos") or []) if str(u).startswith("https://")]
         images = [u for u in (item.get("images") or []) if str(u).startswith("https://")]
-        if images:
+        if videos:
+            ET.SubElement(node, "enclosure", url=videos[0], type="video/mp4", length="0")
+            ET.SubElement(node, "{" + MEDIA_NS + "}content", url=videos[0], medium="video")
+        elif images:
             ET.SubElement(node, "enclosure", url=images[0], type="image/jpeg", length="0")
             ET.SubElement(node, "{" + MEDIA_NS + "}content", url=images[0], medium="image")
     return ET.tostring(rss, encoding="utf-8", xml_declaration=True)
@@ -426,7 +437,7 @@ def process(observations):
                     telegram_new += 1
                     new_by_source["telegram", source_id] += 1
                 else:
-                    if any(item.get(field) != existing[url].get(field) for field in ("text", "media", "images")):
+                    if any(item.get(field) != existing[url].get(field) for field in ("text", "media", "images", "videos")):
                         updated_by_source["telegram", source_id] += 1
                     existing[url].update(item)
     print(f"TELEGRAM_RSS: candidates={telegram_candidates} new={telegram_new}", flush=True)
