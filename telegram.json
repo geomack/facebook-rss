@@ -69,6 +69,11 @@
       "name": "КПНВСЛСД",
       "username": "whalesgohigh",
       "enabled": true
+    },
+    {
+      "name": "ЗИ с Лысым Комрадом",
+      "username": "popscienceru",
+      "enabled": true
     }
   ],
   "initial_posts_per_channel": 12
