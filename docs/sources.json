@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T22:50:34+00:00",
-  "run_id": "52020420296",
+  "built_at": "2026-12-26T23:39:24+00:00",
+  "run_id": "52025929359",
   "sources": [
     {
       "feed": "facebook",
@@ -126,11 +126,11 @@
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 21,
+      "in_feed": 22,
       "latest": {
-        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid022ftY8PVW82TEEPbLVfvV758R1qQiFNBVTqvd9PW7WKiWoevBZiRsLwd9ncwcAJ2bl",
-        "date": "2026-12-26T22:50:34+00:00",
-        "title": "Фото"
+        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid037337zx4veYE57LbRcd5x8LjZyTLYoM6ov6BTXvK2z5UeDTmCV5MhdGLRoaUEXSzKl",
+        "date": "2026-12-26T23:39:24+00:00",
+        "title": "What they are talking about??"
       },
       "error": null
     },
@@ -307,7 +307,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 13,
       "latest": {
         "url": "https://t.me/kaostap/10179",
@@ -562,7 +562,7 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 12,
+      "new": 0,
       "updated": 0,
       "in_feed": 12,
       "latest": {
