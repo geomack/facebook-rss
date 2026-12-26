@@ -1,5 +1,148 @@
 [
   {
+    "url": "https://t.me/new_yorko_times/413",
+    "source": "Нью Йорко Таймс",
+    "source_type": "telegram",
+    "title": "Нью Йорко Таймс: Бухой голландец опоздал на поезд и прошел 40км до дома. Если он еще и спешил, то это 2-я пульсовая зона, самая",
+    "text": "Бухой голландец опоздал на поезд и прошел 40км до дома. Если он еще и спешил, то это 2-я пульсовая зона, самая полезная нагрузка. Так что не показывай мне свою страву и фитнес-агентов, жеребец! (сам пилю агента, так что комент самому себе)",
+    "published_at": "2026-05-13T06:07:44+00:00",
+    "media": "Фото",
+    "images": [
+      "https://cdn4.telesco.pe/file/ECphC2YqknwBCX7esi0ebZ16nwK80IwX9-QqzaHS5mKtxlZwBROzM2wefq-aeepVZrE2fryVK_xUYZNQ01QEXNHLuiUsxFsAaOJtHN6AHio5ahOucweTDTZn8htB1voIYviTbWX3zkbfeeby97xWP6BJ13VElL31k8f6tl_i8i7iwWHULfkIB9tkQo_KzaEETEQq-V3-KELEJ5NsUHRQyl_YpelHgmMW7vrJ1G4rTMi03g5KFH4ELK3Yz6SUJdOBKYXO91711fP8k9PhNk8hQUWKMULHo1c6zvG1J2T3kurgY6QJpi_sNcsOwI4GskYqR0FS6BMp8MIVkfRLq4PzIA.jpg"
+    ],
+    "first_seen": "2026-12-26T12:18:24+00:00"
+  },
+  {
+    "url": "https://t.me/new_yorko_times/414",
+    "source": "Нью Йорко Таймс",
+    "source_type": "telegram",
+    "title": "Нью Йорко Таймс: Как я анализирую беговую статистику в Gemini",
+    "text": "Как я анализирую беговую статистику в Gemini\n#life #ai \n\nПоделюсь, что пока навайбкодил для анализа своего бега, а для 3-4 интересующихся вынесу в коменты свою унылую драму про спорт, бег и травмы. \n\nДля анализа своего бега я пока не увидел необходимости в каких-либо агентах, собственно агентность тут не особо нужна, меня пока полностью устраивает просто чат в Gemini (помимо живого тренера, конечно). Просто хочется уметь в этот чат подтягивать последнюю стату. Сделать это можно по-разному, я пока собрал ETL, который тащит данные из Garmin в гугл щит 🌿. \n\nВ целом у Garmin классный неофициальный API garminconnect, самой сложной частью было что-то записать в щит – с этим гуглеру пришлось изрядно повозиться 🤣  Но в целом указываешь свою учетку Garmin, ID щита – и в него начнет падать стата по тренировкам (дистанция, средний пульс, скорость и тд). Прицепил старый-добрый crontab, чтоб обновлять табличку, good enough. \n\nДалее в Gemini я собрал Gem, в контекст ему положил книгу \"от 800м до марафона\" автора Джека Дэниелса (ага, тут надо пошутить про имя автора), которую мой знакомый КМС Костя (привет!) рекомендовал как настольную для бегунов. Также в контексте указал ссылку на щит, ну и конечно, сам промпт для Gem-а прогнал через gemini, чтоб покрасивей было. Дальше в диалоге прошу прокомментировать последние результаты, мой LLM-ассистент начнет меня критиковать за низкий каденс или слишком высокий темп – критика обычно довольно нетривиальная, это тебе не \"Absolutely! You nailed this training like a champ!\" (кстати, все промпты, книга, диалоги – на русском, в языках Gemini особенно хорош). \n\nВ итоге Gemini может и план собрать, и обратную связь дать, и пояснить на основе книги. И все это станет сильнее, как сама модель обновится (альфа от foundation модели), что добавляет вопросов, зачем вообще специализированные решения нужны (тут можно было бы отвлечься, что так про многие стартапы можно сказать). \n\nКому надо – пользуйтесь. В целом все работает, какие-то глюки были, могу в коменты их вынести. Как и смехуёчки по теме.",
+    "published_at": "2026-05-18T14:45:04+00:00",
+    "media": null,
+    "images": [],
+    "first_seen": "2026-12-26T12:18:24+00:00"
+  },
+  {
+    "url": "https://t.me/new_yorko_times/415",
+    "source": "Нью Йорко Таймс",
+    "source_type": "telegram",
+    "title": "Нью Йорко Таймс: Google Cloud активно нанимает",
+    "text": "Google Cloud активно нанимает\n#career #google\n\nГугл жив, несмотря на утверждения об обратном, и у нас в облаке реорг. Бывает даже, что реорг это хорошо, мы увеличиваем поголовье FDE (Forward Deployed Engineering) втрое. Лидеры даже называют это не реоргом, а новой ставкой (bet). Мою команду Field Solution Architects тоже отрефакторят в FDE. \n\nЕсли я знаю про твою работу (особенно если мы знакомы и работали лично), могу зареферить. Если твой опыт идеально подходит и мы косвенно знакомы – тоже пиши. \n\nДля этого:\n\n - почитай про роль, в том числе в моих постах по тегу #google (Field Solution Architect, моя текущая роль – по сути то же, единственная разница: FDE - чуть меньше про прототипы и чуть больше про прод). Правда, термин FDE шире, чем FSA, не все вакансии на FDE будут именно в мою команду;\n - подбери подходящую вакансию с \"Forward Deployed Engineer\" на careers.google.com (до конца лета еще намного больше вакансий в Европе должно быть); \n - подшлифуй резюме и пришли мне @yurycorn. Лучше с коротким интро до 100 слов, почему матч (мне все равно для реферала надо это расписать).  \n\nКонечно, у гугла планка высокая, но при массовом хайринге даже я прошел есть хорошие шансы.  \n\nПо собесам будет примерно следующее (намеренно без деталей):\n\n - RRK (Role-Related Knowledge) – e2e кейс по дизайну агента или GenMedia (фото/видео и тд) решения на выбор, с симуляцией реального проекта с клиентом: scoping & discovery, какие вопросы задавать и тд, деплой, eval и поддержка в проде;\n - кодинг, по сути все еще литкод, для FDE планка чуть ниже, чем для SWE, хардов ожидать не стоит;\n - Leadership & googleyness (т.е. гугловский бихейв) – про это я писал немало #google и советовал канал экс-рекрутера гугла Jeff Sipe. Этот собес менеджеры проводят;\n - возможно, еще General Cognitive Ability (а-ля друг открывает магазин шоколада, посоветуй ему, как вести маркетинговые кампании), про это у Jeff Sipe тоже есть. Точно не знаю, будет ли, я этот собес не провожу.",
+    "published_at": "2026-05-22T10:45:35+00:00",
+    "media": null,
+    "images": [],
+    "first_seen": "2026-12-26T12:18:24+00:00"
+  },
+  {
+    "url": "https://t.me/new_yorko_times/418",
+    "source": "Нью Йорко Таймс",
+    "source_type": "telegram",
+    "title": "Нью Йорко Таймс: Травить байки перед 150 C-левалами",
+    "text": "Травить байки перед 150 C-левалами\n#coolstorybob \n\nСгонял на Cloud AI Live — флагманский ивент, который нидерландский Google проводит для клиентов. Вместе с коллегами показывали со сцены, как GenAI может облегчить жизнь условному CxO на его типичном забитом встречами дне (всякие подготовки к митингам, агентские воркфлоу для дейли-брифов, анализ конкурентов и вот это все).\nНо я решил разбавить душные слайды личной историей.\n\nС недавних пор я увлекся бегом и, как типичный любитель, поначалу бегал с очень низким каденсом (частотой шагов). Ну и закономерно стал убивать себе колени и суставы. Чтобы бегать эффективно и без травм, каденс надо поднимать примерно до 170+ шагов в минуту. Но стоит ли гнаться за элитой и выжимать 180+?\n\nЯ натравил Gemini Deep Research на эту задачу. Выяснилась интересная штука: у каденса есть свой sweet spot. Если поднимать его выше определенного порога, пульс начинает расти, а эффективность бега, наоборот, падает. \n\nЧтобы наглядно показать разницу между низким и высоким каденсом, мне пришлось прямо на сцене бегать туда-сюда. Это было импровизацией, и кажется, этот перформанс зашел аудитории намного лучше, чем графики. После выступления ко мне подошел CFO одной крупной голландской компании и попросил поделиться пдфкой Deep Research — оказалось, у него ровно та же беда с коленями и каденсом.\n\nЧто ж, даже на серьезных ивентах перед самой топовой аудиторией личные истории отлично работают. Можно разбавлять душноту.\n\nPS. Устроил быстрый опрос в зале: среди 150 топ-менеджеров регулярно (раза три в неделю) бегает около 10% человек. \nPPS. Ах да, женщин - всего 5-6 на всю толпу из 150. До гендерного баланса еще очень далеко 😕",
+    "published_at": "2026-06-15T15:33:11+00:00",
+    "media": "Фото",
+    "images": [
+      "https://cdn4.telesco.pe/file/jvFpp5qYGmm9ZxaKOHXr6U9eb3-oy1h12iNgw-4NXdjk8xC2eQV-4NRcJE5bM0H-YGUFAfAIZoghracjQTbIrLH8tCYrINKvL8OzdJX4KEmIvG5Lfd6adn6yATowlQv-TWq5fJEoUanJLL8QXlqnyJDkW_uefOqkPV1U97GpkNzBzmi1RdMHyLEBhRuDb1G5Dhn4z1l2Dirp8dN1xxqLdni48L9MbBgWvab9bK2klti1HL7J9k0J2DZ6O_mzjuBUIkdP2nrxl9AQ4Y8iPF88yA5S5ByNZg17uT9UZkPbrVuAY0_NVd5oRzCno198S7J9dewxki3TMs0OzBgVWXhvNA.jpg",
+      "https://cdn4.telesco.pe/file/VdRTy5C0GawPOGVdTXgY7OSMYbF4zzieMkD8IQlWadocf0CrvWLRFARFi9bCy6JruDChCsYvhStYutxozqlwmVztvdXTeP7qD_o1Q7BHI0ql2yS4XU1vSREgbZzVt1O0nbr8BoRQn5poFnSUiaL4t0aj4pf3wkPkVFwKFvn66eiDokQFTYDUAJdL8T-5dgpPAISJJWUuyOIHZjEYK1Ph1a7gM4ZNGyxSkQQmf_jtxW3_ulxGoQ_wxSTcg78lxX1KEpUkcNDShlRlchVFVwSX87A52KCkylDeyeI_c1Otx3Bm5e02UEaTtf9_EoWv-4BhOuUc9i-s8p8o1r_ZgkJB-w.jpg"
+    ],
+    "first_seen": "2026-12-26T12:18:24+00:00"
+  },
+  {
+    "url": "https://t.me/new_yorko_times/420",
+    "source": "Нью Йорко Таймс",
+    "source_type": "telegram",
+    "title": "Нью Йорко Таймс: Впечатления от full self-driving Теслы",
+    "text": "Впечатления от full self-driving Теслы\n#life\n\nВодить? Не моё! Несколько месяцев тестирую режим самоходной тачки (можно кидать в коменты Брюса Уиллиса, утирающегося купюрами). Ну что, водители автоматизируются даже быстрее разрабов. Я не ожидал, что оно заработает настолько круто и сразу. Первые пару дней ощущение просто магии. Будущее наступило! Так речь еще о Нидерландах с их бешеными велосипедистами, как вообще разрешили? (правда, Full Self-Driving пока разрешен временно, дальше в Брюсселе будут голосовать, одобрять ли его навсегда). \n\nОно точно уже лучше меня водит: более плавно, размеренно. Баги есть, но мелкие, не такие, чтоб прям машина на встречку вылетела. Из того, что пока заметил:\n- слишком вежливая; всё время уступая другим, порой может упустить свой съезд;\n- не всегда полосу правильно угадывает для поворота; \n- иногда совсем не может выбрать полосу, и в итоге дрочится мечется между ними раз 5-6 подряд, очень странно выглядит; \n- иногда не видит светофор-стрелку и тупит, не едет на зеленый;\n- что хуже, может под зеленую стрелку вкопаться, среагировав на основной красный свет, вот это уже чревато тем, что кто-то сзади въедет; \n- пару раз Тесла сбивалась с пути и паниковала - бросала режим FSD и вкапывалась;\n- ах да, паркуется пока все еще убого, даже я лучше паркуюсь. \n\nКак вы поняли, пока от тесел лучше подальше держаться. \n\nНо это все выглядит как мелочи, должны поправить. Каждый раз, когда режим FSD сбрасывается (например, если просто тормоз нажал), можно оставить голосом обратную связь о том, что произошло. Можно представить, какие у Теслы колоссальные объемы мультимодальных данных для дообучения. \n\nТут просится сравнение с разрабами: джун за Клод кодом и начинающий водитель за рулем самоходной Теслы - это похожие ситуации. У меня сейчас жена как раз учится водить, и за руль самоходной тачки я ее не сразу посажу. \n\nТакже очень сложно угадать, как наши дети будут учиться водить. Условно, лет через 20 большинство машин будут ездить сами (пусть даже как сейчас у Теслы на уровне L2 supervised), будут общаться друг с другом, чтоб предотвращать ДТП. Тогда кажется, аварии вообще почти до нуля можно свести. Хотя я не эксперт в автопилотах, так что это спекуляции. Понятно, что одни только юридические вопросы порешать - это на пару поколений может растянуться. Тут, к слову, посоветую выпуск подкаста Interesting Times “Why are we still driving”\n\nПс. Приятель работал в Тесле, лично с Маском, подтвердил слухи про Илона. Тот может собрать в команду в субботу, заявить «так блять… я щас сел в Теслу, она все еще хочет меня убить!». Может вырвать случайного разработчика: «вот Ты лично что сделал за последний месяц, чтоб Тесла никого не убивала?». Ну и под капотом, в коде и инфраструктуре такой бардак, приятель удивляется, как это все работает, как вообще полтора миллиона машин катаются по миру и не то чтобы каждый день кого-то давят. \n\nппс. Ладно, так уж и быть, поклянчу бусты, но чисто для реактов first world problems 🥹 и хохотуна el risitas 🤣",
+    "published_at": "2026-08-15T16:42:30+00:00",
+    "media": null,
+    "images": [],
+    "first_seen": "2026-12-26T12:18:24+00:00"
+  },
+  {
+    "url": "https://t.me/new_yorko_times/421",
+    "source": "Нью Йорко Таймс",
+    "source_type": "telegram",
+    "title": "Нью Йорко Таймс: Про собесы в Google на FDE с нанимающей стороны ",
+    "text": "Про собесы в Google на FDE с нанимающей стороны \n#google #interviews\n\nЯ тут активно собеседую в гугл на AI FDE. Мог бы написать, что сотни собесов провел, в реальности – 30. Немного расскажу про этот собес на Role Related Knowledge. В целом он на AI agentic system design, но с вкраплениями нашего любимого консалтинга. \n\nЮзкейс описывается очень расплывчато, буквально один абзац в духе “надо сделать агентную систему, чтоб повысить продуктивность в такой-то задаче”. \n\nДалее 3 части:\n - Scoping (15 мин)\n - MVP & system design (25 мин)\n - Evaluation, deployment & scalability (15 мин) \n\nТо есть в начале надо понизить энтропию, задать ключевые вопросы про проект. Тут в целом неплохо все справляются, хотя нередко упускают ключевые вопросы – каковы критерии успеха? Сколько времени есть на разработку? И тд. \n\nMVP & system design – предложить архитектуру, в целом не сильно отличается от классического ML сисздиза. Тут я часто вижу 2 сценария:\n - Cloud architect как из мема про Амазон: “фронтенд сюда, бэк такой, очередь добавим, load balancer и шардирование не забудем”. То есть в лего поиграли, а что, какая задача вообще решается? Как мы создадим драфт RFP, чтоб он был не совсем сгаллюцинированный? Кандидаты из этого кластера упускают AI engineering часть, видимо неявно полагая, что AI – магия, оно сработает само. \n - Еще есть крайность, когда на любой чих тебе расписывают рой агентов: один для чтения с google drive, второй для создания имейла, третий для краулинга инета. Зачем тут целая мульти-агентная система, а не просто агент с набором тулов – не могут пояснить.\n\nУ нас в кейсе где-то есть намеки на RAG, так что в качестве технического уточняющего вопроса я часто спрашиваю, как реализовать source attribution в классическом RAG – то есть как в нужном месте сослаться на релевантный документ и нужную часть в нем. В целом база (поясни просто, какую метадату надо хранить рядом с эмбеддингами), но оказывается, если чуть копнуть, уже примерно половина кандидатов толком не может пояснить. \n\nНаконец, часть про прод и evals – в целом довольно неплохо отвечают. Но тут тоже сразу заметно, кто реально настраивал условную телеметрию агентов, а кто про это в книжках прочитал. \n\nСтата пока такая: 3 strong hire, 4 hire, остальные – разные формы отказа. Это при том, что как мне кажется, я максимально лояльно собеседую, еще свежи в памяти собственные заходы по собесам. \n\nИз кеков: один товарищ предлагал взять последнюю крутейшую модель, например Gemini 1.5 Pro. Пришлось мне еще 40 минут вести собес, но уже все было понятно. А еще коллега отсобеседовал чела, все норм, оставил ревью, потом рекрутер написал, что это был бот. Еще моей коллеге кандидат уверенно заявил, что она секси, ну тоже no go.",
+    "published_at": "2026-09-10T15:45:08+00:00",
+    "media": null,
+    "images": [],
+    "first_seen": "2026-12-26T12:18:24+00:00"
+  },
+  {
+    "url": "https://t.me/new_yorko_times/422",
+    "source": "Нью Йорко Таймс",
+    "source_type": "telegram",
+    "title": "Нью Йорко Таймс: Мем, который я достаю за одну гуглплексную секунды, когда меня спрашивают, делаю ли я ангел-инвестиции",
+    "text": "Мем, который я достаю за одну гуглплексную секунды, когда меня спрашивают, делаю ли я ангел-инвестиции",
+    "published_at": "2026-09-18T10:19:19+00:00",
+    "media": "Фото",
+    "images": [
+      "https://cdn4.telesco.pe/file/WXAkWn84SnoLETZK7jy6sW_-oMy6PT_dDlA23gkW2ln1ac5OUh_yEwsyF59DGN50NT3TiiNO9njaCOznijX9u027UglMKCg2qG7CuAc3Yp8vXierGmfXB0qecxY51Q6O2SjXQHyLLxRWRmNS9jfeK9-FbaN4rr6NUOrpirDmiHZwS1OiPvEY6Tc4M1HwtewxVrSKB5puooCF-Vxc5O7288RummDKa819MHTGDI3km9AfXdbt1sO_VfnoXc0IdeoNRXkeFjyHbb7cyReRaDo3mMflHyquhvD_YvjKonLqghQh14eGY3hD11sHRxLQoUFxEAmanZxcdZY7svNT8qC4Rg.jpg"
+    ],
+    "first_seen": "2026-12-26T12:18:24+00:00"
+  },
+  {
+    "url": "https://t.me/new_yorko_times/423",
+    "source": "Нью Йорко Таймс",
+    "source_type": "telegram",
+    "title": "Нью Йорко Таймс: Видеопродакшн в стиле 3blue1brown с Gemini 4 ",
+    "text": "Видеопродакшн в стиле 3blue1brown с Gemini 4 \n#ml #courses #coolstorybob \n\nДавно чесались руки попробовать сделать видео в стиле Гранта Сандерсона — нашего светилы 3blue1brown (https://www.youtube.com/@3blue1brown), благо, и библиотека Manim есть для автоматизации этих чудо-анимаций. Думаю, LLM уже доросли до того, чтоб реально с этим помочь. А тут еще и Gemini 4 хотелось потестить. \n\nВ качестве фундамента я взял статью про классификацию и деревья решений из mlcourse.ai. Замысел был простой: выжать максимум из AI-ассистентов и посмотреть, насколько близко можно подползти к пайплайну «запрос -> готовое идеальное видео».\n\nПромпт был примерно такой: «Хочу безупречное видео по деревьям решений на основе статьи с mlcourse.ai в стиле 3b1b. Составь пошаговый план, используем нейронки по максимуму».\n\nДальше я в целом пошел по плану, оркестрируя 4-5 агентов в Claude Code и Antigravity с Gemini 4 Argon. Хотелось сравнить. \n\nШаги плана такие: написание сценария, ревью тремя агентами (новичок в ML, эксперт по машинке и YouTube-редактор), создания стиля нарратива, сценария в Manim-формате, клонирование голоса с ElevenLabs, рендеринг и финальное ревью и монтаж. \n\nСсылка на финальный результат + код. \n\nЧто хочется сказать:\n\n1️⃣ Ну прежде всего, это охренеть. И агенты радуют, как они безошибочно жонглируют тулами (ffmpeg, latex) и Manim – космос. Я давал только верхнеуровневые инструкции, все сцены Manim сам продумал – куда шарики скачут, где формулу энтропии показать и т.д.\n\n2️⃣ Ожидаемо, главный боттлнек - глаза кожаного. LLM генерируют код и сцены очень быстро, но надо сидеть и отсматривать каждый эпизод. Мелкие визуальные косяки и артефакты Manim пока сами себя не отловят. Плюс я начинал с уже готового материала (статья курса mlcourse.ai), если с нуля, то хорошо бы сначала какие-то картинки самому нарисовать. \n\n3️⃣ Пока мои рабочие лошадки - antigravity с Gemini 3.8 Flash (скорость топ) и Claude Code с Opus 5.5. Gemini 4 Argon субъектно на уровне с опусом, но из-за принудительного max thinking в первичном релизе в Antigravity работает неторопливо. Это поправят, конечно, будет и capacity, и уровни размышлений, и наверняка Flash-версия, но пока у меня ощущение, что модель догнала соту, но точно не перегнала. Догнать соту – уже неплохо, еще недавно Сундар признавал, что гугл отстает в кодинге, а тут по слухам, сам Сережа Брин поселился на кухне в гугле и активно работал над Gemini 4.    \n\n4️⃣ Чтобы сделать видео действительно безупречным, без постобработки в видеоредакторе пока не обойтись. Да и начитывать закадровый текст лучше самому (3blue1brown, кстати, по-пацански все сам озвучивает).  \n\nСухая стата: времени ушло часа 3, около $60 на токены клода, 10% месячных кредитов ElevenLabs Creator ($20/мес) и по мелочи на API Lyria. Токены Gemini 4 не считал :)",
+    "published_at": "2026-10-02T11:37:35+00:00",
+    "media": "Видео",
+    "images": [
+      "https://cdn4.telesco.pe/file/QYZhUGdBjp1Afw0jl9-U-0F81NY012z9pV2sA0diPT4uEGuJZWrqOPW_Vmd-HRcAsNnIPmJg3Z2-gELlFeTLm2_i2Re2OGKxksbsONtSWUpXasfVm60zlen6aSM4hkdca7JPkNITRGA5K_ugLWwGWhhwB5U5ZuSQBLefe8dip3UnMxWAzWhyJGgl3nNklMBvy_I8kwEIMh2DOOgiWYZstJDy-iHswTwWO9ScX7o9zSP9nTlP8_UBVxTZVBTgaI2SZrQldpiO94UJuYJEo30Clo3fzcMzlsdq3PwL3H8yP7XM2MbBsoOW5KLvzONF-2iNaTzNiwDfCItm-TtdXnqSJQ"
+    ],
+    "first_seen": "2026-12-26T12:18:24+00:00"
+  },
+  {
+    "url": "https://t.me/new_yorko_times/424",
+    "source": "Нью Йорко Таймс",
+    "source_type": "telegram",
+    "title": "Нью Йорко Таймс: От вайб-кодинга к AI-инжинирингу на примере простого агента",
+    "text": "От вайб-кодинга к AI-инжинирингу на примере простого агента\n#diy #ai \n\nЯ в целом не особо силен во всяких кастомных обвязках и супер-навороченных практиках AI инжиниринга. Моя роль позволяет в целом быдлокодить делать прототипы, особо не считать токены и в целом обычно хватало просто спеки Spec.md и агента в виде чата. Так что я решил поиграться с чем-то более продуманным и заодно тут рассказать.  \n\nДля примера взял скиллы Addy Osmani, чисто из-за предвзятости, это очень крутой чел, его суждениям я доверяю (но в целом наверняка можно было взять и Superpowers либо скиллы Matt Pocock). Суть в том, что это не просто набор скиллов, а изменение всего подхода к agentic разработке. Что-то вроде Spec -> Plan -> Build -> Test -> Review -> Simplify -> Ship. \n\nСлишком томить не буду, дам наводку, а дальше LLM сама лучше расскажет-покажет. В последнее время я новые прикладные темы изучаю генерацией короткого мини-тьюториала в нашем любимом формате  HTML. В данном случае я взял идею простенького агента-консультанта по путешествиям и попросил Gemini создать тьюториал о том, как разработать такого агента в стиле Addy Osmani:\n\nI've got a high-level idea of a travel assistant agent. Create an HTML course illustrating the development of such an agent with https://github.com/addyosmani/agent-skills and agents-cli, create sub-pages for each meaningful chapter (e.g. Spec -> Plan -> Build -> Test -> Review -> Simplify -> Ship), write code and make it copy-pastable so that I can follow the tutorial and go through the whole development process myself.\n\nСначала gemini сам реализовал простенького агента, затем использовал это решение как референс для мини-курса.\n\nДалее мини-курс сам тебя ведет через все этапы разработки: \n\n1) Определяем спеку, отвечаем на вопросы агента, что мы вообще хотим от продукта. Спека появляется не одна, а несколько – по одной на каждый компонент будущего решения\n\n/spec Build a travel concierge agent with Google ADK, scaffolded and evaluated with agent-cli. It must... <high-level idea pitch>\n\nПосле ответов на вопросы появится Spec.md и spec-*.md для компонентов. \n\n2) Далее запускаем планирование\n\n/plan Use SPEC.md and the architecture we just agreed on\n\nПоявляются plan.md и конкретный todo.md со списком всех задач, acceptance criteria, плана проверки и файлов на выходе. Все в стиле TDD, то есть начиная с тестов. \n\n3) Далее Build, либо вдумчиво по одной фиче из списка todo.md, либо сразу \n\n/build auto\n\nи почитывать, как он сам все по очереди реализует, тестирует и обновляет Todo. \n\n4) И в конце финальные проверки и еще пара скиллов для упрощения кода. До Ship в данном случае не дошло 👨‍🦳 \n\nЧто понравилось \n\n - так на выходе, конечно, решение куда более продуманное, с кучей тестов, покрытыми корнер-кейсами (например, а что если ты путешествуешь с мелким ребенком, наверное не надо советовать маршрут с прогулками дольше 10 минут). И документация получается сама собой, попутно с разработкой\n\n - далее улучшать решение тоже понятно как – спека уже лежит, фичи детально описаны, надо просто в том же формате добавлять новые фичи и следовать тому же процессу, что описан выше\n\nОграничения\n\n - уходит больше времени и токенов, конечно. В моем случае 3 часа вместо 5 минут (хотя да, решение сильно более продуманное на выходе). \n\n - На эвалах может много токенов погореть. Да, агент сам помимает, где какие тесты нужны (юнит/интеграционные, а где LLM-as-a-Judge), но также из-за какой-то банальной мелочи типа несовпадающих сигнатур функций у tools может решить перезапустить весь LLM-as-a-Judge для какой-то фичи, а это и генерация синтетических данных, например, и эвал, то есть лекто минут 20 и 120 тыс токенов на один этап\n\n - Душновато получается, все же спеки, планы и todo – это много текста, который надо проверять. Для большого проекта на всю команду – да, можно даже продакта посадить, вместе отвечать на вопросы LLM. Но для мелких одноразовых вещей типа кастомного UI или демки навыброс я по-прежнему буду вайбкодить 😮‍💨",
+    "published_at": "2026-10-05T14:45:08+00:00",
+    "media": "Фото",
+    "images": [
+      "https://cdn4.telesco.pe/file/ZEr0C7BW2x9X2jEdZ_aDso8U84gvSRTFOZ9mzLNUhqLu1XbED2BarK9vXZveFMDi0ufkM4zOiG-uB5hfIuJ9iV6EYE_bjEKQewv_EiQcP-8hAj-OIbvMB0oKsPPcPCP-zHM4Fu_f8SYw7dr6igwrGSjPnbAX_6I8koT6XBjW-Evml9iUEAMOmAUMDPL-0-araUuC11fpR9TU0u3JF3018njS93dwxDPB4Bnt3bYHvijfJvvBeEICMnes768eQU9kmFb0uLFsnVXPM0ZK2rbRERm120bfsc9pIhrwF2urPA9saGyjI9beEc4p6GZI9JIc207rZLe37ecgU528n8ZR4w.jpg"
+    ],
+    "first_seen": "2026-12-26T12:18:24+00:00"
+  },
+  {
+    "url": "https://t.me/new_yorko_times/425",
+    "source": "Нью Йорко Таймс",
+    "source_type": "telegram",
+    "title": "Нью Йорко Таймс: Tokenomics на практике: улучшение навайбкоженного агента",
+    "text": "Tokenomics на практике: улучшение навайбкоженного агента\n#llm #ai #fde\n\nСходил в букинг (всем привет!), рассказал немного про кухню FDE (Forward Deployed Engineering) и про паттерн, который мы сейчас видим у клиентов. CFO проснулись, так что теперь вместо токенмаксинга – токеномикс. Ну.. здравый смысл подсказывал, что это произойдет. \n\nДоклад для смешанной аудитории – PM-ов, менеджеров, но и разрабов. Так что в hands-on части я взял типичный навайбкоженный проект – travel assistant, похожий на то, что мы с Букингом сделали прошлым летом – и показал, как можно оптимизировать потребление токенов для этого агента. В целом месседж: особо хитрые инструменты или скилы не нужны, достаточно того же кодинг-ассистента попросить провести \"аудит\" сжигания токенов, и уже должно быть немало инсайтов: например, динамические части промпта перенести в конец, так что бОльшая часть промпта кэшируется по цене в 10 раз меньше. Или вместо открытого цикла, в котором агент использует тулы как хочет, сделать один тул с детерминированным циклом – так меньше контекста (системный промпт, скиллы, декларации тулов и тд) надо пересылать. В случае ассистента для путешествий пример с циклом построения маршрута через N городов: вместо тула get_route между точками A и B, который будет вызываться N-1 раз, лучше переопределить этот get_route, так чтоб он вызывался всего один раз, но строил маршрут сразу между N городами. Где-то Аргон мне подсказал free wins, где-то трейдоффы, всего 7 улучшений. \n\nПоказал, как обычно визуализирую сочетание quality – latency - cost, в этом игрушечном примере агент стал в 2.5 раза быстрее, 3 раза дешевле по токенам, за счет просадки в 5% по точности. \n\nОбщий посыл: кодинг ассистенты могут сами неплохо подсказывать, как вам экономить на токенах. Для PM-ов: не тащите в прод все, что только что с конвейера клода сошло, можно посидеть вместе с инженерами, оптимизировать сочетание качества, скорости и цены. \n\nСлайды",
+    "published_at": "2026-11-03T09:18:05+00:00",
+    "media": null,
+    "images": [],
+    "first_seen": "2026-12-26T12:18:24+00:00"
+  },
+  {
+    "url": "https://t.me/new_yorko_times/426",
+    "source": "Нью Йорко Таймс",
+    "source_type": "telegram",
+    "title": "Нью Йорко Таймс: Вести с полей: у друга в лондонском хедж-фонде разработчики скоро потеряют доступ к ручному редактированию код",
+    "text": "Вести с полей: у друга в лондонском хедж-фонде разработчики скоро потеряют доступ к ручному редактированию кода. Теперь только через клода. Пузырь?",
+    "published_at": "2026-11-05T17:01:28+00:00",
+    "media": null,
+    "images": [],
+    "first_seen": "2026-12-26T12:18:24+00:00"
+  },
+  {
+    "url": "https://t.me/new_yorko_times/427",
+    "source": "Нью Йорко Таймс",
+    "source_type": "telegram",
+    "title": "Нью Йорко Таймс: Рубрика «беседы с женой о работе» ",
+    "text": "Рубрика «беседы с женой о работе» \n\n- ты не представляешь, как все поменялось, интеллект будет доставляться, как сейчас электричество. Помнишь, я раньше дебажил код, вникал в каждую строчку? Такого уже пару лет как не было. \n\n- да? А почему рожа все еще кислая?",
+    "published_at": "2026-11-28T14:21:21+00:00",
+    "media": null,
+    "images": [],
+    "first_seen": "2026-12-26T12:18:24+00:00"
+  },
+  {
     "url": "https://www.facebook.com/reel/1846028853357936",
     "source": "Саша Кац",
     "text": "Фото",
@@ -494,11 +637,11 @@
     "first_seen": "2026-12-26T09:39:10+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/981320285_2368741510643903_4294279941794591628_n.png?stp=dst-jpg_tt6&cstp=mx1280x721&ctp=s590x590&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rPBeRZoDrbsQ7kNvwHvW5Rj&_nc_oc=Adqqj3t_tQUYezWVls1yhl0gXcWGB6T5ik1Jw3vWvDgWiBvWWoFHDO26QuyOOAKYUMI&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=S6RHcm6yc_S6mm8N6VSvzg&_nc_ss=7f389&oh=00_AQXEucuWakH7RZKZVfJ7-vOueeWQbYV530bAMGsrxack8Q&oe=6B357D10",
-      "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/981861556_2152750282034028_8814915989571951325_n.png?stp=dst-jpg_tt6&cstp=mx1280x721&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XAoVsa21aUIQ7kNvwG2kqzA&_nc_oc=Adq4kdM2fChfuWWF-SRej2LplLcX_9T-Y_FpCMRvBtAVaVmBP6AoxdQzE45kIdFZ32c&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=S6RHcm6yc_S6mm8N6VSvzg&_nc_ss=7f389&oh=00_AQWxmEnVI-b5t39SOjBPiUk5mwpSnz_t7b7hu2aFHJoAJg&oe=6B3570D9",
-      "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/981390647_1500094898973509_3708303188234052642_n.png?stp=dst-jpg_tt6&cstp=mx1280x721&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=oxPwTL2GQJ4Q7kNvwEYPalT&_nc_oc=Ado3mKghXdaN4vZ6P4gM6a363FqCl9RcKkEk8CGinUVawaawRkU_1orwqHUf0n0Qbc0&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=S6RHcm6yc_S6mm8N6VSvzg&_nc_ss=7f389&oh=00_AQUbSXF21-n6_h-iLZe8YynHgnmIKVHV5RkQmK7oqZT9Ug&oe=6B3591D2",
-      "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/974524544_1922375805877385_6168662184747421789_n.png?stp=dst-jpg_tt6&cstp=mx1280x721&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bdUSMNx_LSoQ7kNvwFg5_S4&_nc_oc=AdrpY8k2KYayGf44UugQJWmZjJxORmdTKED03GonvnYOvU7q7EU8C-3JDlscHzusziQ&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=S6RHcm6yc_S6mm8N6VSvzg&_nc_ss=7f389&oh=00_AQXTQbjwhHfP4YAr3d9GSyIJcj3HUKXtNehUB4eUN0xGqw&oe=6B356797",
-      "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/980987021_1692881142367922_1223572557350234795_n.png?stp=dst-jpg_tt6&cstp=mx1280x721&ctp=s590x590&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OGSvzLrMZvMQ7kNvwHlqP9X&_nc_oc=Adr2RdoYO8aIKS9PVypzApITK0XjeHPjPv1-XExP9224BP5E827ajMZgwmN0r9Yr_80&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=S6RHcm6yc_S6mm8N6VSvzg&_nc_ss=7f389&oh=00_AQUPcUBxSlEbwaUqdZk4ZANCsWXw_HB5DonrsE1_gqmrEw&oe=6B35864D"
+      "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/981320285_2368741510643903_4294279941794591628_n.png?stp=dst-jpg_tt6&cstp=mx1280x721&ctp=s590x590&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rPBeRZoDrbsQ7kNvwHlWF-_&_nc_oc=AdrJ4XGy1-Wdn8nRg86fPADZGYugyRlj-4_brLfb_ISjGgRT3H7TGxWtqVgt0QEs4CY&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=QoErYdNgyfp5XpeaFLbDfg&_nc_ss=7f389&oh=00_AQXtMHBRyJlPSZxWJYRzN1ue-yM7gHdz3Wn9O9HsCigICg&oe=6B357D10",
+      "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/981861556_2152750282034028_8814915989571951325_n.png?stp=dst-jpg_tt6&cstp=mx1280x721&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XAoVsa21aUIQ7kNvwFuzgKQ&_nc_oc=AdrBdjDQnskOT30mywtrbXjNqw_jgukESz2b-OIjeVL2wCfsw33gNzwM5iE0jW9R1Nw&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=QoErYdNgyfp5XpeaFLbDfg&_nc_ss=7f389&oh=00_AQUUB8p1N8eIEitcVAhLm-U8zdJ99Y7iMjv8eE391sj3HQ&oe=6B3570D9",
+      "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/981390647_1500094898973509_3708303188234052642_n.png?stp=dst-jpg_tt6&cstp=mx1280x721&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=oxPwTL2GQJ4Q7kNvwHg64Cf&_nc_oc=AdqVWzqPztXGddkVYYN1xoSHMW_NJlcv4-ml9eX8W2b_yQgjlYA0WzsaET3ZbpTVZzg&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=QoErYdNgyfp5XpeaFLbDfg&_nc_ss=7f389&oh=00_AQW_s1QVbTeKYv5FNvw80jWYl10L1DjsmPFsOS737LyczQ&oe=6B3591D2",
+      "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/974524544_1922375805877385_6168662184747421789_n.png?stp=dst-jpg_tt6&cstp=mx1280x721&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bdUSMNx_LSoQ7kNvwHM2LXn&_nc_oc=AdqSUon6QQxuU_J6ijtQ91_zwMpmz351_nLHg6iYzEWaBTotxXJ4pgnLhZf_6VWRXnM&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=QoErYdNgyfp5XpeaFLbDfg&_nc_ss=7f389&oh=00_AQUfpDY6GX7AoGdHMSd5tyqntPUu8MuijdGnO4mNL8lKdw&oe=6B356797",
+      "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/980987021_1692881142367922_1223572557350234795_n.png?stp=dst-jpg_tt6&cstp=mx1280x721&ctp=s590x590&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OGSvzLrMZvMQ7kNvwHDM4o_&_nc_oc=AdrrZvHPWcmObo5RJAJBV09oJXM6fFC9Ndmcyfjc7iquUiHe8YEcrevhk8POkmKndjY&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=QoErYdNgyfp5XpeaFLbDfg&_nc_ss=7f389&oh=00_AQV2Ph2zpmRPQRiota9k5EGotYTzz2Z565FNghfWCxvP3w&oe=6B35864D"
     ]
   },
   {
@@ -508,7 +651,7 @@
     "first_seen": "2026-12-26T09:39:10+00:00",
     "message_only": false,
     "images": [
-      "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/981332963_2971115589930876_348030689542112211_n.png?stp=dst-jpg_tt6&cstp=mx1080x338&ctp=s1080x338&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=AvjEzyaqp7UQ7kNvwHcz8eK&_nc_oc=Adr8N4mv64pxawe7NajZbCf6cZAi8IdRY0j4jEPmXaaoWTQiDZ1HlqoYNo9L-NqabSM&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=0_DbYa98ZtJMnaY1Li4A-g&_nc_ss=7f389&oh=00_AQURYm6cO31-6RciU9bQbccNhchhV3lawswjM2bqayXhgA&oe=6B3591EA"
+      "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/981332963_2971115589930876_348030689542112211_n.png?stp=dst-jpg_tt6&cstp=mx1080x338&ctp=s1080x338&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=AvjEzyaqp7UQ7kNvwHtJOW9&_nc_oc=Adqg2bkZT_NP3t8hI26zWb0URyWwxo2AYuOoL1x4dZPTXzXOw4TzFTVRqunkLwjtNvw&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=bp9Z8G1Bt7RhRJXUQ6S37A&_nc_ss=7f389&oh=00_AQXOXkDiCmV7ggYPEUPg09hA-ayyp6vTgRXJ3YhY-0jTYA&oe=6B3591EA"
     ]
   },
   {
@@ -518,7 +661,7 @@
     "first_seen": "2026-12-26T09:39:10+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/979383562_1532632552119998_7443398990910928356_n.png?stp=dst-jpg_tt6&cstp=mx800x682&ctp=s590x590&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=tOPBxmtg23cQ7kNvwG_G7Fd&_nc_oc=AdqVtxUrX0yyonKVax1Mbb5ivAUvCNcqK1qHDYPaXeMmv09Sb0KIlcXvN1I-LunykvI&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=BAqyQO5PMTr_3qjH5l2LHw&_nc_ss=7f389&oh=00_AQX82ECRB03E3aC9WzWBqeD3xPTSQ20WTZUsxoD5rZC4HQ&oe=6B3565BE"
+      "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/979383562_1532632552119998_7443398990910928356_n.png?stp=dst-jpg_tt6&cstp=mx800x682&ctp=s590x590&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=tOPBxmtg23cQ7kNvwFC5Y8b&_nc_oc=AdpdGoap99l7Tnd4pU1iLYHQyfHAtYn8BIvU3osSEBRsLE2tJqSYWTx7KvABoP22R7k&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=U6-I_3K8s1rUkACtSUl5xg&_nc_ss=7f389&oh=00_AQV5gPjlDIWdXRopWVKA3GPgbWdxOZ7R36Idmn7vTJpLYw&oe=6B359DFE"
     ]
   },
   {
@@ -528,7 +671,7 @@
     "first_seen": "2026-12-26T05:39:05+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/980890756_1765647848420481_6693971105533430423_n.png?stp=dst-jpg_tt6&cstp=mx1383x1042&ctp=p180x540&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dDRRRuU0yyIQ7kNvwFEy5Xm&_nc_oc=Adpv8LNrGX4l_5HJpVGn2ilzk_JJVQzshGGIQGyU8RPRf3kOGJPkAoXJyilqmO8oa7o&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=RnBSl-WQYiGsG-3rQA96vg&_nc_ss=7f389&oh=00_AQX377laIPrx1ew9QVFx3L8DxdrDX-kFb1IC2IZLXANK7w&oe=6B356DFF"
+      "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/980890756_1765647848420481_6693971105533430423_n.png?stp=dst-jpg_tt6&cstp=mx1383x1042&ctp=p180x540&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dDRRRuU0yyIQ7kNvwH1qOUF&_nc_oc=AdpShtv46oSXB4Ntt8KO_vklJ2-L7Sj2CaIXNH5lPgtS9FCcdJYXJCKnMV03eESOrj0&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=5B0XNrmqFcmvH6y59QjGOQ&_nc_ss=7f389&oh=00_AQUoL4kumbY6IVOPqB3UNU6xRKtHKRn24-22lXNNnnFBZw&oe=6B356DFF"
     ]
   },
   {
@@ -1032,7 +1175,7 @@
     "first_seen": "2026-12-25T10:23:04+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/968145441_1983419289734929_4940383878442279626_n.jpg?stp=dst-jpg_tt6&cstp=mx848x480&ctp=s848x480&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7wyIJcBXBlUQ7kNvwFA071W&_nc_oc=Adp6WUCFpc5JLSPQLK6QwLdw7Gw9i44QG84TqSeWdX9euEDAI8U9aI5iUURLjoqU2qE&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=ZOtMkwdu7pSxqVbAUhkCxA&_nc_ss=7f389&oh=00_AQWDoJVQ1hEQmiAySIFkv1od-tcC0iogtrYvpE-REPneaQ&oe=6B3572FA"
+      "https://scontent-sjc3-1.xx.fbcdn.net/v/t15.5256-10/968145441_1983419289734929_4940383878442279626_n.jpg?stp=dst-jpg_tt6&cstp=mx848x480&ctp=s848x480&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=7wyIJcBXBlUQ7kNvwG4NXsw&_nc_oc=AdrbupX59tnMdgMMUdXkmKNv6c9Q4GCcCw6AUBJLEyllWIVPnzulM5rOL3Szixm1npo&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=awkFJ0n-7370acCTP4m0bw&_nc_ss=7f389&oh=00_AQVGGqWuo4Ms77Y767X_wd1C-nb3zgbsSyo9k94NIlcJNg&oe=6B3572FA"
     ]
   },
   {
@@ -1042,7 +1185,7 @@
     "first_seen": "2026-12-25T09:38:43+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/981743190_4507396522844964_8100449019907233073_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x720&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=4uh38EnqlpAQ7kNvwEm9rCK&_nc_oc=AdrovegoqWtcpYQInNNezecTnVX0sTNRvkP0paBWv80mQB07H1mQGsESuVKfwvM17-E&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=uAeP2e3hBYtojN9u0QbuAw&_nc_ss=7f389&oh=00_AQV_4lHJCs9wS1d9IhEaUyEONWz7D99Vv2-9cPk_1vMlDQ&oe=6B358963"
+      "https://scontent-sjc3-1.xx.fbcdn.net/v/t15.5256-10/981743190_4507396522844964_8100449019907233073_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x720&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=4uh38EnqlpAQ7kNvwFq3DP1&_nc_oc=AdpCmjwTk3KZXQvO9ypcB_I6QxdSuQ_S_GDjtH2Flk4IyaXqPdZ3jOgyQ9deCyDZ0X4&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=jlGMWYJffxC-ziG2THhsXw&_nc_ss=7f389&oh=00_AQWAIJtDZ54CzPNzraXzTW4HwmdMKV_DkDWpketFSOlLoQ&oe=6B358963"
     ]
   },
   {
@@ -1328,8 +1471,8 @@
     "first_seen": "2026-12-24T15:56:50+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/972154828_1886161369201325_5950264336140052585_n.png?stp=dst-jpg_tt6&cstp=mx1792x1104&ctp=s590x590&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HCVVMxx7A_gQ7kNvwE4DVih&_nc_oc=Adogh0rV7XBHiqEcI64afKEtm6AX8PTzRn9RNljiJXCvmU1YC7BUhgX3wV2e0Z8o8EY&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=lZftFMdNYLqy7jsTkoOfnQ&_nc_ss=7f389&oh=00_AQXBULQT_6qG3r89gFsybfRCYEPrGd7CTonIcgl5HarMzA&oe=6B357DAC",
-      "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/981526256_1649912273557423_6887379243595265056_n.png?stp=dst-jpg_tt6&cstp=mx1920x1040&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xIz3-LyPug4Q7kNvwHnc-tU&_nc_oc=AdqL5qa-JTDtVzTuLZiVVnB4Ns4WtHRMWXdOpdP2ubn39TOxjxP8V6ruDgsP-y_RtL8&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=lZftFMdNYLqy7jsTkoOfnQ&_nc_ss=7f389&oh=00_AQW3lUrOVaQ50pHVjVQNMT8wr158NkdQtrRla8Zc2BUsGQ&oe=6B359B4A"
+      "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/972154828_1886161369201325_5950264336140052585_n.png?stp=dst-jpg_tt6&cstp=mx1792x1104&ctp=s590x590&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HCVVMxx7A_gQ7kNvwFcLEp3&_nc_oc=AdoCEfJnPZJwR68WsQ4r7xU_iClAt2N7bDhlJerTEAl5F-ZoCKGwpNJ_Wa_x6aFdl_s&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=bSliwLKP0h9oMWj2xXQn4g&_nc_ss=7f389&oh=00_AQWQdH_O7KbNkxZzukV3qPZKRGQogtlt-FzcSvgL3jvYhA&oe=6B357DAC",
+      "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/981526256_1649912273557423_6887379243595265056_n.png?stp=dst-jpg_tt6&cstp=mx1920x1040&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xIz3-LyPug4Q7kNvwH8rtxV&_nc_oc=AdoBB_oKSH7KQ44u6JvDY0dlGGayG9qiTyizw1mdt67J4bvnNZp-wnDxIEg23jT0UHY&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=bSliwLKP0h9oMWj2xXQn4g&_nc_ss=7f389&oh=00_AQVLteGBdLJln-OU8SiP4A490gEzTvc33O_iRj_2sgBL8g&oe=6B359B4A"
     ]
   },
   {

@@ -34,6 +34,11 @@
       "name": "Поясни за лексику",
       "username": "sexislexis",
       "enabled": true
+    },
+    {
+      "name": "Нью Йорко Таймс",
+      "username": "new_yorko_times",
+      "enabled": true
     }
   ],
   "initial_posts_per_channel": 12

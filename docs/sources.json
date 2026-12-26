@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T12:11:01+00:00",
-  "run_id": "51945523061",
+  "built_at": "2026-12-26T12:18:24+00:00",
+  "run_id": "51946305514",
   "sources": [
     {
       "feed": "facebook",
@@ -119,12 +119,12 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 3,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 16,
       "latest": {
@@ -167,7 +167,7 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 3,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
@@ -349,6 +349,24 @@
       "auto_disabled": false,
       "login_failures": 0,
       "found": 20,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 0,
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Нью Йорко Таймс",
+      "source": "new_yorko_times",
+      "feed_file": "feed-new-yorko-times.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 19,
       "selected": 12,
       "access_attempts": [],
       "new": 12,
