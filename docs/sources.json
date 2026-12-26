@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T12:05:28+00:00",
-  "run_id": "51944893737",
+  "built_at": "2026-12-26T12:11:01+00:00",
+  "run_id": "51945523061",
   "sources": [
     {
       "feed": "facebook",
@@ -126,10 +126,10 @@
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 15,
+      "in_feed": 16,
       "latest": {
-        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid02gbP3p7rVUxZciszE4jLLDcn76LPsE5ZSADR6FHx9DeBuSxXWuzGCUMxZkWb4oTSCl",
-        "date": "2026-12-26T12:05:28+00:00",
+        "url": "https://www.facebook.com/reel/1846028853357936",
+        "date": "2026-12-26T12:11:01+00:00",
         "title": "Фото"
       },
       "error": null
@@ -172,7 +172,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 2,
       "latest": {
@@ -194,6 +194,7 @@
       "found": 5,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -328,7 +329,7 @@
       "found": 15,
       "selected": 12,
       "access_attempts": [],
-      "new": 12,
+      "new": 0,
       "updated": 0,
       "in_feed": 12,
       "latest": {
@@ -336,6 +337,24 @@
         "date": "2026-12-26T07:54:45+00:00",
         "title": "Самая мощная новогодняя фича, которую я видел"
       },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Поясни за лексику",
+      "source": "sexislexis",
+      "feed_file": "feed-sexislexis.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 20,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
       "error": null
     }
   ]

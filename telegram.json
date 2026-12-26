@@ -29,6 +29,11 @@
       "name": "Дизраптор",
       "username": "disruptors_official",
       "enabled": true
+    },
+    {
+      "name": "Поясни за лексику",
+      "username": "sexislexis",
+      "enabled": true
     }
   ],
   "initial_posts_per_channel": 12
