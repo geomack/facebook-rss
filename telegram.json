@@ -24,6 +24,11 @@
       "name": "Остап Кармоди",
       "username": "kaostap",
       "enabled": true
+    },
+    {
+      "name": "Дизраптор",
+      "username": "disruptors_official",
+      "enabled": true
     }
   ],
   "initial_posts_per_channel": 12
