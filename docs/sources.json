@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T22:17:59+00:00",
-  "run_id": "52016510621",
+  "built_at": "2026-12-26T22:31:03+00:00",
+  "run_id": "52018196881",
   "sources": [
     {
       "feed": "facebook",
@@ -143,18 +143,18 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 4,
+      "found": 3,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 5,
+      "in_feed": 6,
       "latest": {
-        "url": "https://www.facebook.com/grigusa/posts/pfbid0pj4TcfTGYZkYttjqucAYP9AWDfrJzAFiux4Z1jbadS58LywBqYp3LW8vDzetZkWcl",
-        "date": "2026-12-26T05:39:05+00:00",
-        "title": "СССР в 1958 году. Продолжаем читать британский путеводитель. Линк на предыдущий пост в комменте."
+        "url": "https://www.facebook.com/grigusa/posts/pfbid02Ccji6t15mWtoXArHpCdx3UUETwCbjSNTjPz9ooU8bVqoqR8Z8c84EWC9z6DoZFswl",
+        "date": "2026-12-26T22:31:03+00:00",
+        "title": "\"О крепостном праве люди, не знавшие его, судят совершенно превратно, делая выводы не по…"
       },
       "error": null
     },
@@ -190,7 +190,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -243,7 +243,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 189,
+      "in_feed": 184,
       "latest": {
         "url": "https://t.me/murex77/12770",
         "date": "2026-12-26T04:07:07+00:00",
@@ -453,13 +453,35 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 12,
+      "new": 0,
       "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/berdushi/454",
         "date": "2026-12-18T06:53:24+00:00",
         "title": "мем взят из @cringedep"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Бегать просто",
+      "source": "runforhealth",
+      "feed_file": "feed-runforhealth.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 5,
+      "selected": 5,
+      "access_attempts": [],
+      "new": 5,
+      "updated": 0,
+      "in_feed": 5,
+      "latest": {
+        "url": "https://t.me/runforhealth/4286",
+        "date": "2026-12-26T13:02:44+00:00",
+        "title": "Последняя суббота года! Все парковые забеги подвели сегодня итоги и наметили встречу уже в 2027-м 🎄"
       },
       "error": null
     }

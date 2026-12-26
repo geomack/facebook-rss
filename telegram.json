@@ -59,6 +59,11 @@
       "name": "Душнильные беруши",
       "username": "berdushi",
       "enabled": true
+    },
+    {
+      "name": "Бегать просто",
+      "username": "runforhealth",
+      "enabled": true
     }
   ],
   "initial_posts_per_channel": 12
