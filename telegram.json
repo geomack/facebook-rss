@@ -49,6 +49,11 @@
       "name": "Дима, ты распыляешься",
       "username": "anxious_productivity",
       "enabled": true
+    },
+    {
+      "name": "Контент Антона Тарасова",
+      "username": "undisrupttg",
+      "enabled": true
     }
   ],
   "initial_posts_per_channel": 12
