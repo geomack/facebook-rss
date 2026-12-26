@@ -64,6 +64,11 @@
       "name": "Бегать просто",
       "username": "runforhealth",
       "enabled": true
+    },
+    {
+      "name": "КПНВСЛСД",
+      "username": "whalesgohigh",
+      "enabled": true
     }
   ],
   "initial_posts_per_channel": 12

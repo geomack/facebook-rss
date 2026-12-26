@@ -50,7 +50,7 @@
       "name": "Духовность †",
       "url": "https://www.facebook.com/duhovnosti",
       "enabled": true,
-      "login_failures": 2
+      "login_failures": 0
     }
   ],
   "posts_per_page": 3
