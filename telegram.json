@@ -74,6 +74,11 @@
       "name": "ЗИ с Лысым Комрадом",
       "username": "popscienceru",
       "enabled": true
+    },
+    {
+      "name": "Лидерская позиция",
+      "username": "leadership_position",
+      "enabled": true
     }
   ],
   "initial_posts_per_channel": 12
