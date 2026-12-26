@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T17:44:49+00:00",
-  "run_id": "51984359252",
+  "built_at": "2026-12-26T19:39:28+00:00",
+  "run_id": "51998159544",
   "sources": [
     {
       "feed": "facebook",
@@ -124,12 +124,12 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 16,
+      "in_feed": 17,
       "latest": {
-        "url": "https://www.facebook.com/reel/1846028853357936",
-        "date": "2026-12-26T12:11:01+00:00",
+        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid0WS5s6yqsGhKTL2X1bpdEU1gjipbY8xCc7BbChNvR4UHHK4jFHmvmYg33ptYguudrl",
+        "date": "2026-12-26T19:39:28+00:00",
         "title": "Фото"
       },
       "error": null
@@ -242,7 +242,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 199,
+      "in_feed": 198,
       "latest": {
         "url": "https://t.me/murex77/12770",
         "date": "2026-12-26T04:07:07+00:00",
@@ -306,13 +306,13 @@
       "found": 14,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 12,
+      "in_feed": 13,
       "latest": {
-        "url": "https://t.me/kaostap/10178",
-        "date": "2026-12-26T11:44:59+00:00",
-        "title": "Юбилей."
+        "url": "https://t.me/kaostap/10179",
+        "date": "2026-12-26T19:26:07+00:00",
+        "title": "Разбирал архивы, обнаружил, что когда-то я был подающим надежды поэтом."
       },
       "error": null
     },
@@ -351,7 +351,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -369,7 +369,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 0,
       "latest": null,
       "error": null
