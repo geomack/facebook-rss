@@ -43,13 +43,14 @@
     {
       "name": "Serg Marco",
       "url": "https://www.facebook.com/serg.marco",
-      "enabled": true
+      "enabled": true,
+      "login_failures": 1
     },
     {
       "name": "Духовность †",
       "url": "https://www.facebook.com/duhovnosti",
       "enabled": true,
-      "login_failures": 0
+      "login_failures": 1
     }
   ],
   "posts_per_page": 3

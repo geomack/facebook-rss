@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T09:39:10+00:00",
-  "run_id": "51929179254",
+  "built_at": "2026-12-26T11:05:20+00:00",
+  "run_id": "51938383692",
   "sources": [
     {
       "feed": "facebook",
@@ -100,7 +100,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 6,
       "latest": {
@@ -124,7 +124,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 13,
       "latest": {
@@ -166,11 +166,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -180,7 +181,7 @@
         "date": "2026-12-25T10:23:04+00:00",
         "title": "Новий мідлстрайк Thor полетів поповнювати особовий склад Хельхейма."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -190,13 +191,14 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 6,
       "latest": {
@@ -204,7 +206,7 @@
         "date": "2026-12-26T09:39:10+00:00",
         "title": "Когда соревнуешься с другом, кто дольше сможет не дышать"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "telegram",
@@ -219,7 +221,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 1,
       "in_feed": 44,
       "latest": {
         "url": "https://t.me/prykhodkopolska/646",
@@ -241,8 +243,8 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
-      "in_feed": 230,
+      "updated": 0,
+      "in_feed": 229,
       "latest": {
         "url": "https://t.me/murex77/12770",
         "date": "2026-12-26T04:07:07+00:00",
@@ -263,7 +265,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 3,
+      "updated": 2,
       "in_feed": 14,
       "latest": {
         "url": "https://t.me/drunken_masta/7897",
@@ -284,13 +286,13 @@
       "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 1,
-      "in_feed": 12,
+      "new": 1,
+      "updated": 0,
+      "in_feed": 13,
       "latest": {
-        "url": "https://t.me/KhavrHistory/11294",
-        "date": "2026-12-25T09:04:19+00:00",
-        "title": "Древнейшая книга Европы сохранилась благодаря тому, что была сожжена на костре македонского…"
+        "url": "https://t.me/KhavrHistory/11297",
+        "date": "2026-12-26T10:06:41+00:00",
+        "title": "Here's an image I just finished about corvid etymology that I hope will be appreciated here 🐦‍⬛️"
       },
       "error": null
     }
