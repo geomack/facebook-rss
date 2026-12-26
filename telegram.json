@@ -44,6 +44,11 @@
       "name": "Будущее работы",
       "username": "undisruptwork",
       "enabled": true
+    },
+    {
+      "name": "Дима, ты распыляешься",
+      "username": "anxious_productivity",
+      "enabled": true
     }
   ],
   "initial_posts_per_channel": 12
