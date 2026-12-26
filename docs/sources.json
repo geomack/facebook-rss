@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T07:39:11+00:00",
-  "run_id": "51916461541",
+  "built_at": "2026-12-26T09:39:10+00:00",
+  "run_id": "51929179254",
   "sources": [
     {
       "feed": "facebook",
@@ -71,7 +71,7 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 5,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
@@ -100,13 +100,13 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 5,
+      "in_feed": 6,
       "latest": {
-        "url": "https://www.facebook.com/george.zotov.5/posts/pfbid02saJgpsMD5dnx9zKW1fxAfUYTwAMmfkKLDcLXH31XnLkXuGfNayQ76GCerM8kqYvl",
-        "date": "2026-12-25T11:05:58+00:00",
-        "title": "Однажды Георгий ещё раз поблагодарил читателей за помощь проекту к 35-летию распада СССР."
+        "url": "https://www.facebook.com/george.zotov.5/posts/pfbid0EJhWWfFz7KaHprjKWaapcCubCBVtteZqZMQgsgCM1CPpzxVhaZShkRbemZ9ucjqEl",
+        "date": "2026-12-26T09:39:10+00:00",
+        "title": "Однажды Георгий решил рассказать о кубинском социализме."
       },
       "error": null
     },
@@ -124,12 +124,12 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 12,
+      "in_feed": 13,
       "latest": {
-        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid025VvTfZTth6YeAeZQpBZ5G426Seqa4LtBZ17u9jo9RzXQEDXMZwYSBCBjvasAnesPl",
-        "date": "2026-12-25T23:39:06+00:00",
+        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid02aTgaao3Rwe19dtwtNN8HeMzJTac1b4yS5q4PHt5rKyKbYFzo4J5ar3EsRMH7QkY8l",
+        "date": "2026-12-26T09:39:10+00:00",
         "title": "Фото"
       },
       "error": null
@@ -191,18 +191,18 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 5,
+      "found": 3,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 5,
+      "in_feed": 6,
       "latest": {
-        "url": "https://www.facebook.com/duhovnosti/posts/pfbid02QJvxSydKGNbmNPgtNAr71MtQUMNFckbiz4auxdUs4u28PVvCZmfnfd4qUYwCuCPrl",
-        "date": "2026-12-25T21:23:28+00:00",
-        "title": "Агент Байдена как никогда близок к провалу и разоблачению"
+        "url": "https://www.facebook.com/duhovnosti/posts/pfbid02v5ypzSHUBSRQXcjQiRHMRC2iDjz8ksvYBrWLBcuSNHy1rviYQahnxY3Cwv6NGYyrl",
+        "date": "2026-12-26T09:39:10+00:00",
+        "title": "Когда соревнуешься с другом, кто дольше сможет не дышать"
       },
       "error": null
     },
@@ -219,7 +219,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 44,
       "latest": {
         "url": "https://t.me/prykhodkopolska/646",
@@ -246,7 +246,7 @@
       "latest": {
         "url": "https://t.me/murex77/12770",
         "date": "2026-12-26T04:07:07+00:00",
-        "title": "А ещё сегодня годовщина восстания декабристов (мем всё ещё о тихоходках) и мемы по теме можно…"
+        "title": "А вы можете ходить по мемам по хэштегу #тихоходки на комфортной для вас скорости."
       },
       "error": null
     },
@@ -263,7 +263,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 3,
       "in_feed": 14,
       "latest": {
         "url": "https://t.me/drunken_masta/7897",
@@ -285,7 +285,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 12,
       "latest": {
         "url": "https://t.me/KhavrHistory/11294",
