@@ -79,6 +79,11 @@
       "name": "Лидерская позиция",
       "username": "leadership_position",
       "enabled": true
+    },
+    {
+      "name": "Что вы мне рекламируете",
+      "username": "honestmarketing",
+      "enabled": true
     }
   ],
   "initial_posts_per_channel": 12

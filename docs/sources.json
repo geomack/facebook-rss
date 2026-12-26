@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T22:45:14+00:00",
-  "run_id": "52019779211",
+  "built_at": "2026-12-26T22:50:34+00:00",
+  "run_id": "52020420296",
   "sources": [
     {
       "feed": "facebook",
@@ -119,18 +119,18 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 4,
+      "found": 3,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 20,
+      "in_feed": 21,
       "latest": {
-        "url": "https://www.facebook.com/sasa.kac.126165/posts/30095275940157851",
-        "date": "2026-12-26T22:35:30+00:00",
-        "title": "Александр Усов added a new photo to Саша Кац's timeline."
+        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid022ftY8PVW82TEEPbLVfvV758R1qQiFNBVTqvd9PW7WKiWoevBZiRsLwd9ncwcAJ2bl",
+        "date": "2026-12-26T22:50:34+00:00",
+        "title": "Фото"
       },
       "error": null
     },
@@ -242,7 +242,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 165,
+      "in_feed": 155,
       "latest": {
         "url": "https://t.me/murex77/12770",
         "date": "2026-12-26T04:07:07+00:00",
@@ -410,7 +410,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 3,
+      "in_feed": 1,
       "latest": {
         "url": "https://t.me/anxious_productivity/768",
         "date": "2026-12-09T16:04:24+00:00",
@@ -540,13 +540,35 @@
       "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 12,
+      "new": 0,
       "updated": 0,
       "in_feed": 12,
       "latest": {
         "url": "https://t.me/leadership_position/1285",
         "date": "2026-12-26T06:03:25+00:00",
         "title": "Как известно, если профессор бизнес-школы достаточно долго размышляет над какой-нибудь проблемой,…"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Что вы мне рекламируете",
+      "source": "honestmarketing",
+      "feed_file": "feed-honestmarketing.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 19,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 12,
+      "latest": {
+        "url": "https://t.me/honestmarketing/7450",
+        "date": "2026-12-25T12:37:36+00:00",
+        "title": "Приехали"
       },
       "error": null
     }
