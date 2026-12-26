@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T03:39:22+00:00",
-  "run_id": "51891379305",
+  "built_at": "2026-12-26T05:39:05+00:00",
+  "run_id": "51903908574",
   "sources": [
     {
       "feed": "facebook",
@@ -143,18 +143,18 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 3,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 4,
+      "in_feed": 5,
       "latest": {
-        "url": "https://www.facebook.com/grigusa/posts/pfbid02kghDDHFezWebKxUsJGr6crxAc5YriWcamxrFWtcM1rCE2KMC6aZRfBmJrhs1R97Pl",
-        "date": "2026-12-25T23:39:06+00:00",
-        "title": "Фото"
+        "url": "https://www.facebook.com/grigusa/posts/pfbid0pj4TcfTGYZkYttjqucAYP9AWDfrJzAFiux4Z1jbadS58LywBqYp3LW8vDzetZkWcl",
+        "date": "2026-12-26T05:39:05+00:00",
+        "title": "СССР в 1958 году. Продолжаем читать британский путеводитель. Линк на предыдущий пост в комменте."
       },
       "error": null
     },
@@ -240,13 +240,13 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 1,
+      "new": 6,
+      "updated": 5,
       "in_feed": 230,
       "latest": {
-        "url": "https://t.me/murex77/12764",
-        "date": "2026-12-25T06:54:29+00:00",
-        "title": "Энергичный трек, что бы хватило сил на последнюю пятницу года."
+        "url": "https://t.me/murex77/12770",
+        "date": "2026-12-26T04:07:07+00:00",
+        "title": "А ещё сегодня годовщина восстания декабристов (мем всё ещё о тихоходках) и мемы по теме можно…"
       },
       "error": null
     },
