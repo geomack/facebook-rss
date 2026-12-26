@@ -19,6 +19,11 @@
       "name": "Khavr History",
       "username": "khavrhistory",
       "enabled": true
+    },
+    {
+      "name": "Остап Кармоди",
+      "username": "kaostap",
+      "enabled": true
     }
   ],
   "initial_posts_per_channel": 12
