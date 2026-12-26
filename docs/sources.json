@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T02:25:21+00:00",
-  "run_id": "51883469474",
+  "built_at": "2026-12-26T03:39:22+00:00",
+  "run_id": "51891379305",
   "sources": [
     {
       "feed": "facebook",
@@ -190,12 +190,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 5,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -205,7 +204,7 @@
         "date": "2026-12-25T21:23:28+00:00",
         "title": "Агент Байдена как никогда близок к провалу и разоблачению"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "telegram",
@@ -242,7 +241,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 230,
       "latest": {
         "url": "https://t.me/murex77/12764",
