@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T19:39:28+00:00",
-  "run_id": "51998159544",
+  "built_at": "2026-12-26T21:39:30+00:00",
+  "run_id": "52012246644",
   "sources": [
     {
       "feed": "facebook",
@@ -119,17 +119,17 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 4,
+      "found": 3,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 17,
+      "in_feed": 18,
       "latest": {
-        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid0WS5s6yqsGhKTL2X1bpdEU1gjipbY8xCc7BbChNvR4UHHK4jFHmvmYg33ptYguudrl",
-        "date": "2026-12-26T19:39:28+00:00",
+        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid02nzNHCagu9uqctj39ya6ppsKU4oSbJSXQzhfow1j8uJfkRFdMrdh2aGSeyBSh3d5ol",
+        "date": "2026-12-26T21:39:30+00:00",
         "title": "Фото"
       },
       "error": null
@@ -190,11 +190,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -204,7 +205,7 @@
         "date": "2026-12-26T17:39:20+00:00",
         "title": "ковровый бомбардировщик готовится к «Время покажет»"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "telegram",
@@ -218,13 +219,13 @@
       "found": 17,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 43,
+      "in_feed": 44,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/649",
-        "date": "2026-12-26T14:39:09+00:00",
-        "title": "Підсумок-прогноз для польських партій."
+        "url": "https://t.me/prykhodkopolska/650",
+        "date": "2026-12-26T21:15:46+00:00",
+        "title": "Сьогодні о 19:24 російський дрон порушив повітряний простір Польщі."
       },
       "error": null
     },
@@ -242,7 +243,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 198,
+      "in_feed": 197,
       "latest": {
         "url": "https://t.me/murex77/12770",
         "date": "2026-12-26T04:07:07+00:00",
@@ -306,8 +307,8 @@
       "found": 14,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 0,
+      "new": 0,
+      "updated": 1,
       "in_feed": 13,
       "latest": {
         "url": "https://t.me/kaostap/10179",
@@ -329,7 +330,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 13,
       "latest": {
         "url": "https://t.me/disruptors_official/4259",
@@ -351,7 +352,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -369,7 +370,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
