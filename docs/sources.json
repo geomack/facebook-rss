@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-27T07:39:29+00:00",
-  "run_id": "52076035656",
+  "built_at": "2026-12-27T08:28:49+00:00",
+  "run_id": "52081249746",
   "sources": [
     {
       "feed": "facebook",
@@ -100,7 +100,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 7,
       "latest": {
@@ -124,7 +124,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 24,
       "latest": {
@@ -191,17 +191,17 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 5,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 9,
+      "in_feed": 10,
       "latest": {
-        "url": "https://www.facebook.com/duhovnosti/posts/pfbid0AsieUdmiTVuHR3WFHsH1P2zQNNAmHWLtZ2heGPVbJ24UbUqzuTfCEHvvr5tid7BQl",
-        "date": "2026-12-27T01:39:43+00:00",
+        "url": "https://www.facebook.com/duhovnosti/posts/pfbid0AJJQmrTnDTbMsAtvetgZu7k3DGz1Dsse9hZZAL7cdTENffjWDkYmh7fYfpoJ8mfWl",
+        "date": "2026-12-27T08:28:49+00:00",
         "title": "Фото"
       },
       "error": null
@@ -219,8 +219,8 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
-      "in_feed": 40,
+      "updated": 1,
+      "in_feed": 16,
       "latest": {
         "url": "https://t.me/prykhodkopolska/650",
         "date": "2026-12-26T21:15:46+00:00",
@@ -240,9 +240,9 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 3,
-      "in_feed": 151,
+      "new": 0,
+      "updated": 0,
+      "in_feed": 68,
       "latest": {
         "url": "https://t.me/murex77/12777",
         "date": "2026-12-27T06:36:13+00:00",
@@ -263,7 +263,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 3,
+      "updated": 0,
       "in_feed": 14,
       "latest": {
         "url": "https://t.me/drunken_masta/7897",
@@ -328,13 +328,13 @@
       "found": 15,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 1,
-      "in_feed": 13,
+      "in_feed": 14,
       "latest": {
-        "url": "https://t.me/disruptors_official/4259",
-        "date": "2026-12-26T14:43:50+00:00",
-        "title": "Новый Гарри Поттер - самый хитрый сериал"
+        "url": "https://t.me/disruptors_official/4260",
+        "date": "2026-12-27T08:07:01+00:00",
+        "title": "Как я пересобрал платный канал и вывел свой Ютуб от случайных залётов к стабильным 150-200К+…"
       },
       "error": null
     },
@@ -369,7 +369,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -388,12 +388,8 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 2,
-      "latest": {
-        "url": "https://t.me/undisruptwork/224",
-        "date": "2026-12-08T06:09:01+00:00",
-        "title": "Ты увольняешь моего клиента"
-      },
+      "in_feed": 0,
+      "latest": null,
       "error": null
     },
     {
@@ -410,12 +406,8 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 1,
-      "latest": {
-        "url": "https://t.me/anxious_productivity/768",
-        "date": "2026-12-09T16:04:24+00:00",
-        "title": "У меня вышла статья в Reminder о том, как я написал личную стратегию и год с ней жил."
-      },
+      "in_feed": 0,
+      "latest": null,
       "error": null
     },
     {
@@ -431,13 +423,9 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
-      "in_feed": 8,
-      "latest": {
-        "url": "https://t.me/undisrupttg/365",
-        "date": "2026-12-15T14:14:00+00:00",
-        "title": "Конец года, чего только ни летит мне в личку."
-      },
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
       "error": null
     },
     {
@@ -454,12 +442,8 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 2,
-      "latest": {
-        "url": "https://t.me/berdushi/454",
-        "date": "2026-12-18T06:53:24+00:00",
-        "title": "мем взят из @cringedep"
-      },
+      "in_feed": 0,
+      "latest": null,
       "error": null
     },
     {
@@ -474,8 +458,8 @@
       "found": 5,
       "selected": 5,
       "access_attempts": [],
-      "new": 1,
-      "updated": 1,
+      "new": 0,
+      "updated": 0,
       "in_feed": 6,
       "latest": {
         "url": "https://t.me/runforhealth/4296",
@@ -498,7 +482,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 5,
+      "in_feed": 2,
       "latest": {
         "url": "https://t.me/whalesgohigh/5992",
         "date": "2026-12-26T11:42:01+00:00",
@@ -518,8 +502,8 @@
       "found": 4,
       "selected": 4,
       "access_attempts": [],
-      "new": 2,
-      "updated": 2,
+      "new": 0,
+      "updated": 0,
       "in_feed": 7,
       "latest": {
         "url": "https://t.me/popscienceru/18922",
@@ -540,8 +524,8 @@
       "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 1,
+      "new": 0,
+      "updated": 0,
       "in_feed": 13,
       "latest": {
         "url": "https://t.me/leadership_position/1286",
@@ -570,6 +554,570 @@
         "date": "2026-12-25T12:37:36+00:00",
         "title": "Приехали"
       },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Кубик в Кубе",
+      "source": "kubikitv",
+      "feed_file": "feed-kubikitv.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 20,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 6,
+      "latest": {
+        "url": "https://t.me/kubikitv/6463",
+        "date": "2026-12-26T22:07:28+00:00",
+        "title": "А так получается когда не дождался переводчика и показал свой английский уровня X-10"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Русский ИТ бизнес",
+      "source": "bezsmuzi",
+      "feed_file": "feed-bezsmuzi.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 18,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 12,
+      "latest": {
+        "url": "https://t.me/bezsmuzi/22064",
+        "date": "2026-12-27T08:08:01+00:00",
+        "title": "О конкуренции "
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Краков - Мероприятия",
+      "source": "eventsinkrakow",
+      "feed_file": "feed-eventsinkrakow.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 20,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 4,
+      "latest": {
+        "url": "https://t.me/eventsinkrakow/1657",
+        "date": "2026-12-26T19:28:29+00:00",
+        "title": "🏰«Новая история» - маппинг на Вавеле"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Крымский ветер",
+      "source": "Crimeanwind",
+      "feed_file": "feed-crimeanwind.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 14,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 12,
+      "latest": {
+        "url": "https://t.me/Crimeanwind/114916",
+        "date": "2026-12-27T08:11:02+00:00",
+        "title": "В Севастополе росвласти отобрали \"Дом природы\" у общественной организации"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Димитриев",
+      "source": "russ_orientalist",
+      "feed_file": "feed-russ-orientalist.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 20,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 12,
+      "latest": {
+        "url": "https://t.me/russ_orientalist/24598",
+        "date": "2026-12-27T06:02:10+00:00",
+        "title": "Интервью с Ратибором Тривунацем на «Балканисте» должны прочитать все, кто интересуется Сербией."
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Vladimir Pastukhov",
+      "source": "v_pastukhov",
+      "feed_file": "feed-v-pastukhov.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 20,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 2,
+      "latest": {
+        "url": "https://t.me/v_pastukhov/2097",
+        "date": "2026-12-26T18:40:18+00:00",
+        "title": "Я решил открыть новую рубрику."
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Постпсихиатрия",
+      "source": "postpsychiatry",
+      "feed_file": "feed-postpsychiatry.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 20,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 6,
+      "latest": {
+        "url": "https://t.me/postpsychiatry/3068",
+        "date": "2026-12-27T06:05:14+00:00",
+        "title": "Книгоголизм-2026"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Первый Срамной",
+      "source": "sram1",
+      "feed_file": "feed-sram1.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 0,
+      "selected": 0,
+      "access_attempts": [],
+      "new": 0,
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
+      "error": "TELEGRAM_FETCH_FAILED"
+    },
+    {
+      "feed": "telegram",
+      "name": "Владимир Раевский",
+      "source": "vipsauna",
+      "feed_file": "feed-vipsauna.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 20,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 3,
+      "latest": {
+        "url": "https://t.me/vipsauna/824",
+        "date": "2026-12-26T11:22:45+00:00",
+        "title": "Лондон — самый рождественский город Европы."
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Еловский",
+      "source": "delovsky",
+      "feed_file": "feed-delovsky.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 19,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 2,
+      "latest": {
+        "url": "https://t.me/delovsky/2277",
+        "date": "2026-12-26T11:04:47+00:00",
+        "title": "Чаппи сбили и бросили💔"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Латынь по-пацански",
+      "source": "latinpopacanski",
+      "feed_file": "feed-latinpopacanski.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 20,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 7,
+      "latest": {
+        "url": "https://t.me/latinpopacanski/5343",
+        "date": "2026-12-26T08:50:08+00:00",
+        "title": "Чуть не забыл, как и в прошлом году уважаемые Thesaurus linguae Latinae благодаря вашим (?) голосам…"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Антон Тарасов",
+      "source": "undisrupt",
+      "feed_file": "feed-undisrupt.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 19,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 8,
+      "latest": {
+        "url": "https://t.me/undisrupt/1715",
+        "date": "2026-12-25T17:26:25+00:00",
+        "title": "Чё как вообще в пятницу вечером?"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Максим Дорофеев",
+      "source": "mnogosdelal",
+      "feed_file": "feed-mnogosdelal.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 19,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 4,
+      "latest": {
+        "url": "https://t.me/mnogosdelal/1167",
+        "date": "2026-12-25T15:16:01+00:00",
+        "title": "#ПятничныйНаброс из комментариев на ВК к моему видео про пчелиные жопки..."
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Рживопись",
+      "source": "rzhivopis1",
+      "feed_file": "feed-rzhivopis1.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 9,
+      "selected": 9,
+      "access_attempts": [],
+      "new": 9,
+      "updated": 0,
+      "in_feed": 7,
+      "latest": {
+        "url": "https://t.me/rzhivopis1/2277",
+        "date": "2026-12-25T14:34:46+00:00",
+        "title": "Карл Кронбергер. «Ктооо это сделал»"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Чужими руками",
+      "source": "chuzhimi_rukami",
+      "feed_file": "feed-chuzhimi-rukami.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 20,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 2,
+      "latest": {
+        "url": "https://t.me/chuzhimi_rukami/871",
+        "date": "2026-12-25T14:28:57+00:00",
+        "title": "Ты пошла против всех!"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Salve, Latina!",
+      "source": "salvelatina",
+      "feed_file": "feed-salvelatina.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 11,
+      "selected": 11,
+      "access_attempts": [],
+      "new": 11,
+      "updated": 0,
+      "in_feed": 3,
+      "latest": {
+        "url": "https://t.me/salvelatina/2470",
+        "date": "2026-12-25T05:52:01+00:00",
+        "title": "🌚 Sol Invictus: как Непобедимое Солнце вдохновляло Римскую империю "
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Running anaesthetist",
+      "source": "enduranscience",
+      "feed_file": "feed-enduranscience.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 20,
+      "selected": 6,
+      "access_attempts": [],
+      "new": 6,
+      "updated": 0,
+      "in_feed": 1,
+      "latest": {
+        "url": "https://t.me/enduranscience/3747",
+        "date": "2026-12-22T10:08:28+00:00",
+        "title": "ОСТАЕМСЯ ЗИМОВАТЬ"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "SEO без воды",
+      "source": "bez_seo",
+      "feed_file": "feed-bez-seo.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 20,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 2,
+      "latest": {
+        "url": "https://t.me/bez_seo/1426",
+        "date": "2026-12-25T01:42:06+00:00",
+        "title": "🎬СМОТРЕТЬ"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Казанский Код",
+      "source": "deniskazansky",
+      "feed_file": "feed-deniskazansky.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 18,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 10,
+      "latest": {
+        "url": "https://t.me/deniskazansky/4598",
+        "date": "2026-12-24T21:35:37+00:00",
+        "title": "Абсолютная спортивная роскошь "
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "AI и грабли",
+      "source": "oestick",
+      "feed_file": "feed-oestick.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 20,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 6,
+      "latest": {
+        "url": "https://t.me/oestick/619",
+        "date": "2026-12-24T10:53:52+00:00",
+        "title": "Не успели обсудить на стриме – у кого какие полезные автоматизации/рутины у агента"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Работай с умом",
+      "source": "WorkSmartPartyHard",
+      "feed_file": "feed-worksmartpartyhard.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 17,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 1,
+      "latest": {
+        "url": "https://t.me/WorkSmartPartyHard/218",
+        "date": "2026-12-24T09:37:26+00:00",
+        "title": "ОСТАЕМСЯ ЗИМОВАТЬ"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "CEO Readz",
+      "source": "ceoreadz",
+      "feed_file": "feed-ceoreadz.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 19,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 1,
+      "latest": {
+        "url": "https://t.me/ceoreadz/341",
+        "date": "2026-12-24T08:42:38+00:00",
+        "title": "НОВИНКИ БОМБОРЫ 2026"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Ренат Шагабутдинов",
+      "source": "shagabutdinov_r",
+      "feed_file": "feed-shagabutdinov-r.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 7,
+      "selected": 7,
+      "access_attempts": [],
+      "new": 7,
+      "updated": 0,
+      "in_feed": 5,
+      "latest": {
+        "url": "https://t.me/shagabutdinov_r/1742",
+        "date": "2026-12-23T16:20:23+00:00",
+        "title": "Личный 2026"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "Андрій Чумаченко",
+      "source": "chumandriy",
+      "feed_file": "feed-chumandriy.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 20,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 1,
+      "latest": {
+        "url": "https://t.me/chumandriy/478",
+        "date": "2026-12-22T10:29:01+00:00",
+        "title": "Маркетологія дописана"
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "ProbaSport",
+      "source": "probasport",
+      "feed_file": "feed-probasport.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 18,
+      "selected": 12,
+      "access_attempts": [],
+      "new": 12,
+      "updated": 0,
+      "in_feed": 5,
+      "latest": {
+        "url": "https://t.me/probasport/409",
+        "date": "2026-12-21T15:33:43+00:00",
+        "title": "Манчестер Юнайтед зустріне Різдво на останньому місці турнірної таблиці АПЛ."
+      },
+      "error": null
+    },
+    {
+      "feed": "telegram",
+      "name": "blog-in binary",
+      "source": "cdriper_blog",
+      "feed_file": "feed-cdriper-blog.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 11,
+      "selected": 11,
+      "access_attempts": [],
+      "new": 11,
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
       "error": null
     }
   ]
