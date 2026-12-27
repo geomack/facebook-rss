@@ -113,6 +113,46 @@
       "name": "Pavel Kanygin",
       "url": "https://www.facebook.com/konagen",
       "enabled": true
+    },
+    {
+      "name": "Olek Mincer",
+      "url": "https://www.facebook.com/olek.mincer",
+      "enabled": true
+    },
+    {
+      "name": "Дмитрий Гринберг",
+      "url": "https://www.facebook.com/dmitry.grinberg",
+      "enabled": true
+    },
+    {
+      "name": "Антон Долин",
+      "url": "https://www.facebook.com/adolin3",
+      "enabled": true
+    },
+    {
+      "name": "Максим Кантор",
+      "url": "https://www.facebook.com/profile.php?id=61572178700547",
+      "enabled": true
+    },
+    {
+      "name": "Валерий Панюшкин",
+      "url": "https://www.facebook.com/panyushkin.valery",
+      "enabled": true
+    },
+    {
+      "name": "Александр Баунов",
+      "url": "https://www.facebook.com/alexander.baunov",
+      "enabled": true
+    },
+    {
+      "name": "Алексей Навальный",
+      "url": "https://www.facebook.com/navalny",
+      "enabled": true
+    },
+    {
+      "name": "Евгений Чичваркин",
+      "url": "https://www.facebook.com/profile.php?id=100007235320406",
+      "enabled": true
     }
   ],
   "posts_per_page": 3
