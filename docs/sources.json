@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-27T19:45:10+00:00",
-  "run_id": "52160815533",
+  "built_at": "2026-12-27T21:45:33+00:00",
+  "run_id": "52175173100",
   "sources": [
     {
       "feed": "facebook",
@@ -190,11 +190,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -204,7 +205,7 @@
         "date": "2026-12-27T17:46:17+00:00",
         "title": "и Архимед — сила!"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -214,11 +215,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 5,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -228,7 +230,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "Ella Romm was live."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -301,12 +303,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
         "login_required",
-        "articles_visible"
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -316,7 +318,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "Tanya Malkina updated her profile picture."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -351,6 +353,7 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
+        "login_required",
         "no_articles"
       ],
       "new": 0,
@@ -392,6 +395,7 @@
       "found": 7,
       "selected": 2,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -436,6 +440,7 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
+        "login_required",
         "no_articles"
       ],
       "new": 0,
@@ -452,7 +457,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
+      "login_failures": 3,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -519,7 +524,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -586,12 +591,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
         "login_required",
-        "articles_visible"
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -601,7 +606,7 @@
         "date": "2026-12-27T09:25:29+00:00",
         "title": "Наверное для нашего читателя я бы не стал начинать с Пелевина, но для зарубежной аудитории, в…"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -688,7 +693,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 57,
+      "in_feed": 54,
       "latest": {
         "url": "https://t.me/murex77/12777",
         "date": "2026-12-27T06:36:13+00:00",
@@ -753,7 +758,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 14,
       "latest": {
         "url": "https://t.me/kaostap/10180",
@@ -815,7 +820,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/new_yorko_times/428",
@@ -873,7 +878,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -891,7 +896,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1042,11 +1047,11 @@
       "access_attempts": [],
       "new": 2,
       "updated": 0,
-      "in_feed": 30,
+      "in_feed": 32,
       "latest": {
-        "url": "https://t.me/bezsmuzi/22082",
-        "date": "2026-12-27T19:09:50+00:00",
-        "title": "Стартап Tiiny AI показал Pocket Lab - карманный компьютер для локального запуска ИИ-моделей…"
+        "url": "https://t.me/bezsmuzi/22084",
+        "date": "2026-12-27T19:53:27+00:00",
+        "title": "Как думаете, часто публикуются фейковые вакансии?"
       },
       "error": null
     },
@@ -1062,13 +1067,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 3,
-      "in_feed": 4,
+      "new": 1,
+      "updated": 0,
+      "in_feed": 5,
       "latest": {
-        "url": "https://t.me/eventsinkrakow/1657",
-        "date": "2026-12-26T19:28:29+00:00",
-        "title": "🏰«Новая история» - маппинг на Вавеле"
+        "url": "https://t.me/eventsinkrakow/1658",
+        "date": "2026-12-27T20:31:14+00:00",
+        "title": "🤖Выставка конструкций из LEGO"
       },
       "error": null
     },
@@ -1147,7 +1152,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 6,
       "latest": {
         "url": "https://t.me/postpsychiatry/3069",
@@ -1187,7 +1192,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/vipsauna/824",
@@ -1407,7 +1412,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 2,
       "in_feed": 10,
       "latest": {
         "url": "https://t.me/deniskazansky/4600",
@@ -1451,7 +1456,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 3,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/WorkSmartPartyHard/218",
@@ -1517,7 +1522,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/chumandriy/478",
