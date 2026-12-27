@@ -42,7 +42,8 @@ tr.highlight td{background:rgba(3,102,92,.12)}
 <details id="access"><summary>Подключить управление</summary>
 <p>Для добавления, отключения и запуска сборки нужен токен GitHub с доступом только к <code>geomack/facebook-rss</code> и правом <strong>Actions → Read and write</strong>. Токен сохраняется только на этом устройстве, в хранилище браузера, и отправляется только в API GitHub. На чужом компьютере не сохраняй.</p>
 <p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Создать fine-grained token в GitHub</a></p>
-<label class="wide">Токен GitHub<input id="token" type="password" autocomplete="off" spellcheck="false"></label>
+<label class="wide">Ключ доступа GitHub Actions (это не пароль от аккаунта)<input id="token" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_..."></label>
+<p class="muted">Эта страница открыта в исходном коде репозитория geomack/facebook-rss. Ключ хранится только в этом браузере и отправляется только на api.github.com, чтобы запускать сборку RSS. Пароль от GitHub здесь никогда не нужен.</p>
 <p id="token-state" class="muted" role="status"></p>
 <button id="forget-token" type="button" hidden>Забыть токен на этом устройстве</button>
 </details>
