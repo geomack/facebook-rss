@@ -32,7 +32,7 @@
       "enabled": true,
       "name": "Саша Кац",
       "url": "https://www.facebook.com/sasa.kac.126165",
-      "login_failures": 1
+      "login_failures": 0
     },
     {
       "name": "Alex Grygoriev",
@@ -76,7 +76,7 @@
       "name": "Татьяна Малкина",
       "url": "https://www.facebook.com/tatiana.malkina",
       "enabled": true,
-      "login_failures": 1
+      "login_failures": 0
     },
     {
       "name": "Никита Небылицкий",
@@ -97,7 +97,7 @@
       "name": "Влад Шипилов",
       "url": "https://www.facebook.com/vlad.shipilov",
       "enabled": true,
-      "login_failures": 1
+      "login_failures": 0
     },
     {
       "name": "Вікторія Ковтун",
@@ -129,7 +129,7 @@
       "name": "Антон Долин",
       "url": "https://www.facebook.com/adolin3",
       "enabled": true,
-      "login_failures": 1
+      "login_failures": 0
     },
     {
       "name": "Максим Кантор",
@@ -139,14 +139,16 @@
     {
       "name": "Валерий Панюшкин",
       "url": "https://www.facebook.com/panyushkin.valery",
-      "enabled": true,
-      "login_failures": 2
+      "enabled": false,
+      "login_failures": 3,
+      "auto_disabled": true,
+      "auto_disabled_at": "2026-12-27T11:44:47+00:00"
     },
     {
       "name": "Александр Баунов",
       "url": "https://www.facebook.com/alexander.baunov",
       "enabled": true,
-      "login_failures": 1
+      "login_failures": 0
     },
     {
       "name": "Алексей Навальный",
