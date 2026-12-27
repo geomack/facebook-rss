@@ -51,6 +51,66 @@
       "url": "https://www.facebook.com/duhovnosti",
       "enabled": true,
       "login_failures": 0
+    },
+    {
+      "name": "Ella Romm",
+      "url": "https://www.facebook.com/ella.romm",
+      "enabled": true
+    },
+    {
+      "name": "Алексей Калинчев",
+      "url": "https://www.facebook.com/alexey.kalinchev",
+      "enabled": true
+    },
+    {
+      "name": "Serge Milshtein",
+      "url": "https://www.facebook.com/serge.milshtein",
+      "enabled": true
+    },
+    {
+      "name": "Татьяна Мэй",
+      "url": "https://www.facebook.com/tatianamay",
+      "enabled": true
+    },
+    {
+      "name": "Татьяна Малкина",
+      "url": "https://www.facebook.com/tatiana.malkina",
+      "enabled": true
+    },
+    {
+      "name": "Никита Небылицкий",
+      "url": "https://www.facebook.com/nebylitskiy",
+      "enabled": true
+    },
+    {
+      "name": "Andrew Write",
+      "url": "https://www.facebook.com/andrew.write.7",
+      "enabled": true
+    },
+    {
+      "name": "Константин Сонин",
+      "url": "https://www.facebook.com/ksonin",
+      "enabled": true
+    },
+    {
+      "name": "Влад Шипилов",
+      "url": "https://www.facebook.com/vlad.shipilov",
+      "enabled": true
+    },
+    {
+      "name": "Вікторія Ковтун",
+      "url": "https://www.facebook.com/profile.php?id=61550794891736",
+      "enabled": true
+    },
+    {
+      "name": "Денис Зеленко",
+      "url": "https://www.facebook.com/den.zelenko",
+      "enabled": true
+    },
+    {
+      "name": "Pavel Kanygin",
+      "url": "https://www.facebook.com/konagen",
+      "enabled": true
     }
   ],
   "posts_per_page": 3
