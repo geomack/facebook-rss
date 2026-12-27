@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-27T08:40:31+00:00",
-  "run_id": "52082432817",
+  "built_at": "2026-12-27T09:00:46+00:00",
+  "run_id": "52084182626",
   "sources": [
     {
       "feed": "facebook",
@@ -28,11 +28,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -42,7 +43,7 @@
         "date": "2026-12-24T15:56:50+00:00",
         "title": "Зелена бухгалтерія Європи: заводи поїхали в Азію, а Китай за 4 роки спалив більше вугілля, ніж…"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -70,11 +71,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -84,7 +86,7 @@
         "date": "2026-12-26T13:39:08+00:00",
         "title": "ОСТОРОЖНО: ЛУВР"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -98,6 +100,7 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -118,11 +121,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -132,7 +136,7 @@
         "date": "2026-12-27T07:39:29+00:00",
         "title": "Фото"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -142,11 +146,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -156,7 +161,7 @@
         "date": "2026-12-26T22:35:30+00:00",
         "title": "Умер Vladimir Abarinov, великий журналист и невероятный человек."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -166,11 +171,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -180,7 +186,7 @@
         "date": "2026-12-26T12:05:28+00:00",
         "title": "0:00 / 0:37"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -190,11 +196,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -203,6 +210,269 @@
         "url": "https://www.facebook.com/duhovnosti/posts/pfbid0AJJQmrTnDTbMsAtvetgZu7k3DGz1Dsse9hZZAL7cdTENffjWDkYmh7fYfpoJ8mfWl",
         "date": "2026-12-27T08:28:49+00:00",
         "title": "Фото"
+      },
+      "error": "FACEBOOK_LOGIN_REQUIRED"
+    },
+    {
+      "feed": "facebook",
+      "name": "Ella Romm",
+      "source": "https://www.facebook.com/ella.romm",
+      "feed_file": "feed-ella-romm.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 5,
+      "selected": 1,
+      "access_attempts": [
+        "login_required",
+        "articles_visible"
+      ],
+      "new": 1,
+      "updated": 0,
+      "in_feed": 1,
+      "latest": {
+        "url": "https://www.facebook.com/ellaromm/videos/1542900427733300",
+        "date": "2026-12-27T09:00:46+00:00",
+        "title": "Ella Romm was live."
+      },
+      "error": null
+    },
+    {
+      "feed": "facebook",
+      "name": "Алексей Калинчев",
+      "source": "https://www.facebook.com/alexey.kalinchev",
+      "feed_file": "feed-alexey-kalinchev.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 0,
+      "selected": 0,
+      "access_attempts": [
+        "login_required",
+        "no_articles"
+      ],
+      "new": 0,
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
+      "error": null
+    },
+    {
+      "feed": "facebook",
+      "name": "Serge Milshtein",
+      "source": "https://www.facebook.com/serge.milshtein",
+      "feed_file": "feed-serge-milshtein.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 0,
+      "selected": 0,
+      "access_attempts": [
+        "login_required",
+        "no_articles"
+      ],
+      "new": 0,
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
+      "error": null
+    },
+    {
+      "feed": "facebook",
+      "name": "Татьяна Мэй",
+      "source": "https://www.facebook.com/tatianamay",
+      "feed_file": "feed-tatianamay.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 0,
+      "selected": 0,
+      "access_attempts": [
+        "login_required",
+        "no_articles"
+      ],
+      "new": 0,
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
+      "error": null
+    },
+    {
+      "feed": "facebook",
+      "name": "Татьяна Малкина",
+      "source": "https://www.facebook.com/tatiana.malkina",
+      "feed_file": "feed-tatiana-malkina.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 3,
+      "selected": 1,
+      "access_attempts": [
+        "login_required",
+        "articles_visible"
+      ],
+      "new": 1,
+      "updated": 0,
+      "in_feed": 1,
+      "latest": {
+        "url": "https://www.facebook.com/tatiana.malkina/posts/1351989960088918:1445077893604396",
+        "date": "2026-12-27T09:00:46+00:00",
+        "title": "Tanya Malkina updated her profile picture."
+      },
+      "error": null
+    },
+    {
+      "feed": "facebook",
+      "name": "Никита Небылицкий",
+      "source": "https://www.facebook.com/nebylitskiy",
+      "feed_file": "feed-nebylitskiy.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 0,
+      "selected": 0,
+      "access_attempts": [
+        "login_required",
+        "no_articles"
+      ],
+      "new": 0,
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
+      "error": null
+    },
+    {
+      "feed": "facebook",
+      "name": "Andrew Write",
+      "source": "https://www.facebook.com/andrew.write.7",
+      "feed_file": "feed-andrew-write-7.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 0,
+      "selected": 0,
+      "access_attempts": [
+        "login_required",
+        "no_articles"
+      ],
+      "new": 0,
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
+      "error": null
+    },
+    {
+      "feed": "facebook",
+      "name": "Константин Сонин",
+      "source": "https://www.facebook.com/ksonin",
+      "feed_file": "feed-ksonin.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 0,
+      "selected": 0,
+      "access_attempts": [
+        "login_required",
+        "no_articles"
+      ],
+      "new": 0,
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
+      "error": null
+    },
+    {
+      "feed": "facebook",
+      "name": "Влад Шипилов",
+      "source": "https://www.facebook.com/vlad.shipilov",
+      "feed_file": "feed-vlad-shipilov.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
+      "access_attempts": [
+        "login_required",
+        "login_required"
+      ],
+      "new": 0,
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
+      "error": "FACEBOOK_LOGIN_REQUIRED"
+    },
+    {
+      "feed": "facebook",
+      "name": "Вікторія Ковтун",
+      "source": "https://www.facebook.com/profile.php?id=61550794891736",
+      "feed_file": "feed-profile-61550794891736.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 0,
+      "selected": 0,
+      "access_attempts": [
+        "no_articles"
+      ],
+      "new": 0,
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
+      "error": null
+    },
+    {
+      "feed": "facebook",
+      "name": "Денис Зеленко",
+      "source": "https://www.facebook.com/den.zelenko",
+      "feed_file": "feed-den-zelenko.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 0,
+      "selected": 0,
+      "access_attempts": [
+        "login_required",
+        "no_articles"
+      ],
+      "new": 0,
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
+      "error": null
+    },
+    {
+      "feed": "facebook",
+      "name": "Pavel Kanygin",
+      "source": "https://www.facebook.com/konagen",
+      "feed_file": "feed-konagen.xml",
+      "enabled": true,
+      "checked": true,
+      "auto_disabled": false,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
+      "access_attempts": [
+        "login_required",
+        "articles_visible"
+      ],
+      "new": 1,
+      "updated": 0,
+      "in_feed": 1,
+      "latest": {
+        "url": "https://www.facebook.com/konagen/posts/pfbid0zMtVRiS31ZjXAAkoMHBDQFPmk4aaiJEo4nyoe2BuEHjdFeLkLov4rPn2eBTTm7yol",
+        "date": "2026-12-27T09:00:46+00:00",
+        "title": "«Новая газета» закрыта именем государства."
       },
       "error": null
     },
@@ -219,7 +489,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 16,
       "latest": {
         "url": "https://t.me/prykhodkopolska/650",
@@ -263,7 +533,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 14,
       "latest": {
         "url": "https://t.me/drunken_masta/7897",
@@ -525,7 +795,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 13,
       "latest": {
         "url": "https://t.me/leadership_position/1286",
@@ -547,7 +817,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 12,
       "latest": {
         "url": "https://t.me/honestmarketing/7450",
@@ -785,7 +1055,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 7,
       "latest": {
         "url": "https://t.me/latinpopacanski/5343",
@@ -807,7 +1077,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 8,
       "latest": {
         "url": "https://t.me/undisrupt/1715",
@@ -829,7 +1099,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/mnogosdelal/1167",
@@ -917,7 +1187,7 @@
       "selected": 6,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/enduranscience/3747",
@@ -939,7 +1209,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/bez_seo/1426",
@@ -1005,7 +1275,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/WorkSmartPartyHard/218",
@@ -1049,7 +1319,7 @@
       "selected": 7,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 5,
       "latest": {
         "url": "https://t.me/shagabutdinov_r/1742",
