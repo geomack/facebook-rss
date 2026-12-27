@@ -84,6 +84,136 @@
       "name": "Что вы мне рекламируете",
       "username": "honestmarketing",
       "enabled": true
+    },
+    {
+      "name": "Кубик в Кубе",
+      "username": "kubikitv",
+      "enabled": true
+    },
+    {
+      "name": "Русский ИТ бизнес",
+      "username": "bezsmuzi",
+      "enabled": true
+    },
+    {
+      "name": "Краков - Мероприятия",
+      "username": "eventsinkrakow",
+      "enabled": true
+    },
+    {
+      "name": "Крымский ветер",
+      "username": "Crimeanwind",
+      "enabled": true
+    },
+    {
+      "name": "Димитриев",
+      "username": "russ_orientalist",
+      "enabled": true
+    },
+    {
+      "name": "Vladimir Pastukhov",
+      "username": "v_pastukhov",
+      "enabled": true
+    },
+    {
+      "name": "Постпсихиатрия",
+      "username": "postpsychiatry",
+      "enabled": true
+    },
+    {
+      "name": "Первый Срамной",
+      "username": "sram1",
+      "enabled": true
+    },
+    {
+      "name": "Владимир Раевский",
+      "username": "vipsauna",
+      "enabled": true
+    },
+    {
+      "name": "Еловский",
+      "username": "delovsky",
+      "enabled": true
+    },
+    {
+      "name": "Латынь по-пацански",
+      "username": "latinpopacanski",
+      "enabled": true
+    },
+    {
+      "name": "Антон Тарасов",
+      "username": "undisrupt",
+      "enabled": true
+    },
+    {
+      "name": "Максим Дорофеев",
+      "username": "mnogosdelal",
+      "enabled": true
+    },
+    {
+      "name": "Рживопись",
+      "username": "rzhivopis1",
+      "enabled": true
+    },
+    {
+      "name": "Чужими руками",
+      "username": "chuzhimi_rukami",
+      "enabled": true
+    },
+    {
+      "name": "Salve, Latina!",
+      "username": "salvelatina",
+      "enabled": true
+    },
+    {
+      "name": "Running anaesthetist",
+      "username": "enduranscience",
+      "enabled": true
+    },
+    {
+      "name": "SEO без воды",
+      "username": "bez_seo",
+      "enabled": true
+    },
+    {
+      "name": "Казанский Код",
+      "username": "deniskazansky",
+      "enabled": true
+    },
+    {
+      "name": "AI и грабли",
+      "username": "oestick",
+      "enabled": true
+    },
+    {
+      "name": "Работай с умом",
+      "username": "WorkSmartPartyHard",
+      "enabled": true
+    },
+    {
+      "name": "CEO Readz",
+      "username": "ceoreadz",
+      "enabled": true
+    },
+    {
+      "name": "Ренат Шагабутдинов",
+      "username": "shagabutdinov_r",
+      "enabled": true
+    },
+    {
+      "name": "Андрій Чумаченко",
+      "username": "chumandriy",
+      "enabled": true
+    },
+    {
+      "name": "ProbaSport",
+      "username": "probasport",
+      "enabled": true
+    },
+    {
+      "name": "blog-in binary",
+      "username": "cdriper_blog",
+      "enabled": true
     }
   ],
   "initial_posts_per_channel": 12
