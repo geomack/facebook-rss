@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-27T09:00:46+00:00",
-  "run_id": "52084182626",
+  "built_at": "2026-12-27T09:07:25+00:00",
+  "run_id": "52084683137",
   "sources": [
     {
       "feed": "facebook",
@@ -28,12 +28,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -43,7 +42,7 @@
         "date": "2026-12-24T15:56:50+00:00",
         "title": "Зелена бухгалтерія Європи: заводи поїхали в Азію, а Китай за 4 роки спалив більше вугілля, ніж…"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -71,12 +70,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -86,7 +84,7 @@
         "date": "2026-12-26T13:39:08+00:00",
         "title": "ОСТОРОЖНО: ЛУВР"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -100,7 +98,6 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
-        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -121,12 +118,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -136,7 +132,7 @@
         "date": "2026-12-27T07:39:29+00:00",
         "title": "Фото"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -146,12 +142,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -161,7 +156,7 @@
         "date": "2026-12-26T22:35:30+00:00",
         "title": "Умер Vladimir Abarinov, великий журналист и невероятный человек."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -171,12 +166,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -186,7 +180,7 @@
         "date": "2026-12-26T12:05:28+00:00",
         "title": "0:00 / 0:37"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -196,7 +190,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -228,8 +222,8 @@
         "login_required",
         "articles_visible"
       ],
-      "new": 1,
-      "updated": 0,
+      "new": 0,
+      "updated": 1,
       "in_feed": 1,
       "latest": {
         "url": "https://www.facebook.com/ellaromm/videos/1542900427733300",
@@ -309,14 +303,14 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
         "login_required",
-        "articles_visible"
+        "login_required"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 1,
       "latest": {
@@ -324,7 +318,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "Tanya Malkina updated her profile picture."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -359,7 +353,6 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
-        "login_required",
         "no_articles"
       ],
       "new": 0,
@@ -397,18 +390,21 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 7,
+      "selected": 2,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
-      "new": 0,
+      "new": 2,
       "updated": 0,
-      "in_feed": 0,
-      "latest": null,
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "in_feed": 2,
+      "latest": {
+        "url": "https://www.facebook.com/vladshipilov/posts/pfbid0sT63yACFjZtfNAbQjt3AFNhWNNJeL1ZDe4dqo9texQBe8AWyYLJgxGzsQhsBsK3Nl",
+        "date": "2026-12-27T09:07:25+00:00",
+        "title": "Я прошел Камино-де-Cантьяго четвертый раз."
+      },
+      "error": null
     },
     {
       "feed": "facebook",
@@ -442,7 +438,6 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
-        "login_required",
         "no_articles"
       ],
       "new": 0,
@@ -466,7 +461,7 @@
         "login_required",
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 1,
       "latest": {
@@ -489,8 +484,8 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
-      "in_feed": 16,
+      "updated": 0,
+      "in_feed": 17,
       "latest": {
         "url": "https://t.me/prykhodkopolska/650",
         "date": "2026-12-26T21:15:46+00:00",
@@ -533,7 +528,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 14,
       "latest": {
         "url": "https://t.me/drunken_masta/7897",
@@ -712,8 +707,12 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 0,
-      "latest": null,
+      "in_feed": 1,
+      "latest": {
+        "url": "https://t.me/berdushi/454",
+        "date": "2026-12-18T06:53:24+00:00",
+        "title": "мем взят из @cringedep"
+      },
       "error": null
     },
     {
@@ -817,7 +816,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 12,
       "latest": {
         "url": "https://t.me/honestmarketing/7450",
@@ -884,7 +883,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 4,
+      "in_feed": 5,
       "latest": {
         "url": "https://t.me/eventsinkrakow/1657",
         "date": "2026-12-26T19:28:29+00:00",
@@ -897,21 +896,17 @@
       "name": "Крымский ветер",
       "source": "Crimeanwind",
       "feed_file": "feed-crimeanwind.xml",
-      "enabled": true,
-      "checked": true,
+      "enabled": false,
+      "checked": false,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 14,
-      "selected": 12,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 12,
-      "latest": {
-        "url": "https://t.me/Crimeanwind/114916",
-        "date": "2026-12-27T08:11:02+00:00",
-        "title": "В Севастополе росвласти отобрали \"Дом природы\" у общественной организации"
-      },
+      "in_feed": 0,
+      "latest": null,
       "error": null
     },
     {
@@ -923,16 +918,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 20,
+      "found": 17,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 12,
+      "in_feed": 13,
       "latest": {
-        "url": "https://t.me/russ_orientalist/24598",
-        "date": "2026-12-27T06:02:10+00:00",
-        "title": "Интервью с Ратибором Тривунацем на «Балканисте» должны прочитать все, кто интересуется Сербией."
+        "url": "https://t.me/russ_orientalist/24604",
+        "date": "2026-12-27T09:02:43+00:00",
+        "title": "В Новый год принято верить в чудеса."
       },
       "error": null
     },
@@ -1034,7 +1029,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 2,
+      "in_feed": 3,
       "latest": {
         "url": "https://t.me/delovsky/2277",
         "date": "2026-12-26T11:04:47+00:00",
@@ -1056,7 +1051,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 7,
+      "in_feed": 11,
       "latest": {
         "url": "https://t.me/latinpopacanski/5343",
         "date": "2026-12-26T08:50:08+00:00",
@@ -1122,7 +1117,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 7,
+      "in_feed": 8,
       "latest": {
         "url": "https://t.me/rzhivopis1/2277",
         "date": "2026-12-25T14:34:46+00:00",
@@ -1166,7 +1161,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 3,
+      "in_feed": 4,
       "latest": {
         "url": "https://t.me/salvelatina/2470",
         "date": "2026-12-25T05:52:01+00:00",
@@ -1187,7 +1182,7 @@
       "selected": 6,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/enduranscience/3747",
@@ -1209,7 +1204,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/bez_seo/1426",
@@ -1275,7 +1270,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/WorkSmartPartyHard/218",
@@ -1297,7 +1292,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/ceoreadz/341",
@@ -1320,7 +1315,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 5,
+      "in_feed": 6,
       "latest": {
         "url": "https://t.me/shagabutdinov_r/1742",
         "date": "2026-12-23T16:20:23+00:00",
