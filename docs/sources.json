@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T23:39:24+00:00",
-  "run_id": "52025929359",
+  "built_at": "2026-12-27T01:39:43+00:00",
+  "run_id": "52039010935",
   "sources": [
     {
       "feed": "facebook",
@@ -119,18 +119,18 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 3,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 22,
+      "in_feed": 23,
       "latest": {
-        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid037337zx4veYE57LbRcd5x8LjZyTLYoM6ov6BTXvK2z5UeDTmCV5MhdGLRoaUEXSzKl",
-        "date": "2026-12-26T23:39:24+00:00",
-        "title": "What they are talking about??"
+        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid0j8AFmj7keCsn1nSPFm3QW1i4zJ4RmfKsEJQCrAW84SmUxLw9y5gFn29zXyeDeuCil",
+        "date": "2026-12-27T01:39:43+00:00",
+        "title": "Фото"
       },
       "error": null
     },
@@ -196,13 +196,13 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 8,
+      "in_feed": 9,
       "latest": {
-        "url": "https://www.facebook.com/duhovnosti/posts/pfbid02r9WiATNx2iFSF99YSkufBzUJdhkL9NfXbzLJymHe7Ra2JB9UAUG8w2VdcGg6tTyVl",
-        "date": "2026-12-26T22:08:25+00:00",
-        "title": "Начинай своё утро с похода в правильный магазин"
+        "url": "https://www.facebook.com/duhovnosti/posts/pfbid0AsieUdmiTVuHR3WFHsH1P2zQNNAmHWLtZ2heGPVbJ24UbUqzuTfCEHvvr5tid7BQl",
+        "date": "2026-12-27T01:39:43+00:00",
+        "title": "Фото"
       },
       "error": null
     },
@@ -387,7 +387,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 5,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/undisruptwork/224",
@@ -409,7 +409,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/anxious_productivity/768",
