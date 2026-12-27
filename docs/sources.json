@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-27T05:39:28+00:00",
-  "run_id": "52063730133",
+  "built_at": "2026-12-27T07:39:29+00:00",
+  "run_id": "52076035656",
   "sources": [
     {
       "feed": "facebook",
@@ -95,18 +95,18 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 5,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 6,
+      "in_feed": 7,
       "latest": {
-        "url": "https://www.facebook.com/george.zotov.5/posts/pfbid0EJhWWfFz7KaHprjKWaapcCubCBVtteZqZMQgsgCM1CPpzxVhaZShkRbemZ9ucjqEl",
-        "date": "2026-12-26T09:39:10+00:00",
-        "title": "Однажды Георгий решил рассказать о кубинском социализме."
+        "url": "https://www.facebook.com/george.zotov.5/posts/pfbid0x5k9fiqqXKvWqke1JKLUQ1PjA146kXeGpjKzFBUaYi6hqRoxXTvQfumg5Ao99Wrql",
+        "date": "2026-12-27T07:39:29+00:00",
+        "title": "Однажды Георгий, пробыв на Кубе больше трёх недель, подумал, что тут будет дальше."
       },
       "error": null
     },
@@ -124,12 +124,12 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 23,
+      "in_feed": 24,
       "latest": {
-        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid0j8AFmj7keCsn1nSPFm3QW1i4zJ4RmfKsEJQCrAW84SmUxLw9y5gFn29zXyeDeuCil",
-        "date": "2026-12-27T01:39:43+00:00",
+        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid02nybxxQ3aVhZBq6xQgeavLwFJtXedhZiTwMCUBaMKoiRYy7kZFfmcgtHoyim2ztarl",
+        "date": "2026-12-27T07:39:29+00:00",
         "title": "Фото"
       },
       "error": null
@@ -190,12 +190,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 5,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -205,7 +204,7 @@
         "date": "2026-12-27T01:39:43+00:00",
         "title": "Фото"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "telegram",
@@ -241,13 +240,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 6,
-      "updated": 6,
-      "in_feed": 155,
+      "new": 1,
+      "updated": 3,
+      "in_feed": 151,
       "latest": {
-        "url": "https://t.me/murex77/12776",
-        "date": "2026-12-27T04:07:10+00:00",
-        "title": "Как там у вас дела, подписчики?"
+        "url": "https://t.me/murex77/12777",
+        "date": "2026-12-27T06:36:13+00:00",
+        "title": "Мягкий московский фанк для последнего воскресенья года и в антитезу сегодняшним мемам."
       },
       "error": null
     },
@@ -264,7 +263,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 3,
       "in_feed": 14,
       "latest": {
         "url": "https://t.me/drunken_masta/7897",
@@ -330,7 +329,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 13,
       "latest": {
         "url": "https://t.me/disruptors_official/4259",
@@ -410,7 +409,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/anxious_productivity/768",
@@ -432,7 +431,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 8,
       "latest": {
         "url": "https://t.me/undisrupttg/365",
@@ -454,7 +453,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/berdushi/454",
@@ -475,13 +474,13 @@
       "found": 5,
       "selected": 5,
       "access_attempts": [],
-      "new": 0,
-      "updated": 0,
-      "in_feed": 5,
+      "new": 1,
+      "updated": 1,
+      "in_feed": 6,
       "latest": {
-        "url": "https://t.me/runforhealth/4286",
-        "date": "2026-12-26T13:02:44+00:00",
-        "title": "Последняя суббота года! Все парковые забеги подвели сегодня итоги и наметили встречу уже в 2027-м 🎄"
+        "url": "https://t.me/runforhealth/4296",
+        "date": "2026-12-27T07:11:00+00:00",
+        "title": "У мировых рекордов в марафоне нет идеальной температуры в узком диапазоне"
       },
       "error": null
     },
@@ -516,16 +515,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 5,
-      "selected": 5,
+      "found": 4,
+      "selected": 4,
       "access_attempts": [],
-      "new": 0,
-      "updated": 1,
-      "in_feed": 5,
+      "new": 2,
+      "updated": 2,
+      "in_feed": 7,
       "latest": {
-        "url": "https://t.me/popscienceru/18913",
-        "date": "2026-12-26T07:22:49+00:00",
-        "title": "Камея с изображением императора Константина Великого, поздняя Римская империя, IV век н.э."
+        "url": "https://t.me/popscienceru/18922",
+        "date": "2026-12-27T07:00:30+00:00",
+        "title": "Страдающее средневековье тут выпустили свой календарь на 2027 (как у бабушки)."
       },
       "error": null
     },
@@ -541,13 +540,13 @@
       "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 3,
-      "in_feed": 12,
+      "new": 1,
+      "updated": 1,
+      "in_feed": 13,
       "latest": {
-        "url": "https://t.me/leadership_position/1285",
-        "date": "2026-12-26T06:03:25+00:00",
-        "title": "Как известно, если профессор бизнес-школы достаточно долго размышляет над какой-нибудь проблемой,…"
+        "url": "https://t.me/leadership_position/1286",
+        "date": "2026-12-27T07:01:02+00:00",
+        "title": "У хорошо развитой способности к рефлексии есть один побочный эффект."
       },
       "error": null
     },
@@ -564,7 +563,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 12,
       "latest": {
         "url": "https://t.me/honestmarketing/7450",
