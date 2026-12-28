@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-28T15:45:42+00:00",
-  "run_id": "52327679290",
+  "built_at": "2026-12-28T17:46:01+00:00",
+  "run_id": "52349210175",
   "sources": [
     {
       "feed": "facebook",
@@ -28,11 +28,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -42,7 +43,7 @@
         "date": "2026-12-24T15:56:50+00:00",
         "title": "Зелена бухгалтерія Європи: заводи поїхали в Азію, а Китай за 4 роки спалив більше вугілля, ніж…"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -74,6 +75,7 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -94,11 +96,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -108,7 +111,7 @@
         "date": "2026-12-27T07:39:29+00:00",
         "title": "Однажды Георгий, пробыв на Кубе больше трёх недель, подумал, что тут будет дальше."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -118,13 +121,14 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 29,
       "latest": {
@@ -132,7 +136,7 @@
         "date": "2026-12-28T15:45:42+00:00",
         "title": "На раёне"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -146,6 +150,7 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -166,11 +171,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -180,7 +186,7 @@
         "date": "2026-12-27T15:44:57+00:00",
         "title": "Побачив в соцмережах емоції що до добового відключення води в деяких районах Києва."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -190,13 +196,14 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 19,
       "latest": {
@@ -204,7 +211,7 @@
         "date": "2026-12-28T15:45:42+00:00",
         "title": "безбарьерная среда в Сент-Питерсберге, Флорида"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -214,11 +221,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 5,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -228,7 +236,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "Ella Romm was live."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -301,11 +309,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -315,7 +324,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "Tanya Malkina updated her profile picture."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -350,6 +359,7 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
+        "login_required",
         "no_articles"
       ],
       "new": 0,
@@ -387,7 +397,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
+      "login_failures": 3,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -453,7 +463,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 5,
+      "login_failures": 6,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -520,7 +530,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -546,7 +556,7 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 5,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
@@ -587,7 +597,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
+      "login_failures": 3,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -612,7 +622,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 4,
+      "login_failures": 5,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -643,13 +653,13 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 3,
+      "in_feed": 4,
       "latest": {
-        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0rqVA3ZRvmHF9FSi6Sj5x2RmUnuuwGgHG3uu1fESm8FD2c6yK7P9YLotp4shfF2aHl&id=100007235320406",
-        "date": "2026-12-28T13:44:44+00:00",
-        "title": "И не поспоришь c Sasha Filipenko"
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid034aX5kB4LeMEHamgbter4m4g1z5vYc2YSTSK9gLkpgJv8G8oXXtQp2eXYsmmxG1XFl&id=100007235320406",
+        "date": "2026-12-28T17:46:01+00:00",
+        "title": "Короткий рождественский отпуск в"
       },
       "error": null
     },
@@ -665,13 +675,13 @@
       "found": 17,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 1,
+      "new": 1,
+      "updated": 0,
       "in_feed": 14,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/651",
-        "date": "2026-12-28T07:46:34+00:00",
-        "title": "Заліт російського дрона до Польщі став темою номер один цими вихідними."
+        "url": "https://t.me/prykhodkopolska/652",
+        "date": "2026-12-28T17:24:05+00:00",
+        "title": "Сьогодні Пйотр Зґожельський, один із найвпливовіших політиків Польської селянської партії,…"
       },
       "error": null
     },
@@ -684,16 +694,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 20,
+      "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 6,
       "updated": 0,
       "in_feed": 44,
       "latest": {
-        "url": "https://t.me/murex77/12784",
-        "date": "2026-12-28T04:08:08+00:00",
-        "title": "Повторный анонс: СЕГОДНЯ ВЕЧЕРОМ будет проведена большая киновикторина от Вани @van4gris, админа…"
+        "url": "https://t.me/murex77/12790",
+        "date": "2026-12-28T16:07:17+00:00",
+        "title": "НУ НАКОНЕЦ-ТО #КИНОВАНЬТОРИНА !!!!!"
       },
       "error": null
     },
@@ -710,8 +720,8 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
-      "in_feed": 15,
+      "updated": 0,
+      "in_feed": 13,
       "latest": {
         "url": "https://t.me/drunken_masta/7901",
         "date": "2026-12-28T12:15:07+00:00",
@@ -733,7 +743,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 6,
+      "in_feed": 5,
       "latest": {
         "url": "https://t.me/KhavrHistory/11297",
         "date": "2026-12-26T10:06:41+00:00",
@@ -754,7 +764,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 19,
       "latest": {
         "url": "https://t.me/kaostap/10186",
@@ -775,9 +785,9 @@
       "found": 15,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 0,
-      "in_feed": 18,
+      "new": 0,
+      "updated": 1,
+      "in_feed": 17,
       "latest": {
         "url": "https://t.me/disruptors_official/4265",
         "date": "2026-12-28T13:57:50+00:00",
@@ -816,7 +826,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/new_yorko_times/428",
@@ -874,7 +884,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -892,7 +902,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 3,
+      "updated": 1,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -906,16 +916,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 4,
-      "selected": 4,
+      "found": 5,
+      "selected": 5,
       "access_attempts": [],
       "new": 1,
       "updated": 0,
-      "in_feed": 8,
+      "in_feed": 9,
       "latest": {
-        "url": "https://t.me/runforhealth/4307",
-        "date": "2026-12-28T14:26:53+00:00",
-        "title": "Медаль забега DAB WINTER NIGHT"
+        "url": "https://t.me/runforhealth/4308",
+        "date": "2026-12-28T16:03:13+00:00",
+        "title": "Если спросить старожилов беговой тусовки, что первым приходит на память — многие вспомнят магазин…"
       },
       "error": null
     },
@@ -975,9 +985,9 @@
       "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
-      "in_feed": 10,
+      "in_feed": 9,
       "latest": {
         "url": "https://t.me/leadership_position/1288",
         "date": "2026-12-28T15:24:58+00:00",
@@ -997,8 +1007,8 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 2,
+      "new": 0,
+      "updated": 0,
       "in_feed": 9,
       "latest": {
         "url": "https://t.me/honestmarketing/7454",
@@ -1020,7 +1030,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 3,
+      "updated": 0,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/kubikitv/6464",
@@ -1041,13 +1051,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 3,
+      "new": 4,
       "updated": 0,
-      "in_feed": 54,
+      "in_feed": 58,
       "latest": {
-        "url": "https://t.me/bezsmuzi/22106",
-        "date": "2026-12-28T15:17:25+00:00",
-        "title": "ТОЧКА НЕВОЗВРАТА ПРОЙДЕНА"
+        "url": "https://t.me/bezsmuzi/22110",
+        "date": "2026-12-28T17:03:45+00:00",
+        "title": "Стартапы привлекли инвестиции: две новые сделки на SberUnity"
       },
       "error": null
     },
@@ -1064,7 +1074,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/eventsinkrakow/1658",
@@ -1100,16 +1110,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 17,
+      "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 2,
-      "in_feed": 17,
+      "new": 2,
+      "updated": 1,
+      "in_feed": 19,
       "latest": {
-        "url": "https://t.me/russ_orientalist/24611",
-        "date": "2026-12-28T15:05:06+00:00",
-        "title": "В преддверии Нового года, когда мы благодарим Господа за всё, что имеем, вспомним о тех, кто лишён…"
+        "url": "https://t.me/russ_orientalist/24617",
+        "date": "2026-12-28T17:16:01+00:00",
+        "title": "Вайбкодеры изобрели киберислам:"
       },
       "error": null
     },
@@ -1148,7 +1158,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 3,
       "in_feed": 6,
       "latest": {
         "url": "https://t.me/postpsychiatry/3069",
@@ -1188,7 +1198,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 2,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/vipsauna/824",
@@ -1210,7 +1220,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/delovsky/2277",
@@ -1254,8 +1264,8 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
-      "in_feed": 8,
+      "updated": 0,
+      "in_feed": 6,
       "latest": {
         "url": "https://t.me/undisrupt/1717",
         "date": "2026-12-28T09:37:45+00:00",
@@ -1276,7 +1286,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/mnogosdelal/1169",
@@ -1298,7 +1308,7 @@
       "selected": 9,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 1,
       "in_feed": 5,
       "latest": {
         "url": "https://t.me/rzhivopis1/2279",
@@ -1341,8 +1351,8 @@
       "found": 11,
       "selected": 11,
       "access_attempts": [],
-      "new": 1,
-      "updated": 1,
+      "new": 0,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/salvelatina/2471",
@@ -1364,7 +1374,7 @@
       "selected": 6,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/enduranscience/3751",
@@ -1408,7 +1418,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 9,
       "latest": {
         "url": "https://t.me/deniskazansky/4604",
@@ -1430,7 +1440,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/oestick/619",
@@ -1452,7 +1462,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 4,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/WorkSmartPartyHard/218",
@@ -1496,7 +1506,7 @@
       "selected": 7,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/shagabutdinov_r/1752",
