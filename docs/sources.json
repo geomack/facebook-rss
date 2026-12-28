@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-28T09:46:03+00:00",
-  "run_id": "52267650261",
+  "built_at": "2026-12-28T11:45:25+00:00",
+  "run_id": "52286840291",
   "sources": [
     {
       "feed": "facebook",
@@ -124,7 +124,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 27,
       "latest": {
@@ -166,11 +166,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -180,7 +181,7 @@
         "date": "2026-12-27T15:44:57+00:00",
         "title": "Побачив в соцмережах емоції що до добового відключення води в деяких районах Києва."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -194,15 +195,16 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 17,
+      "in_feed": 18,
       "latest": {
-        "url": "https://www.facebook.com/duhovnosti/posts/pfbid02jNMgwKcVaYWnwjuPxN4AMNJ4kUYtgBAWtUiGRg33xCvZpSKyCFhd1ycAFeYtoat9l",
-        "date": "2026-12-28T09:46:03+00:00",
-        "title": "Фото"
+        "url": "https://www.facebook.com/duhovnosti/posts/pfbid038LwRvGtVYfDdpgPamE4PhFxzPhR13sweEe5dB3A37uBX4vtPg7hp1nXSHiNfQ8Ebl",
+        "date": "2026-12-28T11:45:25+00:00",
+        "title": "Молодёжь в одном из бедных латиноамериканских кварталов Нью-Йорка"
       },
       "error": null
     },
@@ -218,6 +220,7 @@
       "found": 5,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -301,7 +304,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -389,12 +392,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 7,
+      "selected": 2,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -404,7 +407,7 @@
         "date": "2026-12-27T09:07:25+00:00",
         "title": "Я прошел Камино-де-Cантьяго четвертый раз."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -455,7 +458,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
+      "login_failures": 3,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -522,12 +525,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -537,7 +540,7 @@
         "date": "2026-12-27T09:25:29+00:00",
         "title": "АЛЬБОМ 2026 ГОДА?"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -553,13 +556,13 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 2,
+      "in_feed": 3,
       "latest": {
-        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Bug5burvYPxeJbMP8qVNM8hq72m8p4nVtXPJbWmb9GjEvqAYdme1LHK8WS59f8bhl&id=61572178700547",
-        "date": "2026-12-27T11:44:47+00:00",
-        "title": "Дом в сосновом лесу. Акварель"
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02dPwegTbNnsbYwHQtMXaN7G5tZhpnKyvZQ646d2UPRo9oEsqQQEDpiQ1zxen9fmDSl&id=61572178700547",
+        "date": "2026-12-28T11:45:25+00:00",
+        "title": "Будем надеяться, что удар США по Кубе не приведет к масштабной войне."
       },
       "error": null
     },
@@ -589,12 +592,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 3,
+      "selected": 1,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -604,7 +607,7 @@
         "date": "2026-12-27T09:25:29+00:00",
         "title": "Наверное для нашего читателя я бы не стал начинать с Пелевина, но для зарубежной аудитории, в…"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -614,7 +617,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -667,8 +670,8 @@
       "found": 17,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 2,
+      "new": 0,
+      "updated": 0,
       "in_feed": 15,
       "latest": {
         "url": "https://t.me/prykhodkopolska/651",
@@ -691,7 +694,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 52,
+      "in_feed": 44,
       "latest": {
         "url": "https://t.me/murex77/12784",
         "date": "2026-12-28T04:08:08+00:00",
@@ -711,13 +714,13 @@
       "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 3,
-      "in_feed": 15,
+      "new": 2,
+      "updated": 1,
+      "in_feed": 17,
       "latest": {
-        "url": "https://t.me/drunken_masta/7898",
-        "date": "2026-12-28T07:35:06+00:00",
-        "title": "Доброе утро!"
+        "url": "https://t.me/drunken_masta/7900",
+        "date": "2026-12-28T09:55:03+00:00",
+        "title": "P.S."
       },
       "error": null
     },
@@ -752,16 +755,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 14,
+      "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 1,
-      "in_feed": 18,
+      "new": 2,
+      "updated": 0,
+      "in_feed": 20,
       "latest": {
-        "url": "https://t.me/kaostap/10184",
-        "date": "2026-12-28T09:02:48+00:00",
-        "title": "У меня нет ни капли сочувствия к кубинским коммунистам, я буду очень рад, если их режим падёт, но я…"
+        "url": "https://t.me/kaostap/10186",
+        "date": "2026-12-28T10:34:45+00:00",
+        "title": "И в тот же самый день, в который Трамп начинает обстреливать Кубу, Вэнс шлёт Ирану очередное…"
       },
       "error": null
     },
@@ -777,13 +780,13 @@
       "found": 15,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 1,
-      "in_feed": 16,
+      "new": 1,
+      "updated": 2,
+      "in_feed": 17,
       "latest": {
-        "url": "https://t.me/disruptors_official/4262",
-        "date": "2026-12-28T06:58:19+00:00",
-        "title": "Китайцы повесили телек на нос"
+        "url": "https://t.me/disruptors_official/4264",
+        "date": "2026-12-28T11:26:13+00:00",
+        "title": "Работа перестала выдёргивать нас из дома."
       },
       "error": null
     },
@@ -800,7 +803,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -876,7 +879,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -894,7 +897,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 4,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -955,8 +958,8 @@
       "found": 4,
       "selected": 4,
       "access_attempts": [],
-      "new": 1,
-      "updated": 0,
+      "new": 0,
+      "updated": 1,
       "in_feed": 10,
       "latest": {
         "url": "https://t.me/popscienceru/18939",
@@ -978,7 +981,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 12,
       "latest": {
         "url": "https://t.me/leadership_position/1287",
@@ -999,13 +1002,13 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 3,
-      "in_feed": 10,
+      "new": 1,
+      "updated": 1,
+      "in_feed": 11,
       "latest": {
-        "url": "https://t.me/honestmarketing/7451",
-        "date": "2026-12-27T11:49:28+00:00",
-        "title": "Anthropic открыто признают, что каждый четвёртый зумер уже заметил ухудшение собственных навыков…"
+        "url": "https://t.me/honestmarketing/7452",
+        "date": "2026-12-28T10:28:06+00:00",
+        "title": "Я тут задумался, что иногда сам с трудом могу ответить на вопрос из названия этого канала 🥲"
       },
       "error": null
     },
@@ -1021,9 +1024,9 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 0,
-      "in_feed": 6,
+      "new": 0,
+      "updated": 1,
+      "in_feed": 4,
       "latest": {
         "url": "https://t.me/kubikitv/6464",
         "date": "2026-12-28T09:05:41+00:00",
@@ -1043,13 +1046,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 6,
+      "new": 3,
       "updated": 0,
-      "in_feed": 42,
+      "in_feed": 45,
       "latest": {
-        "url": "https://t.me/bezsmuzi/22094",
-        "date": "2026-12-28T09:40:35+00:00",
-        "title": "Если с появлением нейросетей - дешевеет всё: разработка сайтов, видео, изображений, генерация…"
+        "url": "https://t.me/bezsmuzi/22097",
+        "date": "2026-12-28T11:03:05+00:00",
+        "title": "Горы подождут? ИТ-дайджест, в который можно сыграть "
       },
       "error": null
     },
@@ -1106,7 +1109,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 4,
+      "updated": 1,
       "in_feed": 15,
       "latest": {
         "url": "https://t.me/russ_orientalist/24609",
@@ -1127,13 +1130,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 4,
       "updated": 0,
-      "in_feed": 1,
+      "in_feed": 5,
       "latest": {
-        "url": "https://t.me/v_pastukhov/2097",
-        "date": "2026-12-26T18:40:18+00:00",
-        "title": "Я решил открыть новую рубрику."
+        "url": "https://t.me/v_pastukhov/2101",
+        "date": "2026-12-28T10:50:02+00:00",
+        "title": "Пост в четырех частях. Часть 4/4. Начало в предыдущих постах."
       },
       "error": null
     },
@@ -1190,7 +1193,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/vipsauna/824",
@@ -1212,7 +1215,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 2,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/delovsky/2277",
@@ -1234,7 +1237,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 3,
+      "updated": 2,
       "in_feed": 5,
       "latest": {
         "url": "https://t.me/latinpopacanski/5343",
@@ -1255,8 +1258,8 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 2,
-      "updated": 2,
+      "new": 0,
+      "updated": 1,
       "in_feed": 9,
       "latest": {
         "url": "https://t.me/undisrupt/1717",
@@ -1278,7 +1281,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 4,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/mnogosdelal/1169",
@@ -1300,7 +1303,7 @@
       "selected": 9,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 1,
       "in_feed": 5,
       "latest": {
         "url": "https://t.me/rzhivopis1/2278",
@@ -1322,7 +1325,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/chuzhimi_rukami/871",
@@ -1366,7 +1369,7 @@
       "selected": 6,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/enduranscience/3751",
@@ -1388,7 +1391,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/bez_seo/1428",
@@ -1409,7 +1412,7 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 2,
+      "new": 0,
       "updated": 0,
       "in_feed": 11,
       "latest": {
@@ -1433,7 +1436,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 1,
-      "in_feed": 4,
+      "in_feed": 3,
       "latest": {
         "url": "https://t.me/oestick/619",
         "date": "2026-12-24T10:53:52+00:00",
@@ -1454,7 +1457,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/WorkSmartPartyHard/218",
@@ -1476,7 +1479,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 3,
+      "updated": 1,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/ceoreadz/341",
@@ -1499,7 +1502,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 1,
-      "in_feed": 6,
+      "in_feed": 4,
       "latest": {
         "url": "https://t.me/shagabutdinov_r/1752",
         "date": "2026-12-28T07:12:45+00:00",
@@ -1520,7 +1523,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/chumandriy/478",
