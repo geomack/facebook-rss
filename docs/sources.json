@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-28T07:00:15+00:00",
-  "run_id": "52242847954",
+  "built_at": "2026-12-28T07:45:23+00:00",
+  "run_id": "52249307507",
   "sources": [
     {
       "feed": "facebook",
@@ -196,7 +196,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 16,
       "latest": {
@@ -437,7 +437,6 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
-        "login_required",
         "no_articles"
       ],
       "new": 0,
@@ -454,12 +453,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
         "login_required",
-        "articles_visible"
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -469,7 +468,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "«Новая газета» закрыта именем государства."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -483,7 +482,6 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
-        "login_required",
         "no_articles"
       ],
       "new": 0,
@@ -591,7 +589,6 @@
       "found": 3,
       "selected": 1,
       "access_attempts": [
-        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -616,7 +613,6 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
-        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -688,8 +684,8 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
-      "in_feed": 61,
+      "updated": 0,
+      "in_feed": 54,
       "latest": {
         "url": "https://t.me/murex77/12784",
         "date": "2026-12-28T04:08:08+00:00",
@@ -709,13 +705,13 @@
       "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 1,
-      "in_feed": 14,
+      "new": 1,
+      "updated": 2,
+      "in_feed": 15,
       "latest": {
-        "url": "https://t.me/drunken_masta/7897",
-        "date": "2026-12-25T14:50:12+00:00",
-        "title": "Онищенко потребовал запретить детское шампанское"
+        "url": "https://t.me/drunken_masta/7898",
+        "date": "2026-12-28T07:35:06+00:00",
+        "title": "Доброе утро!"
       },
       "error": null
     },
@@ -775,8 +771,8 @@
       "found": 15,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 0,
+      "new": 0,
+      "updated": 3,
       "in_feed": 16,
       "latest": {
         "url": "https://t.me/disruptors_official/4262",
@@ -874,7 +870,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -910,7 +906,7 @@
       "selected": 3,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 7,
       "latest": {
         "url": "https://t.me/runforhealth/4297",
@@ -954,7 +950,7 @@
       "selected": 4,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 9,
       "latest": {
         "url": "https://t.me/popscienceru/18936",
@@ -975,7 +971,7 @@
       "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 13,
       "latest": {
@@ -998,7 +994,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 12,
       "latest": {
         "url": "https://t.me/honestmarketing/7451",
@@ -1043,11 +1039,11 @@
       "access_attempts": [],
       "new": 2,
       "updated": 0,
-      "in_feed": 34,
+      "in_feed": 36,
       "latest": {
-        "url": "https://t.me/bezsmuzi/22086",
-        "date": "2026-12-28T06:04:01+00:00",
-        "title": "Фото"
+        "url": "https://t.me/bezsmuzi/22088",
+        "date": "2026-12-28T07:10:08+00:00",
+        "title": "Так аккаунты уводят, товарищь прислал - а его взломали уже."
       },
       "error": null
     },
@@ -1148,7 +1144,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 6,
       "latest": {
         "url": "https://t.me/postpsychiatry/3069",
@@ -1232,7 +1228,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 3,
+      "updated": 1,
       "in_feed": 6,
       "latest": {
         "url": "https://t.me/latinpopacanski/5343",
@@ -1254,7 +1250,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 7,
       "latest": {
         "url": "https://t.me/undisrupt/1715",
@@ -1275,13 +1271,13 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 1,
-      "in_feed": 3,
+      "new": 1,
+      "updated": 2,
+      "in_feed": 4,
       "latest": {
-        "url": "https://t.me/mnogosdelal/1168",
-        "date": "2026-12-27T15:01:01+00:00",
-        "title": "Поделюсь с вами результатами анализа наших учеников, кто учился на программе \"Джедайский.Старт\" (в…"
+        "url": "https://t.me/mnogosdelal/1169",
+        "date": "2026-12-28T07:05:07+00:00",
+        "title": "Ну что, у кого уже новогоднее настроение?"
       },
       "error": null
     },
@@ -1385,13 +1381,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 2,
+      "in_feed": 3,
       "latest": {
-        "url": "https://t.me/bez_seo/1427",
-        "date": "2026-12-27T15:14:06+00:00",
-        "title": "🎄 27 новогодних подарков от \"SEO без воды\""
+        "url": "https://t.me/bez_seo/1428",
+        "date": "2026-12-28T07:05:07+00:00",
+        "title": "Подарочные 27 промо-кодов закончились слишком быстро 😭"
       },
       "error": null
     },
@@ -1430,7 +1426,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 1,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/oestick/619",
@@ -1474,7 +1470,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/ceoreadz/341",
@@ -1495,13 +1491,13 @@
       "found": 7,
       "selected": 7,
       "access_attempts": [],
-      "new": 0,
+      "new": 2,
       "updated": 0,
-      "in_feed": 4,
+      "in_feed": 6,
       "latest": {
-        "url": "https://t.me/shagabutdinov_r/1742",
-        "date": "2026-12-23T16:20:23+00:00",
-        "title": "Личный 2026"
+        "url": "https://t.me/shagabutdinov_r/1752",
+        "date": "2026-12-28T07:12:45+00:00",
+        "title": "Лучшие книги 2026"
       },
       "error": null
     },
@@ -1540,7 +1536,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 6,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/probasport/410",
