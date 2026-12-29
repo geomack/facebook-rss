@@ -142,6 +142,11 @@ def post_html(item):
         html += ('<p><video controls preload="metadata" src="' +
                  escape(video_url, quote=True) + '"' + poster +
                  ' style="max-width:100%"></video></p>')
+    if videos:
+        # Some readers (Feedly app) render the video as a dead black box.
+        # Always give a plain clickable way to the original post.
+        html += ('<p><a href="' + escape(item["url"], quote=True) +
+                 '">Смотреть видео в Telegram</a></p>')
     for image_url in images[len(videos):] if videos else images:
         html += ('<p><img src="' + escape(image_url, quote=True) +
                  '" alt="" style="max-width:100%"/></p>')
