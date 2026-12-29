@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-29T21:45:30+00:00",
-  "run_id": "52619071648",
+  "built_at": "2026-12-29T23:45:47+00:00",
+  "run_id": "52638255987",
   "sources": [
     {
       "feed": "facebook",
@@ -119,17 +119,17 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 4,
+      "found": 3,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 39,
+      "in_feed": 40,
       "latest": {
-        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid0SUCUc53aaCAxEKv4igJp3XnzM5RU5vrZzgQy6zQw1yNAEapJrBGdvBAZjL7Ch2H7l",
-        "date": "2026-12-29T21:25:50+00:00",
+        "url": "https://www.facebook.com/reel/1114362041628686",
+        "date": "2026-12-29T23:45:47+00:00",
         "title": "Фото"
       },
       "error": null
@@ -142,11 +142,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -156,7 +157,7 @@
         "date": "2026-12-29T12:51:12+00:00",
         "title": "1905 год. Санкт- Петербург. \"Начали возникать и организоваться политические партии. В Петербург…"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -166,11 +167,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -180,7 +182,7 @@
         "date": "2026-12-27T15:44:57+00:00",
         "title": "Побачив в соцмережах емоції що до добового відключення води в деяких районах Києва."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -190,11 +192,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -204,7 +207,7 @@
         "date": "2026-12-29T21:25:50+00:00",
         "title": "Фото"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -221,13 +224,13 @@
         "login_required",
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 5,
+      "in_feed": 6,
       "latest": {
-        "url": "https://www.facebook.com/ellaromm/videos/1204137012025847",
-        "date": "2026-12-29T21:25:50+00:00",
-        "title": "Ella Romm was live."
+        "url": "https://www.facebook.com/reel/2906132833114078",
+        "date": "2026-12-29T23:45:47+00:00",
+        "title": "60 лет за 2 минуты."
       },
       "error": null
     },
@@ -306,6 +309,7 @@
       "found": 3,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -351,6 +355,7 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
+        "login_required",
         "no_articles"
       ],
       "new": 0,
@@ -388,12 +393,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 7,
+      "selected": 2,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -403,7 +408,7 @@
         "date": "2026-12-27T09:07:25+00:00",
         "title": "Я прошел Камино-де-Cантьяго четвертый раз."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -454,12 +459,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -469,7 +474,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "«Новая газета» закрыта именем государства."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -521,12 +526,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 5,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
         "login_required",
-        "articles_visible"
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -536,7 +541,7 @@
         "date": "2026-12-27T09:25:29+00:00",
         "title": "АЛЬБОМ 2026 ГОДА?"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -588,7 +593,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
+      "login_failures": 3,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -639,7 +644,7 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 4,
+      "found": 3,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
@@ -690,7 +695,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 32,
+      "in_feed": 31,
       "latest": {
         "url": "https://t.me/murex77/12797",
         "date": "2026-12-29T04:06:08+00:00",
@@ -755,7 +760,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 2,
       "in_feed": 16,
       "latest": {
         "url": "https://t.me/kaostap/10188",
@@ -857,7 +862,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1408,13 +1413,13 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 7,
+      "in_feed": 8,
       "latest": {
-        "url": "https://t.me/deniskazansky/4606",
-        "date": "2026-12-29T19:43:06+00:00",
-        "title": "Пришло время обсудить последние новости КХЛ и ПОДВЕСТИ ИТОГИ ГОДА!"
+        "url": "https://t.me/deniskazansky/4607",
+        "date": "2026-12-29T22:04:02+00:00",
+        "title": "Искренне радоваться вопросу в последнее время удаётся не так уж и часто."
       },
       "error": null
     },
@@ -1525,7 +1530,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 11,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/probasport/413",
