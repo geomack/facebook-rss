@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-29T12:51:12+00:00",
-  "run_id": "52523032820",
+  "built_at": "2026-12-29T13:46:02+00:00",
+  "run_id": "52532262379",
   "sources": [
     {
       "feed": "facebook",
@@ -119,12 +119,12 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 3,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 36,
       "latest": {
@@ -148,7 +148,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 12,
       "latest": {
@@ -196,7 +196,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 24,
       "latest": {
@@ -218,6 +218,7 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -301,12 +302,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 3,
+      "selected": 1,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -316,7 +317,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "Tanya Malkina updated her profile picture."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -389,12 +390,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 7,
+      "selected": 2,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -404,7 +405,7 @@
         "date": "2026-12-27T09:07:25+00:00",
         "title": "Я прошел Камино-де-Cантьяго четвертый раз."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -589,14 +590,14 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
         "login_required",
-        "articles_visible"
+        "login_required"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 2,
       "latest": {
@@ -604,7 +605,7 @@
         "date": "2026-12-29T12:51:12+00:00",
         "title": "Статья в Foreign Policy первым номером в выборе редактора."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -664,16 +665,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 16,
+      "found": 17,
       "selected": 12,
       "access_attempts": [],
       "new": 1,
       "updated": 0,
-      "in_feed": 8,
+      "in_feed": 9,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/654",
-        "date": "2026-12-29T11:59:16+00:00",
-        "title": "Сьогодні перед початком засідання уряду Туск відреагував на вчорашні слова Путіна про те, що дрон,…"
+        "url": "https://t.me/prykhodkopolska/657",
+        "date": "2026-12-29T12:50:47+00:00",
+        "title": "Перед засіданням уряду Туск ще звернув увагу на історію з Фінляндією."
       },
       "error": null
     },
@@ -711,8 +712,8 @@
       "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 1,
+      "new": 0,
+      "updated": 0,
       "in_feed": 11,
       "latest": {
         "url": "https://t.me/drunken_masta/7904",
@@ -778,8 +779,8 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
-      "in_feed": 12,
+      "updated": 1,
+      "in_feed": 11,
       "latest": {
         "url": "https://t.me/disruptors_official/4266",
         "date": "2026-12-29T07:33:26+00:00",
@@ -858,7 +859,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -894,7 +895,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 3,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -911,7 +912,7 @@
       "found": 7,
       "selected": 7,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 13,
       "latest": {
@@ -977,9 +978,9 @@
       "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 1,
-      "in_feed": 9,
+      "new": 0,
+      "updated": 0,
+      "in_feed": 8,
       "latest": {
         "url": "https://t.me/leadership_position/1290",
         "date": "2026-12-29T12:02:49+00:00",
@@ -999,13 +1000,13 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 1,
       "in_feed": 7,
       "latest": {
-        "url": "https://t.me/honestmarketing/7455",
-        "date": "2026-12-29T11:06:54+00:00",
-        "title": "Нет лучшего подарка на НГ, чем полезная книга!"
+        "url": "https://t.me/honestmarketing/7456",
+        "date": "2026-12-29T13:15:48+00:00",
+        "title": "В сообществе вайбкодеров наступил протест против Claude, который получил хэштег #DeClaude."
       },
       "error": null
     },
@@ -1040,16 +1041,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 18,
-      "selected": 12,
+      "found": 10,
+      "selected": 10,
       "access_attempts": [],
       "new": 2,
       "updated": 0,
-      "in_feed": 80,
+      "in_feed": 82,
       "latest": {
-        "url": "https://t.me/bezsmuzi/22134",
-        "date": "2026-12-29T12:27:01+00:00",
-        "title": "Что-то зачастили ребята писать нам с просьбой дать работу в ИТ."
+        "url": "https://t.me/bezsmuzi/22136",
+        "date": "2026-12-29T13:18:01+00:00",
+        "title": "В соцсетях собрали абсолютно все законы и изменения в них, которые коснутся каждую российскую…"
       },
       "error": null
     },
@@ -1105,8 +1106,8 @@
       "found": 10,
       "selected": 10,
       "access_attempts": [],
-      "new": 1,
-      "updated": 0,
+      "new": 0,
+      "updated": 1,
       "in_feed": 22,
       "latest": {
         "url": "https://t.me/russ_orientalist/24620",
@@ -1150,7 +1151,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 5,
       "latest": {
         "url": "https://t.me/postpsychiatry/3069",
@@ -1190,7 +1191,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/vipsauna/824",
@@ -1212,7 +1213,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/delovsky/2277",
@@ -1257,7 +1258,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 5,
+      "in_feed": 4,
       "latest": {
         "url": "https://t.me/undisrupt/1717",
         "date": "2026-12-28T09:37:45+00:00",
@@ -1277,8 +1278,8 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 2,
+      "new": 0,
+      "updated": 0,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/mnogosdelal/1171",
@@ -1468,7 +1469,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1485,7 +1486,7 @@
       "found": 8,
       "selected": 8,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 3,
       "latest": {
@@ -1508,7 +1509,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1526,7 +1527,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 11,
+      "updated": 10,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/probasport/413",

@@ -77,7 +77,7 @@
       "name": "Татьяна Малкина",
       "url": "https://www.facebook.com/tatiana.malkina",
       "enabled": true,
-      "login_failures": 2
+      "login_failures": 0
     },
     {
       "name": "Никита Небылицкий",
@@ -98,7 +98,7 @@
       "name": "Влад Шипилов",
       "url": "https://www.facebook.com/vlad.shipilov",
       "enabled": true,
-      "login_failures": 2
+      "login_failures": 0
     },
     {
       "name": "Вікторія Ковтун",
@@ -149,7 +149,7 @@
       "name": "Александр Баунов",
       "url": "https://www.facebook.com/alexander.baunov",
       "enabled": true,
-      "login_failures": 0
+      "login_failures": 1
     },
     {
       "name": "Алексей Навальный",
