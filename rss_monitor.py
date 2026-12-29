@@ -445,6 +445,9 @@ def process(observations):
                     if any(item.get(field) != existing[url].get(field) for field in ("text", "media", "images", "videos")):
                         updated_by_source["telegram", source_id] += 1
                     existing[url].update(item)
+            for item in channel.get("refresh", []):
+                if item["url"] in existing:
+                    existing[item["url"]].update(item)
     print(f"TELEGRAM_RSS: candidates={telegram_candidates} new={telegram_new}", flush=True)
     existing_items, duplicate_facebook_removed = deduplicate_facebook_posts(list(existing.values()))
     print(f"FACEBOOK_DUPLICATES_REMOVED: {duplicate_facebook_removed}", flush=True)

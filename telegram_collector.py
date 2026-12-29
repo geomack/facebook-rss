@@ -91,7 +91,10 @@ def collect_channel(channel, initial_limit):
     entries = sorted(items.values(), key=lambda x: int(x["url"].rsplit("/", 1)[-1]))
     if not nodes and not soup.select_one(".tgme_channel_info"):
         raise RuntimeError("No public Telegram channel preview")
-    return entries[-initial_limit:], {"url":url,"html_bytes":len(html),"messages_in_html":len(nodes),"readable_posts":len(items)}
+    # Selected posts become new RSS items; the full readable list is a
+    # refresh set so expiring video CDN tokens on already-published
+    # items get renewed while the post is still on the channel page.
+    return entries[-initial_limit:], {"url":url,"html_bytes":len(html),"messages_in_html":len(nodes),"readable_posts":len(items)}, entries
 
 def main():
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
@@ -102,11 +105,11 @@ def main():
             continue
         username = channel["username"].strip().lstrip("@").casefold()
         try:
-            posts, metrics = collect_channel(channel, limit)
+            posts, metrics, refresh = collect_channel(channel, limit)
             print("TELEGRAM_SOURCE " + json.dumps({"name":channel["name"], **metrics, "selected":len(posts)}, ensure_ascii=False), flush=True)
             for post in posts[-3:]:
                 print("TELEGRAM_SAMPLE " + post["url"] + " chars=" + str(len(post["text"])) + " title=" + post["title"][:140],flush=True)
-            output.append({"name":channel["name"],"username":username,"posts":posts,"metrics":metrics})
+            output.append({"name":channel["name"],"username":username,"posts":posts,"refresh":refresh,"metrics":metrics})
         except Exception as exc:
             print("TELEGRAM_ERROR {}: {}: {}".format(channel["name"], type(exc).__name__,exc),flush=True)
             output.append({"name":channel["name"],"username":username,"posts":[],"error":str(exc)})
