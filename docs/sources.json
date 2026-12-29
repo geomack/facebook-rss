@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-29T09:44:50+00:00",
-  "run_id": "52492682069",
+  "built_at": "2026-12-29T11:45:12+00:00",
+  "run_id": "52512267938",
   "sources": [
     {
       "feed": "facebook",
@@ -76,13 +76,13 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 3,
+      "in_feed": 4,
       "latest": {
-        "url": "https://www.facebook.com/borisakunin/posts/pfbid0UREEdezpEhuWTQr7VhFHj9r398Hdea2rtwffaQswhaivWwjkzKuWpUmRkKSD6fWDl",
-        "date": "2026-12-26T13:39:08+00:00",
-        "title": "ОСТОРОЖНО: ЛУВР"
+        "url": "https://www.facebook.com/borisakunin/posts/pfbid0dPZGGpvbUEZDMLr5YRB97PMp98KXaJ6t8poSPG8qmpcjTzwxsdW1aqugu2dSU9wl",
+        "date": "2026-12-29T11:45:12+00:00",
+        "title": "Лувр из-за  рождественских каникул превратился в пересадочную станцию часа пик."
       },
       "error": null
     },
@@ -95,18 +95,18 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 4,
+      "found": 3,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 7,
+      "in_feed": 8,
       "latest": {
-        "url": "https://www.facebook.com/george.zotov.5/posts/pfbid0x5k9fiqqXKvWqke1JKLUQ1PjA146kXeGpjKzFBUaYi6hqRoxXTvQfumg5Ao99Wrql",
-        "date": "2026-12-27T07:39:29+00:00",
-        "title": "Однажды Георгий, пробыв на Кубе больше трёх недель, подумал, что тут будет дальше."
+        "url": "https://www.facebook.com/george.zotov.5/posts/pfbid0f4hpkUpxbk8TsVvECi7BqknNp5DuHGN68NQMc1dtgw1G4i2e8gA2LfaxtGnFDXj2l",
+        "date": "2026-12-29T11:45:12+00:00",
+        "title": "Однажды Георгий узрел нечто феерическое."
       },
       "error": null
     },
@@ -126,10 +126,10 @@
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 34,
+      "in_feed": 35,
       "latest": {
-        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid02TVHBoFpPYwGupywWytP3fxAzgLZwgCtseoPzyLmDY53kJUJFCHqTZKcgpe3wAazTl",
-        "date": "2026-12-29T09:44:50+00:00",
+        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid0Pwdzt6C2hdVVQSYLT53631oSEZApCEjQGKr4Wbp9Hf9nriX4TSaox7mjaeZfZZ2Pl",
+        "date": "2026-12-29T11:45:12+00:00",
         "title": "Фото"
       },
       "error": null
@@ -148,13 +148,13 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 10,
+      "in_feed": 11,
       "latest": {
-        "url": "https://www.facebook.com/grigusa/posts/pfbid0g4hH26bHZaxxja4PT4fvTVPdFgKxVdxhV4VHxDNFtt5ABrcmXczRTRk3FNjHLMQVl",
-        "date": "2026-12-29T03:12:02+00:00",
-        "title": "Испорченная реклама в вашингтонском метро."
+        "url": "https://www.facebook.com/grigusa/posts/pfbid0tGvVwdgqsrddzCD8hoyizEnN2KaWKj5ei2AXQMRtsk5iFVUHzsBGZXkNYa2b2cjBl",
+        "date": "2026-12-29T11:45:12+00:00",
+        "title": "Фото"
       },
       "error": null
     },
@@ -166,11 +166,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -180,7 +181,7 @@
         "date": "2026-12-27T15:44:57+00:00",
         "title": "Побачив в соцмережах емоції що до добового відключення води в деяких районах Києва."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -190,11 +191,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -204,7 +206,7 @@
         "date": "2026-12-29T06:32:40+00:00",
         "title": "Продажа надгробий. Через дорогу стоит их конкурент."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -214,11 +216,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -228,7 +231,7 @@
         "date": "2026-12-28T21:45:50+00:00",
         "title": "Белый Ангел"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -301,11 +304,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -315,7 +319,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "Tanya Malkina updated her profile picture."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -350,6 +354,7 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
+        "login_required",
         "no_articles"
       ],
       "new": 0,
@@ -387,11 +392,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 7,
-      "selected": 2,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -401,7 +407,7 @@
         "date": "2026-12-27T09:07:25+00:00",
         "title": "Я прошел Камино-де-Cантьяго четвертый раз."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -452,12 +458,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -467,7 +473,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "«Новая газета» закрыта именем государства."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -481,6 +487,7 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
+        "login_required",
         "no_articles"
       ],
       "new": 0,
@@ -518,11 +525,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -532,7 +540,7 @@
         "date": "2026-12-27T09:25:29+00:00",
         "title": "АЛЬБОМ 2026 ГОДА?"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -584,11 +592,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -598,7 +607,7 @@
         "date": "2026-12-27T09:25:29+00:00",
         "title": "Наверное для нашего читателя я бы не стал начинать с Пелевина, но для зарубежной аудитории, в…"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -608,7 +617,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -661,9 +670,9 @@
       "found": 17,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 2,
-      "in_feed": 10,
+      "new": 0,
+      "updated": 0,
+      "in_feed": 9,
       "latest": {
         "url": "https://t.me/prykhodkopolska/653",
         "date": "2026-12-29T08:10:50+00:00",
@@ -705,13 +714,13 @@
       "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 3,
+      "new": 1,
+      "updated": 1,
       "in_feed": 12,
       "latest": {
-        "url": "https://t.me/drunken_masta/7902",
-        "date": "2026-12-29T07:35:05+00:00",
-        "title": "Фото"
+        "url": "https://t.me/drunken_masta/7903",
+        "date": "2026-12-29T09:50:03+00:00",
+        "title": "A.List решил не размениваться и выступил в роли русского-алкогольного The Economist, зашифровав в…"
       },
       "error": null
     },
@@ -772,7 +781,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 3,
       "in_feed": 14,
       "latest": {
         "url": "https://t.me/disruptors_official/4266",
@@ -794,7 +803,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -870,7 +879,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -888,7 +897,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 4,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -905,7 +914,7 @@
       "found": 6,
       "selected": 6,
       "access_attempts": [],
-      "new": 2,
+      "new": 0,
       "updated": 0,
       "in_feed": 12,
       "latest": {
@@ -946,16 +955,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 5,
-      "selected": 5,
+      "found": 7,
+      "selected": 7,
       "access_attempts": [],
-      "new": 0,
-      "updated": 1,
-      "in_feed": 11,
+      "new": 1,
+      "updated": 3,
+      "in_feed": 12,
       "latest": {
-        "url": "https://t.me/popscienceru/18942",
-        "date": "2026-12-29T05:44:08+00:00",
-        "title": "Портрет неизвестного, мрамор, Древний Рим, середина III века н.э."
+        "url": "https://t.me/popscienceru/18945",
+        "date": "2026-12-29T10:49:26+00:00",
+        "title": "Средневековая миниатюра начала XV века: нимфа Дафна, спасаясь от домогательств Аполлона,…"
       },
       "error": null
     },
@@ -972,7 +981,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 8,
       "latest": {
         "url": "https://t.me/leadership_position/1289",
@@ -993,13 +1002,13 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 2,
+      "new": 1,
+      "updated": 1,
       "in_feed": 7,
       "latest": {
-        "url": "https://t.me/honestmarketing/7454",
-        "date": "2026-12-28T14:25:14+00:00",
-        "title": "Итоги 2026 года"
+        "url": "https://t.me/honestmarketing/7455",
+        "date": "2026-12-29T11:06:54+00:00",
+        "title": "Нет лучшего подарка на НГ, чем полезная книга!"
       },
       "error": null
     },
@@ -1015,8 +1024,8 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 1,
+      "new": 0,
+      "updated": 2,
       "in_feed": 5,
       "latest": {
         "url": "https://t.me/kubikitv/6465",
@@ -1034,16 +1043,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 19,
+      "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 4,
+      "new": 5,
       "updated": 0,
-      "in_feed": 73,
+      "in_feed": 78,
       "latest": {
-        "url": "https://t.me/bezsmuzi/22126",
-        "date": "2026-12-29T09:34:29+00:00",
-        "title": "В соцсетях уже стали прогнозировать принцип ценообразования на смартфоны в 2027 году."
+        "url": "https://t.me/bezsmuzi/22132",
+        "date": "2026-12-29T11:12:29+00:00",
+        "title": "В России появилось приложение для осознанных знакомств."
       },
       "error": null
     },
@@ -1100,7 +1109,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 21,
       "latest": {
         "url": "https://t.me/russ_orientalist/24619",
@@ -1184,7 +1193,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/vipsauna/824",
@@ -1206,7 +1215,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/delovsky/2277",
@@ -1228,7 +1237,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 3,
+      "updated": 2,
       "in_feed": 5,
       "latest": {
         "url": "https://t.me/latinpopacanski/5345",
@@ -1250,8 +1259,8 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
-      "in_feed": 6,
+      "updated": 1,
+      "in_feed": 5,
       "latest": {
         "url": "https://t.me/undisrupt/1717",
         "date": "2026-12-28T09:37:45+00:00",
@@ -1272,8 +1281,8 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
-      "in_feed": 4,
+      "updated": 4,
+      "in_feed": 3,
       "latest": {
         "url": "https://t.me/mnogosdelal/1169",
         "date": "2026-12-28T07:05:07+00:00",
@@ -1294,7 +1303,7 @@
       "selected": 9,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 2,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/rzhivopis1/2279",
@@ -1316,7 +1325,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/chuzhimi_rukami/871",
@@ -1360,7 +1369,7 @@
       "selected": 6,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/enduranscience/3751",
@@ -1382,7 +1391,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/bez_seo/1428",
@@ -1404,8 +1413,8 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
-      "in_feed": 7,
+      "updated": 0,
+      "in_feed": 6,
       "latest": {
         "url": "https://t.me/deniskazansky/4604",
         "date": "2026-12-28T09:09:33+00:00",
@@ -1426,13 +1435,9 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
-      "in_feed": 1,
-      "latest": {
-        "url": "https://t.me/oestick/619",
-        "date": "2026-12-24T10:53:52+00:00",
-        "title": "Не успели обсудить на стриме – у кого какие полезные автоматизации/рутины у агента"
-      },
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
       "error": null
     },
     {
@@ -1448,13 +1453,9 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
-      "in_feed": 1,
-      "latest": {
-        "url": "https://t.me/WorkSmartPartyHard/218",
-        "date": "2026-12-24T09:37:26+00:00",
-        "title": "ОСТАЕМСЯ ЗИМОВАТЬ"
-      },
+      "updated": 0,
+      "in_feed": 0,
+      "latest": null,
       "error": null
     },
     {
@@ -1470,7 +1471,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 3,
+      "updated": 1,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1510,7 +1511,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
