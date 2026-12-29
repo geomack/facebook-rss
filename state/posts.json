@@ -1,12 +1,85 @@
 [
   {
+    "url": "https://t.me/drunken_masta/7902",
+    "source": "Пьяный мастер",
+    "source_type": "telegram",
+    "title": "Пьяный мастер: Фото",
+    "text": "Фото",
+    "published_at": "2026-12-29T07:35:05+00:00",
+    "media": "Фото",
+    "images": [
+      "https://cdn4.telesco.pe/file/uPLYtIJ2x8geHEHllujW28bW8njCb1nKbon1pmBpVfH7uef-UXl1SJNzvdEqozqpTShT0xpfuXdVhkk4KJYyAeB9jPI4GAO_4olAWb5fqTxJZjhQl1IEuuTtXPcZ6t8M3n4BPyI513cNj_k7hAMrmfHIopl0gi66ecbuMghjFYVumCx1KZMWWMQ-lYtnMZ1YEdBfVffrkqllYkv9c-CBr0JBCaYhdpHovM0EorQKR_G1lBGxtwR2BjFYeN-FhTxVrFEuXkQoZCZxz_UstI8qT8b_JAW1lNItyUPY-xYTCw22SQ_vQDeeUaavb5xIpVEZ_D4btkucZfh8AiLv09J0SA.jpg"
+    ],
+    "videos": [],
+    "first_seen": "2026-12-29T07:45:27+00:00"
+  },
+  {
+    "url": "https://t.me/disruptors_official/4266",
+    "source": "Дизраптор",
+    "source_type": "telegram",
+    "title": "Дизраптор: Anthropic признался, что шпионил за юзерами. И что, все это схавают?",
+    "text": "Anthropic признался, что шпионил за юзерами. И что, все это схавают?\n\nНа днях китайский разраб расковырял Windows-версию Claude Desktop и нашёл там зашифрованный модуль Umber Finch. В офлайн-тесте тот выполнил 153 системных запроса и собрал отчёт на 136 полей, включая ID машины, железо, статус антивируса, сетевые настройки, открытые порты и много чего ещё. Плюс считал нажатия клавиш и движения мыши (сколько, а не какие, но всё равно - такое).\n\nПо сути, они запихнули в Клода лайт-трояна, чтобы подсматривать за юзерами.\n\nВсё это подтвердил сотрудник Anthropic Адди Османи в Твиттере. Мол, да, это был тест на части аккаунтов, чтобы поймать реселлеров доступа и забанить всех русских (шутка, для русских там отдельный троян, и его не найдут 😈). И добавил, что сами чаты они не читали и не собирали (верим?), и вообще тест выключили. Но если захотим, можем хоть на всех раскатать, как решим - так решим.\n\nКомментаторы разделились на два лагеря:\n\nПервый, самый большой, ожидаемо в ярости: \"Кто вам, козлам, разрешил залазить в мой комп?\", \"Это малварь\" и т.д.\nА второй пожимает плечами и говорит примерно так:\nА чего вы хотели? Клод лучший, Антропик всех на него подсадил и теперь вертит как хочет. Могут что угодно творить - ничего им за это не будет.\n\nИ знаете, интуитивно хочется понять первых, но согласиться со вторыми. Что бы ни говорили про свежий ChatGPT или лучших китайцев, для кучи задач Claude всё равно сейчас номер один без вариантов.\n\nНО! Думать, что лучшему можно творить любую дичь, тоже не стоит. Даже топ-продукт может такими приколами получить очень ощутимый урон. Просто работает такой урон не совсем так, как многие думают. А вот так:\n\n1. Уходят не юзеры, а разрешения. Антропик продаёт агентов, а агент - это штука, которому нужно залезть в комп, почту и файлы. Без доступов он не раскрывается во всей красе. А после такого часть юзеров останется, но от греха запустит Клода в виртуалке и почты с мессенджерами не подключит. Выручка компании не изменится в моменте, но потолок следующих продуктов автоматом станет ниже.\n\n2. Обычные юзеры не оттекут, а вот корпы очень даже могут. В серьёзных компаниях вес имеет слово безопасников. А для многих из них зашифрованный модуль, который открывается ключом с сервера - это троян. Значит, часть может перейти на Клод через облака Amazon и Google, где часть маржи (как и доступ к самому клиенту) забирает посредник. Либо вообще заведут вендора, где под капотом и другие модели, которые можно быстро переключить одной кнопочкой (= увеличится отток). Или самые критичные процессы Клоду доверять не перестанут, будь он хоть семи пядей во лбу. Или просто вторую ИИшку развернут, просто ШО БЫ БЫЛО, мало ли что (опять же, рост вероятности оттока). Или всё вместе это.\n\nА я напомню, что у Anthropic 80% выручки идёт именно от корпоратов. Для сравнения - у ChatGPT около 40%.\n\n3. Подарок регуляторам. В апреле нашли, что Claude Desktop без спроса получает доступ к браузерам. В июле в Claude Code нашли скрытые проверки, вычислявшие юзеров из Китая. А теперь вот это. \n\nИ ладно бы... но проблема в том, что они БЕЗ СПРОСА и СКРЫТЫЕ - т.е. каждый раз их палили и деанонили ревёрсеры, а не сама компания. Так вот, первый раз такое можно списать на \"эксперимент\" или \"случайность\", второй раз - уже с натяжкой. А третий раз не получится.\n\nСейчас в мире тренд на суверенизацию онлайна... И, думаю, даже в странах-союзниках США могут найтись чиновники, которые соблазнятся выслужиться на этой темке. Ну вы поняли.\n\nВ общем, лидерство ≠ картбланш или индульгенция на любую херню. Скорее это КРЕДИТ доверия. Тратить можно, но он конечный. Так что, даже если вы офигеть какой лидер на своём рынке - делать совсем непопулярные штуки лучше очень дозированно.\n\nДизраптор",
+    "published_at": "2026-12-29T07:33:26+00:00",
+    "media": "Фото",
+    "images": [
+      "https://cdn4.telesco.pe/file/oAN9d52nK4PaLbOJZS0g0syFwSmQc6dMc9r7UpVuJr5r_mtpFIqj4VpSSB74xa5lczRkF1bX8J-Rj7jIZXhy-ZDs2YxZqss1tOCOiXTSBEOk8zhZom6tFnzVeworRcNrpn4mrNLgfSfPh0Bx1V3NhrWDKKRMzA-ZxbtnnOObfRGGsGiMtwl2uvD0dEa2rkLWnwz-T-sb7eD-c66rAPUu7cm18PcPBhJoeDHvuEHFoO9Hr-5JxjrdQVMsEqnbKGycTBrLAZ2CH8cCRfauoQmRIPRgaxhu4RlTNd-vCVM0MjmX5_JhLLUattN409fmeM4HfGw4lfXJ0jw6XOnTyeDNZQ.jpg"
+    ],
+    "videos": [],
+    "first_seen": "2026-12-29T07:45:27+00:00"
+  },
+  {
+    "url": "https://t.me/runforhealth/4314",
+    "source": "Бегать просто",
+    "source_type": "telegram",
+    "title": "Бегать просто: Так, хватит уже серьезных материалов в этом году, пора отдыхать!",
+    "text": "Так, хватит уже серьезных материалов в этом году, пора отдыхать!\n\nТак что пока Александра Воскресенская готовит интересный материал по спортивной психологии для уже третьего номера журнала, мы с ее разрешения стащим из ее  квадратной запрещенной фото соцсети несколько прямоугольников с беговой правдой\n\n*Instagram принадлежит запрещенной Meta",
+    "published_at": "2026-12-29T07:15:10+00:00",
+    "media": "Фото",
+    "images": [
+      "https://cdn4.telesco.pe/file/WvW-1X7FAx0OMrXsoJxY8IBmtQYSu30eXhIyXzFtR49jycw7NYUitDSMoX-u7Ur3laG5gGUjn7h-OgYj_n1ciON1i3_BworMB_NRCtfurW64UlcaRUa3kaAIha2eOEnZfT01AfBEpPKlRwmZmYIy0GvAbMM2BIfiAPjEOztzDSLG1Aa1axNLtZ0sCiVSkkcbOFVXVykho6iIyej9oP2L0KUZ2zHdj4NV6R0c0Njw1ykoiXLjIp1HVrxHnsH9fdr9CLbYH2LFBam7noI7jR9idSpzqs3-e1HaPEh8KLOPx2gZIwkKmXjbwAuHncyN6fsxPqwgL73hDR-q2zM4ySLjVg.jpg",
+      "https://cdn4.telesco.pe/file/GF0HJPfZsN-O4lN_hMOEJuyI5KDmj49w_4RFKoq_8l3nlpVyCrtRyU2dYG4p-bjjwON06hGOYarKgQss65GxAUHm59f6Ck4X651xoiRz3E39tRilg2VbZ2LySNT-KfZveXCb_YluHPCLTQ09zXa4FqGRuCccJkr2VZ6tu8lfbhC23yrOYP9tGoLjOIlpwatzP0vdzFmZHN1Yqd5nuHPEgVmOdy3audVzz1uEpfiM-Sc8cqUGLfsizwvyy_Ecr5t_Y5i98fQX779fluWqDuGOIzDaVynTrIoriTP4-fk3usGgn1z7tkt78ld5iFzmPDRiYSUPO_aDd7rEJqJcSuZDWQ.jpg",
+      "https://cdn4.telesco.pe/file/pPCenUzioPxMu3dlFAK1qkIC56Art35GSJqvphoVHP5yBA97kAo6d68aojBhBcwQeFcwNJBCcVYk1P8LoD5K-bCVnRAGVjrwRdxTz1k1Bm6S1KcDkLoHnLg9gb7ZN4bcgi1BdR6H52YAhFbv-mDST7tFY2EaM6lQpA_UUOCvgbHOTBgxiQzkjeMIYrNiHcdHduUI2AfnkVbtHbSCWfyaYQVBX1I6wJSDGbegGh1_HMmzfNQ0-v7R9GgZ3cYLIFSX2PsAUFuJw1lm7wr6puQs2nyEu5P2lm5vqyKDOOJq2NLG1QCv5efiEGq2J71iNwSUGTlhYFgGpNdDeTaBbPaFqg.jpg",
+      "https://cdn4.telesco.pe/file/LqUjQAmLglVIcSxtk6GhaJDEEJa-2O3idOyzvKBrLF4alfsZRMRpCfjqEsNtVUsGYqoD8gwEv6OAlcumwIyTm1H7wqyHMvPvsqJvHlTtdLSPolIczR-bHCOvLj4BSo2UcM41ew4YKYdNsUwEmKUFz1acnWtjcvg8eg4XsPXaHmd5_gKnxpZVytCQ_nWDZ5wgOoKPPU_HHrU6abGvlns6FH4f6DOJf0N7IS2drIuaqJ-rLLLk60T1f31oEXKdDPvm7b-WxY5IEZ5uU-eayWZxFUl86xBRuuKrlZRNpSiBAgAISMBXi-vPOg2P0yjpGR9aRKFa7-tIfDTtHXPHnxBXhQ.jpg",
+      "https://cdn4.telesco.pe/file/gvhOQZLf28I_GEjHrkvSG0a7_rumDDvjfrCex1hpDc1tyOi8M0nlB9lrs_Jgu49CZ4zbXMWlYirW5M6Wjpm8-10YY4Tni735jH0eAvdizcVKeW_9pYZT5aG3p0AN7ULiXEvtuPeByyqf0iJKYkkO7wFNf9AoPYKQdF0OoqffGu--BVp0GMtj7lsQC8O6nz9iOWsUTAA1dYKwTtBbBEdAhELmkQqDOh1n3J-u4KoIJXbtrhSahLISIPG0S3_1mIXT3pPR_RbIdqRJyjclpEPoX6T_PqqGjJHsU01KyfzkdtRdTah7ip4n7-0sLsB7KkMfv0brz1JW1aN4AQma_HArOw.jpg",
+      "https://cdn4.telesco.pe/file/KolxDKO3YeIm-Kk3UzrSAczc8I5dSAx1cvYQTJFsjivf98sm-qIBQi9XCshCkg-i3cPQ1vqBEq_UFGkmyJUAQjxcB6t7mJOi2x_kERBYifx2K-Ut4FKNk8hl56nUyVFPbjF_ZMni69nGFoH4PZxkvqUyJwodiiYQgGp3POTgouIMOkiUgBcfxbvMw3Gp64QiBQJ0WlJMTlaJCi81RgfwH6bc3xRnVWDI3bVdisV_cbWu5B1hl96o3u7J2cK1VsaKBNZliD1PXb5oG6hqZdn1iOL-lfB0aWXiZAwfX5A40zw5UfGVmYj46j4paLGFoGm-brEPlVnjX0jHLJlB39GOhQ.jpg",
+      "https://cdn4.telesco.pe/file/arncTwNbkgTsLzHkQyxZhkZq6STdH6D4YZolIYglcENBdNRpItbr1vcF-As9K8U-bIScoEWHAhUB5OBwYXIUw-ct0yVIydgyUA94SAIdYxZPVO4z0sYTG5KwdA_jATtQusP0Ich8er9E3_rU0X_MHqjXA6fB01fRPfpzEsvZQbhjQ_g2yHB4PTLU6OJYslC3NdJlb135PvfsfY4nvCqkjjn7qGbNJgbzKHrtG3H7t_tDfL4qRy0jwykdAjFDSoRzh5N1PQg9z1IYSUaI6ER5QLSgxXUp4WSbyPailnUfSYrV-4tQfFZaR4YJj7ikQLfKxRZuXhjfKXIkGpSpvM-GUw.jpg",
+      "https://cdn4.telesco.pe/file/cjbnejY9WycXWmUKGKweG3MZIuq10iMh0ol71uaFRsOvfmF23VzXwoDoGfpwRAdtwFvBxTW-UzIV86qQ-CrjFY2VwigIE3yEG7nozPZ6x_fsZd_CwtADNvPrMHTid4SpgwZvU3sdkcWvBmkVx5ZL1f4lC7Pi926ml-OGzUADLfPn6mCtGSiqKz-T8usIjJwL43a0M0aKwmsBkAK-IlxUM9md6rqwXDKNFf-P-Ism-usm_JeccmoQeDDb6Vh3GbHDk4J2ET_3M5bxl_sjZ5qcn5QTNXMk-UB3QmM9xGGL4c_cUW7wYgyLND_sgMYS0f0XtBlywZtLusQH0YpULxFsdw.jpg"
+    ],
+    "videos": [],
+    "first_seen": "2026-12-29T07:45:27+00:00"
+  },
+  {
+    "url": "https://t.me/bezsmuzi/22121",
+    "source": "Русский ИТ бизнес",
+    "source_type": "telegram",
+    "title": "Русский ИТ бизнес: Кто знает проверенных людей, которые помогут полностью законно открыть юридическое лицо в Кыргызстане? ",
+    "text": "Кто знает проверенных людей, которые помогут полностью законно открыть юридическое лицо в Кыргызстане? \n\nНадо нам. Пишу серьезно. Счет в банке открою сам, это не сложно.",
+    "published_at": "2026-12-29T06:44:54+00:00",
+    "media": null,
+    "images": [],
+    "videos": [],
+    "first_seen": "2026-12-29T07:45:27+00:00"
+  },
+  {
+    "url": "https://t.me/bezsmuzi/22122",
+    "source": "Русский ИТ бизнес",
+    "source_type": "telegram",
+    "title": "Русский ИТ бизнес: Вайбкодеры доказали, что, оказывается, можно делать быстрые, безопасные, оптимизированные по SEO, функциональн",
+    "text": "Вайбкодеры доказали, что, оказывается, можно делать быстрые, безопасные, оптимизированные по SEO, функциональные и красивые сайты с удобными админками, дёшево и быстро. И что большинство \"невозможно\" или \"это сложно и долго\" - лишь уровень компетентности и навыков специалиста.",
+    "published_at": "2026-12-29T07:07:02+00:00",
+    "media": null,
+    "images": [],
+    "videos": [],
+    "first_seen": "2026-12-29T07:45:27+00:00"
+  },
+  {
     "url": "https://www.facebook.com/duhovnosti/posts/pfbid0aYvnAgjBJCc4xUyovtPv45aEPG35tzkwLCr32GjyTXkLB81bzJtFmUWq7A35KaFMl",
     "source": "Духовность †",
     "text": "Продажа надгробий. Через дорогу стоит их конкурент.",
     "first_seen": "2026-12-29T06:32:40+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/981384395_1490326876585421_7292466956509193446_n.png?stp=dst-jpg_tt6&cstp=mx800x800&ctp=p526x296&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RHlS10krZO0Q7kNvwGUKdx5&_nc_oc=AdomC-N_VEyQ4UlUPKGINW5oHsJ08IIku6QS5U2COUfzUA9OUifV1iatmdwzqeWhaOg&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=kRZNa5J0Tbok-4iNuaE3Tw&_nc_ss=7f389&oh=00_AQa7CiqE0ZDddmarH6bMxVPeWBpcIf_fcIu9od-92tMvoA&oe=6B393C8E"
+      "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/981384395_1490326876585421_7292466956509193446_n.png?stp=dst-jpg_tt6&cstp=mx800x800&ctp=p526x296&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RHlS10krZO0Q7kNvwGOjs-k&_nc_oc=AdpjSgJvHB6B1E4a6qhDscnvtnqCuo8P6CiOfsr-UD2M51Ek9OFO0gvq0eVK9SSYh0A&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=NeSJukOjfubwmWole1Hmyg&_nc_ss=7f389&oh=00_AQbb4Oh4Cy7PL3qaO_L9bJMMvUPisOQxYXHHlK0ACx99OQ&oe=6B393C8E"
     ]
   },
   {
@@ -213,7 +286,7 @@
     "first_seen": "2026-12-28T21:45:50+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/907818179_2283618155895861_3667488250014274163_n.jpg?stp=dst-jpg_tt6&cstp=mx824x1464&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=Kp1loK9Ugo4Q7kNvwGbwE8o&_nc_oc=AdqV6JX7b3PjA_XGIYkSyYRRXRIL7ZlkghqKLJg2q89o9jowkaJoWplJa4gkwU-i6Do&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=VxTnGywGOFxra7ysarvCqQ&_nc_ss=7f389&oh=00_AQYuTKAxM0penOD3Zhg9LKuJYNUXFD5lAC0EktIEYWhHAQ&oe=6B391102"
+      "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/907818179_2283618155895861_3667488250014274163_n.jpg?stp=dst-jpg_tt6&cstp=mx824x1464&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=Kp1loK9Ugo4Q7kNvwFPFz6h&_nc_oc=Adp86xKrpbXZ7HP9e6hNDBMv8OZny8UYS7LlC9CDSAdnlW9ViWA2gIqi5ZebLGB9kqA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=ClnUdlw_v6Oztu7UJvSsYw&_nc_ss=7f389&oh=00_AQbtqA8zkgKXoPDWBlPNq-WlAzLbFV4fIBUfNoNuKE1Mqw&oe=6B394942"
     ]
   },
   {
@@ -264,10 +337,10 @@
     "first_seen": "2026-12-28T19:18:54+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/939085009_2146330049345629_6158517453206984882_n.png?stp=dst-jpg_tt6&cstp=mx587x800&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=eWXQwSMIA6EQ7kNvwFySeji&_nc_oc=AdrgS2_mZaViVlX8z4GcduFC-psBpo16JP7fVO0JdmYvENf08tGxCKdSV9xYxNcNl0U&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=0a9yjHf1k281AmG972T0Tg&_nc_ss=7f389&oh=00_AQbI9lYOOv7gDJvQxUh0tLXKH3vb0TErPWSBEDkg6uVx1Q&oe=6B39032F",
-      "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/985451810_2352429028868395_6562352826245281871_n.png?stp=dst-jpg_tt6&cstp=mx518x767&ctp=s590x590&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lujueY2Vt1wQ7kNvwHGJPI5&_nc_oc=Adr2mrSziPbUIhsvU8ho0ki3kFlmoGcEU-kydUP6NYWf4tU3Kq9t-OvJHaFDOcQxy6Y&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=0a9yjHf1k281AmG972T0Tg&_nc_ss=7f389&oh=00_AQZ5pE0ZkZiKo6aavFrH4ZGInTZ5ZpBCwaKqPQdsNLFOHw&oe=6B3914BA",
-      "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/982455566_2313367359225826_5513326815842875044_n.png?stp=dst-jpg_tt6&cstp=mx700x700&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=NhowAVNg_PgQ7kNvwFsRPAy&_nc_oc=Adrbqy2JIzVC7G1G8GtDrwzVGGWlSKrYfIDd8UJteDlrGQ7KQiPG3_Ooz9p4Bc-PC40&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=0a9yjHf1k281AmG972T0Tg&_nc_ss=7f389&oh=00_AQa7-lNElI5BX7iT04C91yelPP1BgxviGYlSZXq55QshYA&oe=6B390A94",
-      "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/982426219_2184442645612206_8596755430430880948_n.png?stp=dst-jpg_tt6&cstp=mx700x700&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-KADsJMrdlcQ7kNvwGkGDoD&_nc_oc=AdpO-40AgfMZvdglEiFb3HwFocBGnHe_gbYV5s7BwDQQmGZDdB4xQeP49r4MOQyE5-4&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=0a9yjHf1k281AmG972T0Tg&_nc_ss=7f389&oh=00_AQbSSqaTXBuWsW1YGodnXT2BHYs47S5GQpeiAvemJ2B8HA&oe=6B38EBBA"
+      "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/939085009_2146330049345629_6158517453206984882_n.png?stp=dst-jpg_tt6&cstp=mx587x800&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=eWXQwSMIA6EQ7kNvwELW435&_nc_oc=Adq8cSayp-di3_xRd7O7rZohJfAjhZcGrOidv7p_ZV0NJ6-Z5daIij4PbhdNf69F5L4&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=KAoWChmZzpXVpp40k38ZAQ&_nc_ss=7f389&oh=00_AQYr7vBbT8qgZe7p5zwr6yLm5vQxqO7yDOGUNarfv2PuzQ&oe=6B393B6F",
+      "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/985451810_2352429028868395_6562352826245281871_n.png?stp=dst-jpg_tt6&cstp=mx518x767&ctp=s590x590&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lujueY2Vt1wQ7kNvwGYxUMv&_nc_oc=AdpJpzRmMGkQJzBtNu48C4QPiZYJ7GcTUC0GhOlsuGrSP823S6wsmEtC0aSrQLuR0Dw&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=KAoWChmZzpXVpp40k38ZAQ&_nc_ss=7f389&oh=00_AQa6F5_s2eN2mTs7N_dsk498GZUD-8FQlYRD9JGNn2scSg&oe=6B394CFA",
+      "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/982455566_2313367359225826_5513326815842875044_n.png?stp=dst-jpg_tt6&cstp=mx700x700&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=NhowAVNg_PgQ7kNvwHNmhnA&_nc_oc=Adrlc_65bn0A8-gXJ8HZcRz-7rvEM30raoDD-Ng-yCGznWCdmqfAPvHfhQR1xchx3io&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=KAoWChmZzpXVpp40k38ZAQ&_nc_ss=7f389&oh=00_AQaQHANa2cd9XOLljHNDTRIukGFqXKt9v6gJiLoDuoYEjg&oe=6B3942D4",
+      "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/982426219_2184442645612206_8596755430430880948_n.png?stp=dst-jpg_tt6&cstp=mx700x700&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-KADsJMrdlcQ7kNvwGvPp6E&_nc_oc=AdphGL0QRDuyzU4AhugJAld7ujYFDjgEuOtbykJKXhhyavFw9VEhJpg6gBaciTQ0QPI&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=KAoWChmZzpXVpp40k38ZAQ&_nc_ss=7f389&oh=00_AQaibCJRfEOb6Qjg-UMquMvuvLFObzjzh0DL510W5Q5OUQ&oe=6B3923FA"
     ]
   },
   {
@@ -384,11 +457,11 @@
     "first_seen": "2026-12-28T17:46:01+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-sea5-2.xx.fbcdn.net/v/t51.82787-15/958911580_18657890998049579_5095358155758178201_n.jpg?stp=dst-jpegr_tt6&cstp=mx3072x4096&ctp=s590x590&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HyWU_tKierAQ7kNvwE_UB4e&_nc_oc=Adq8aW-VnYjdsslrvlqGh2_EbGpaiJBuC2piXiVRvaOHDPmZOfw_G5tWyWG_EIX5_4s&_nc_zt=23&se=-1&_nc_ht=scontent-sea5-2.xx&_nc_gid=NIrccIIQcSWLhFAI8yz48g&_nc_ss=7f389&oh=00_AQYtueiZaFMZ29VNnSfKScE5aWwZTl7AMCDi_BNE_QhzqQ&oe=6B39318A",
-      "https://scontent-sea5-2.xx.fbcdn.net/v/t51.82787-15/958843663_18657891034049579_4832989247042063254_n.jpg?stp=dst-jpegr_tt6&cstp=mx3024x4032&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3d7od1uo0R8Q7kNvwFxIbgW&_nc_oc=Adq3QvU5L81QUPxC10bagAqFnjO-RG7m2EVt4-h2j81xB9MWMAym7SwOQSuHeDs6hs0&_nc_zt=23&se=-1&_nc_ht=scontent-sea5-2.xx&_nc_gid=NIrccIIQcSWLhFAI8yz48g&_nc_ss=7f389&oh=00_AQbJz7sRZOSfEPaMT1OVceA-fHzWxZYmEQqp81vCX5_5Tw&oe=6B392E16",
-      "https://scontent-sea5-2.xx.fbcdn.net/v/t51.82787-15/983572875_18657891013049579_9066548098431585593_n.jpg?stp=dst-jpegr_tt6&cstp=mx960x1280&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=naLuY5w1QbUQ7kNvwH58ZxL&_nc_oc=Adr2zg1ezQ5O45MZuJOcwE6RLXXZx_d0Ku7whZ6TQ8tvNLJuqFrLI2lAhCmfg5At0dg&_nc_zt=23&se=-1&_nc_ht=scontent-sea5-2.xx&_nc_gid=NIrccIIQcSWLhFAI8yz48g&_nc_ss=7f389&oh=00_AQZ6Yd2U1tj32IvWXLXjsw3ZSh8VVVttR0vSGWpNReG63Q&oe=6B39171E",
-      "https://scontent-sea5-2.xx.fbcdn.net/v/t51.82787-15/946702248_18657891127049579_5145661793730406539_n.jpg?stp=dst-jpegr_tt6&cstp=mx3072x4096&ctp=s590x590&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TRNdsDGZ0qMQ7kNvwG6H7PR&_nc_oc=AdqlKwyzuSLrgQv1Wu4_6vxnV9Y5HFNzCRAgBhr4wosHB6JKParOy6yoNEo6zghDETE&_nc_zt=23&se=-1&_nc_ht=scontent-sea5-2.xx&_nc_gid=NIrccIIQcSWLhFAI8yz48g&_nc_ss=7f389&oh=00_AQaKmm0RgSLEy6jfKZ39_XwfnsF6PmWu6vwFT3E2reqnkA&oe=6B39262F",
-      "https://scontent-sea5-1.xx.fbcdn.net/v/t51.82787-15/983041956_18657891076049579_264248452368660040_n.jpg?stp=dst-jpegr_tt6&cstp=mx3024x4032&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VAPAaiM48kIQ7kNvwEQtgvp&_nc_oc=Adp75zx9pOxVJtyjyaGmgccrbE5tCqsKBfzRmzmB2kJpq33XljW9Bx86y9L0m1odurs&_nc_zt=23&se=-1&_nc_ht=scontent-sea5-1.xx&_nc_gid=NIrccIIQcSWLhFAI8yz48g&_nc_ss=7f389&oh=00_AQYmqhhcPkO_6q7dN9Hd3oeywK7vW7ysWEGB8Uv20oiQIA&oe=6B3928E2"
+      "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/958911580_18657890998049579_5095358155758178201_n.jpg?stp=dst-jpegr_tt6&cstp=mx3072x4096&ctp=s590x590&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HyWU_tKierAQ7kNvwH81_7X&_nc_oc=Ado22i4NMt1qdJwSHtmRDbY63eYemLSlHs8XU9HyfX2b2p6ViBI2PSKY6jWQixCCegU&_nc_zt=23&se=-1&_nc_ht=scontent-iad6-1.xx&_nc_gid=yZ6SrP56SZ_Pp29hgcZCzw&_nc_ss=7f389&oh=00_AQbXJsER9yoBh-SA7Pg6RkvR1oGmW8jvxhIE3sLJSf8lOQ&oe=6B39318A",
+      "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/958843663_18657891034049579_4832989247042063254_n.jpg?stp=dst-jpegr_tt6&cstp=mx3024x4032&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3d7od1uo0R8Q7kNvwGwzVY1&_nc_oc=AdqBwb6jr_u--n-v9svyX3taTDIR4NEREuWP4O4fOYYOC4S6xG_e79YRSOhLAjyiJ2g&_nc_zt=23&se=-1&_nc_ht=scontent-iad3-1.xx&_nc_gid=yZ6SrP56SZ_Pp29hgcZCzw&_nc_ss=7f389&oh=00_AQZoJ8CZzzWpD0UbvcSVddZc9lbIudyCaTSt1s7B9oYmcA&oe=6B392E16",
+      "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-15/983572875_18657891013049579_9066548098431585593_n.jpg?stp=dst-jpegr_tt6&cstp=mx960x1280&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=naLuY5w1QbUQ7kNvwEPkly0&_nc_oc=AdoURlHLh3CfcN8eromHrlmnTnEg0ZCOhCsxr_S7P4OH8SKu4o9S6Jf2alvOVeM4lwM&_nc_zt=23&se=-1&_nc_ht=scontent-iad3-2.xx&_nc_gid=yZ6SrP56SZ_Pp29hgcZCzw&_nc_ss=7f389&oh=00_AQb6RJtBjCKFe-YM4B8UNLq-YH24-mxwW-3rBqHrQdXSzg&oe=6B394F5E",
+      "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-15/946702248_18657891127049579_5145661793730406539_n.jpg?stp=dst-jpegr_tt6&cstp=mx3072x4096&ctp=s590x590&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TRNdsDGZ0qMQ7kNvwGusnCy&_nc_oc=Adq7pypwpDDVOa8Mh_l9t3DjY5gKzVVMAIcdsx82_yUUaZk5pNpVxhzJyb63lKbS4eg&_nc_zt=23&se=-1&_nc_ht=scontent-iad3-2.xx&_nc_gid=yZ6SrP56SZ_Pp29hgcZCzw&_nc_ss=7f389&oh=00_AQZP18_s0NzHcMlKGGq7NacrRPnTaskMTn7BtrHasRF3QA&oe=6B39262F",
+      "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/983041956_18657891076049579_264248452368660040_n.jpg?stp=dst-jpegr_tt6&cstp=mx3024x4032&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VAPAaiM48kIQ7kNvwH_fekE&_nc_oc=AdrRwpK1qsJ6QpIKxU6ktCdkLkE4XFE5Ly8AZhCfpicoBzeoC2cslgwLo40ol94kSOU&_nc_zt=23&se=-1&_nc_ht=scontent-iad3-1.xx&_nc_gid=yZ6SrP56SZ_Pp29hgcZCzw&_nc_ss=7f389&oh=00_AQZnC5cHmQgHG5Q7XZ6Bx_4UYus8hBTb7BISqZQrHBcELA&oe=6B3928E2"
     ]
   },
   {
@@ -935,7 +1008,7 @@
     "published_at": "2026-12-28T13:17:08+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/Gskvkjg4u4zZjVp1-R6PVphzMh4lnEQy7ejk-whNS_ARN384pDDOAXBkwxRilsTAP5Mt3lbLlxJ1zfaSFuBGMzpdWSzM2ATReUaLMHVpEpzfdMW03XZXu5C_T5YmpufkbWyFwItdwmD7ZP_WJkPvr4Vt2ml0DPcd91lC7mbJ6XJdT9LQr34mBPiKja9D4mcL5fPKtGBbqpspQeQsZknb7w6aZz3ssyGhmFDuZlLR-Pod3h1mFLJseA-bG4P7hhM3qIzDbrR1ANHkmOaVkAlkwblULHvDY522EsUHwDV8_diQBTzUPml91SMkWJJnUgPc9TMthjwUYpfcF_GBJsUDGQ.jpg"
+      "https://cdn4.telesco.pe/file/YpWI0-1-XRT4QmjsZkxaM8uDlQeMrlrRq8tCR19GrCUZU2W_PAjUQnLCb_D55uJJvO6-fOxPiJncoF6Yo9y8u-29gVyta6bvQTl60VNZh9XgcauAQ2-5JuB_JaOVhYfnfE2cR0iUx0ULXl219zquy1J5UDGKiTUa03NPjJ5vSFN8bxg6aBUgwS0wtZ4HJk2_nCTqqnnkW8Nzy06iIYyhg_UOSl35maIYy7OKpjGHZjxCCruZgpF2DAjWT22C8YfJszaYWo44cg0zMfEuRz4UTwuZKQxZ4wWv6nDLxLElE1F3q22Isak8-VdMsDG-8sjDs1E79aF4w4n3XNcMUjGvWw.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-28T13:44:44+00:00"
@@ -949,7 +1022,7 @@
     "published_at": "2026-12-28T13:21:16+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/GUHNZ_63ZYs0pDUi-qmONvB6ne61c_KjmC9aDPA7hARX-xao-TLZaruY9CgWtilXR5fZ9XiOgIzQzDZoCKcHH2he0In7mcWa-xLxS8L6NUERlprVOsG_rQSJS-JyWi96aUd41utKa4hw5T2XCGtXbNQFqZr0pSIXcU_LEWOAVTTqbSMbpWV5pvqQ7T6vvEDFnkRwOZ7EbrjUmzpT1Ym877aQL_pPKKQePxbRsOZAJRV3vrYLC6We4tQAlkTJLHVWhtrSPFbucQ-k0KUqU2FYzNHqt5m9ms8DQIp-c8cqe8kg3Jo8deLK1-cKYGP82o6A29Be_-Tr5KYt2GBjlJSljQ.jpg"
+      "https://cdn4.telesco.pe/file/NZAhF9dkD05AyTg2wSYDe-CrW0JZiidMt3AMrFvMNGbYjbSzVIystE4bmcyEfQQh-uxrvAKnFyReGa2NHuqJfTyBLGZfL8ttPeyuye60rRx8FKPIMPl2suWKcm3M-QN51xqr65a5kN4hhFhB2u7uRzQLU5sOsamNluczlgHWQnPpmkbY5cx874Wy4mY3i2CZ2xAGGfQse09RkMGw84fHE1MSlylEEfLaGtBmLCj7obaL796fiLM0W61s8VKyI7y_4x3RDMkRxJp8VyqnXHORAQv6tpFiqQF2DrrkDQ1AE_iPnOtS-zfAlYe5juwHcO0CArRWoe8g4dKLpsvz_suCyg.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-28T13:44:44+00:00"
@@ -963,7 +1036,7 @@
     "published_at": "2026-12-28T13:24:07+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/VCbdqAeayc5vK0tpfz_GA9vHtpA3bQstD1nddoNNgT8EwzHUebOPpr-LJ8sgn5sCyDr-96ShcQjrL8L-vCvsIRX8k767HobL4K9r-QmROxYjf2Huz9ynP_bzcXyo08G1uZsoMsRKnPtmF-9pmjGrMYXOeWNmu7sy3ulvULHwnVqjvjkPLrhRykoNe3M7BBq6pqHo_82jd38Uc5cxTf_pkI1Vh3NNgpZ4bPvSDKUfvkHR2W-W3rJ3Z2VO7V_ibyTDuyeDtQj23v2UVbY7fhqXeoyFaxduJZptqXkISHrYu7GAKI0B0um2X6JevfGqaTIo7LMjsmcckBtnyJR0q0uQVQ.jpg"
+      "https://cdn4.telesco.pe/file/OEs7Pw_ZjxvHDRYcXGzZaL-1_CT-DN5cMIv_CY8NHHIT86ucw3fTf8SIEgsnsxEoJfNsHasuYlqiEMTu5VOaGicOVXLWQOKonE5RHpSHbMbIMRZus0C1mFQanjnW03bl5o8Unluj9qIr4ucdiLTD20DZpjserxzHsCTpzr5Vy46u5jhijgsRGwWAOc3w5vZxl0wMY3g2d1vVQ5TRgZABcGDBb9SGCl1189xiRUCDAxyFGI0xNSoQcbUBgEwxg126t2f-GW0PymbgRtgffUWqNez_hAcLEGbnO_HY5Ld9CEXSpVHX4lS_zpm3uAcWZfxzD6CLkMHecLi7ga2HEnyBeg.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-28T13:44:44+00:00"
@@ -1183,7 +1256,7 @@
     "published_at": "2026-12-28T07:46:34+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/VVZlt-inwrXV65iXZTsZBwLlI4BMjFxvYmWcOHm1X7YEdT6siW3j006UKxMb_Xt5Cry5PRjtwATtby9k_cU837Sk3azqaptZtbfESKMKy7bcfMXqZeWBcdfHaRnxvYn_jXA4RPELv3S2ztid1z3zKsfozUdiH3grvQxIS3mOWWJFl3BjEiSAUKZ-oxeq9InqhKJdajRokYEk6XyPN6ZaEp5mwLDb8_snCs2BeQpiGLDQb1ZkOXny67byLY0yd6hD2k6Tloj7rQ46cFq6eHU0oryRrN9NdIshYxBUk3T6j5ms3MAY52CnnhWc7dyiY1tIPrIZDuEO_cHg-miZy6hBYg.jpg"
+      "https://cdn4.telesco.pe/file/JAo0qkCON0dOqjnpVQm33EKCz9XfHK_GsmkwYTINiYlBmWZCxuKbpJbFRIGy1brLA7vjQnBvagiaf7FbQ_DtI_B3RkHxXNaV7oCNmdsgfgZIgL7S4ZsKQju1Jl-UJor9zvhy0pEjXD55pxxCwl4hR_gDrt-ICU4JF8cutWx5Sv400qBFwTayKEFmxTz_gNgi06LGIEfBLwDjJRG2gxlu1zButd4ny_hxifbXxX-TD0uUNrI2r0EPNW1_I9KYBIJyVcZ-PJHL9awIEOKt9pDWU89oZM_s1tdzY4r-eSDOCCk48hsgqCFcXzZJ9N3iMKIddQBdP7OWpg0qqeVULYg1Ww.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-28T09:46:03+00:00"
@@ -1374,10 +1447,10 @@
     "published_at": "2026-12-28T07:35:06+00:00",
     "media": "Видео",
     "images": [
-      "https://cdn4.telesco.pe/file/aSKPAPZHI_XDxXp2YyoTRZLjKIGBMw2eBjJskz--U9u_0tNCOWkjiSSToxw9Ex4-1ogfTEgMIKd1W3LrBAy8a2TOfAymzJE8TYOCXMNp05TsxktAqKclKyhbPcyXzH6SWa_LBo_zBe_8EEdFfF0-P_m-loepU3BWlVs7VX2zpLHIOMO5pRl0DIK8NlXyO1fm9difvhU8w69TCaP-UtaxAz7HrahEnNZT32aav2RxEmvvzNMkxaOu7oxr8XJs8OLXCbkfB_zj3NhB3kMiV6Q904_Pe7HcdNOfuuVxyaM0jpE0Mq1He1g49SP979bxKltnXuHdl1OUwGsmYjKuzPfvpw"
+      "https://cdn4.telesco.pe/file/JUklx76jmqQYpFppSl46tvNe1C1E6cW4eUoKsPro4Zy_1jXZigwAtRn_TyMOvmxwGv3C7BVk1wtokvUFgudmb3qhRgC_T2T0GE4QhP1zl6C9V7sHs7xBke5k7HhMC_AQtFHxVIqz6ZPEDbTAn8qCy_3ttom3YlMhrVWtsZdtRtqDjIugi5IG_T6HY4-MqYuiRs8qM2Xel5OdsBmm5-AUANf08zu3dEJi0lOXuBTv7ELXA90dyS_lM3nbxue8S1kl2cv36bNh0nkKwkKjZQwVEDvvMoB0xfmKp0aBIJ3MpnMXCk0U2eIAfczvdTVh8Oywxa7R799vvQM8r7byf6buSw"
     ],
     "videos": [
-      "https://cdn4.telesco.pe/file/3f6fbec329.mp4?token=CzW7OcgA-9b9AhTTz6tNTqpw-5_05iUMj5fPn5pKJeqq1yIpisno-I8zRdeZirkgDUhDygZOPPfxoddiQ3HX700jJglHQ6aIKUJZfRas2vEJG__jLZn1HdZ1N5baNXDCUjbfgZOowTJjYvT23JFy1B4hdLI0SkumybsUHevrV-1myMBgJ4GiizMpoVu6o61PGkypqgda0nKItFOyt-4cTnezYS--4rLOtMrq3PubIm7dxsnOW4pNpY9DTUQiUyKrYLXEr9EZ7F-Eytw6uGCUdyPFuMorUGAcZbwDKC1qew9U94sNFh90I4AGuA7l6TPu4ADeXNJ3kNeCxVX49e8HhlURE7ow9vPB3ScrURhU4XVkFx0501JhU5eemfpbupDY_jIhZx_swXLBu5dCGg_lv2DltuaOcvJHfo-w4Ox-8rWRtb5AcM2MNSRwnFs_hv1IiR_PcvbfLVWw1ug7MA8k3480_C4mI6-P69n4JXAPYRVNVhLM-uW17JtI0f0rinP8VvWHVcnxTrSkz1MTX1YJotaKyxK-2aVb4oPIHQRaPVlfd2Jc4HkLbbBS7UtzdCkjQyb7FMPDykmXeRjky8EFheykaCjuOk-pb4zUWdDemtgRFIuszWh4eVx13TPtdWAXFlafZcpHZwb1doa8F9AK_cFe4UbkoehORJx_pJcfXH8"
+      "https://cdn4.telesco.pe/file/3f6fbec329.mp4?token=Subggfuo5Aj0JQHfNShSPYKiE2ERuoujGYyKC7LGFq2O89BVBtQcBqOnNTU_YMrdFEUZkimVvnMvKs17kiEa7ev0jdHR3hgmdaVtT4Gtc5qx6oNK_lyJirqbHhZwV6P4iWWtIO1Hnck88nOf0q5B5ly2FM0RxIkPsW5ItyyqrRtY-gvUWlTUcwYJnLFo-qwsGpRtGYp2FWA_IiLOZwBtjxqLc5srUZfSks8KPVGF2FS5hvN6xp4qYMqbE-vJdNXSPs4TWUSLKQKSHpFW7bDybymDr04vlwcHbiGKHl6YIxMU908TfryAHyTWduKl5Yd9fLyOHS5Zge9_7XVJd73vZmm3tKilKkrC4xmd8ywHOozFWli1TrNieu-OTiwOeCr53cx86pEuPfnUiu8OGHn8fVXZQl5vyMkipNEHadQDi4yCGL_YD3SsY8Rp-X29KAHfM4Zct26XPIV-lN5SVd3Od3p5WHdNzB9F-08uFB9DQurPFFhVAbO_XAviEPHc8wwA_1ugJChhqBWkkwjZojmABEjEqBJVZ0v-Pncyfpt-TZYBZcO8QExqoVlihUlQfFi_fXaqhy3D_t4HtgOQwzFGq7IzIeiPEafkcfWXYcfT20B0ZYpoatzVScOq48cDUXF47W0X07gdYYZPB62ox-ZGV78uVbIEi1WGAmQfGrWXtq8"
     ],
     "first_seen": "2026-12-28T07:45:23+00:00"
   },
@@ -1416,7 +1489,7 @@
     "published_at": "2026-12-28T07:05:07+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/vt5OB-DCFAJVpgQSDv0NaoNXC41F4sGTUUQqwasyz9xcebwG4rDkmADjt0TVfXaq0R55NaQCmEf5hy323GpwB7U1OOwTbF4fXyP3UgUXYSi7htbVrH0az8b45_Uq9qlhTGlZJFh-6GR7IFIeMwlMHZ3TZjg0_-pRuez7FAPEzHXXRk7nlo6yLR_OBKqQiHoCZj63sPTb55_55kRN3kN7OIMMbNXTY2n6qlj5VzmY71ZyW4FpJH83kuJSOxwf8ayIXpGg5F7f1OTX4GhoJUI33P-0De7D8NK1k41poZpF-A-vde3q9gUXDv3Y2kYhQU3Ggn6A0i96lMKrKZU06eIu0A.jpg"
+      "https://cdn4.telesco.pe/file/Gk2Ned0wX8jCWKRTXozlzE2bAJRs2-VTMyoalpnVsx-OLrbPg_cBCcBHCxFpL-nhdbz5NI0FEzWcMI_jJGKqLhI3jP1k5b24wVXJubACHznAJDTYoLsIXexVq7K1kyrqWvGpS-_eb0-QfWXN54LuuUgTKj9mu4KcbpYkHR_da5TPNOc69gEGjQW4rzQoYYioa5eHXf5LYHLfm8R2K1sAai70bJgjc1vU-7-IXj6zH2Puos8kzFurECYfvur20HGenqcVtnXFhrleH7An7gXvPjbhx5MptD9fv-nxA_1pYSYSEe_-U4sKGYNraDAF9g87V2smwELDDEd2ma-Himqsog.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-28T07:45:23+00:00"
@@ -1438,7 +1511,7 @@
     "source": "Ренат Шагабутдинов",
     "source_type": "telegram",
     "title": "Ренат Шагабутдинов: Лучшие книги 2026",
-    "text": "Лучшие книги 2026\n\nTraining Essentials for Ultrarunning\nЗдоровенный талмуд - полтора, наверное, килограмма здравого смысла по поводу ультрамарафонов. Успокаивает и помогает в подготовке. Напишу материал по ней для одного из номеров журнала, очень уж много полезного тут.\nНе то чтобы мне нужно было еще одно подтверждение, что я могу и дальше спокойно забивать на растяжку, массаж и отслеживание пульса на тренировках, но от авторитета приятно услышать!\n\nЛучшие ультрамарафонцы имеют эмоциональную связь с гонками, которые они выбирают. Для них имеет значение сама гонка, сообщество, атмосфера. Это один из ключевых факторов успеха на ультрах, по мнению автора\n\nFaster\nЭто новинка 2027, так что немного забегаю вперед. Но мне довелось уже ознакомиться. И это явно будет одна из лучших беговых книг. Не меньше здравого смысла, чем в предыдущей (только дистанции более короткие, не ультра), от не менее авторитетного источника, и опыт бегунов мирового уровня, с которыми работал автор. \nОбязательно будет обзор и цитаты в журнале.\n\nThe Running Ground\nПодробный обзор в первом номере \"Бегать просто\".  Беговые мемуары CEO The Atlantic и бывшего главреда Wired. Томпсон победил рак, вернулся к бегу и бежит марафон за 2:29 — при работе и троих детях. Умеет писать автор, любит бег, вот и получилась одна из лучших книг про этот самый бег (и не только, как водится).\n\nDying to Run \nОбзор во втором номере журнала.\nМэт Фицджеральд бросает вызов болезни и участвует в ультрамарафоне (100 км в пустыне), борясь за возможность снова бегать и соревноваться - после длинного ковида и очень тяжелых последствий. \nВот 35 книг вышло про бег у одного автора, а каждую последующую читать все интереснее!\n\nКак построить великую жизнь\nМасштаб исследования в основе книги впечатляет. Герои американские только, было бы лучше с разными странами, но все равно получилось очень интересно и полезно. Как много автобиографий в одной. \n\nBit Rot\nНе новинка, в отличие от остальных, но я только добрался в этом году\nТысячу лет назад вы знали, что жизнь ваших внуков будет похожа на вашу. Сейчас в 2016 году мы знаем, что даже не 2026 — спустя десятилетие — а 2020 год будет совсем другим — и, возможно, довольно страшным.\nАвтор говорит, что термин Bit Rot (что-то вроде распада данных, распада бит) описывает то, что происходит с его мозгом с начала нового тысячелетия.\n\nЭссе понравились, это размышления о несбывшихся ожиданиях из прошлого, о современности и будущем.\nОбо всем понемногу. Фанатам автора можно прочитать.\nНо если вы не читали его книг, лучше начать с \"Поколения X\" и \"Мисс Вайоминг\" :)\n\nКасабланка навсегда\nКасабланка — это не только та самая песня из детства / юности, но и город фильм\n\nКнига очень хороша и интересна будет, думаю, и тем, кто далек от кино — как я. Вот история с мистификацией (читайте по ссылке мой пост) вполне могла бы быть и про книжный мир\n\nA World Appears: A Journey Into Consciousness\nНовая книга Майкла Поллана. Этим все сказано. Исследование сознания с разных сторон, написанное не менее увлекательно, чем его предыдущие. Смакую потихоньку, цитаты будут обязательно - но уже в следующем году\n\nКнига Уткина\nЧто тут говорить вообще... Купил себе и дарил друзьям. Книга достойна героя. Для меня, как и для многих других любителей футбола, после ухода Василия Уткина навсегда не стало важной части нашей любимой игры, необратимая и грустная потеря.\nЯ украл для рубрики в журнале \"Бег в России. Мы тут не бегаем, а жизнь живем\" фразу Василия. И поэтому обложка книги живет в первом номере. Но сначала согласовал это со Станиславом Гридасовым. У него, кстати, еще есть невероятного объема книга про саратовский хоккей, куда вложено просто не представляю сколько труда.\n\nВенчурное мышление\nХорошо написано, полезно для всех. Мне помогала в самом начале пути с журналом.\n\nРедкий случай (но такое уже было, например, с книгами про бег или выступления/презентации), когда российский автор пишет и издается на английском, а потом оттуда переводят на русский и издают у нас :)\n\n\"Я скорее инвестирую в отличную команду, работающую над неплохой идеей, чем в неплохую команду, работающую над отличной идеей.\"\n\nРусская промышленная революция\nОсновательная работа с источниками, ответственность перед читателем, вызывающий уважение подход автора к работе. Интересно и с точки зрения тайм-менеджмента и организации труда, и просто для расширения кругозора.\n\nHow to Live\nОдин из моих любимых авторов (обожаю его \"Откровения оратора\"). Как всегда с юмором. Правила жизни. Первое - постараться не умереть. А еще \"вы - не ваши мысли\", \"думайте медленно\", \"Задавайте вопросы\". \n\n\"не было комитета, состоявшего из лучших умов, обсуждавшего плюсы и минусы день рождений или пятидневной рабочей недели\"\n\n\"80% людей, живущих сегодня, никогда не летали на самолете\"\n\n\"интеллект - это потенциал, а процесс мышления - действие\"\n\nНемного хулиганства еще никому не вредило даже в книгах. В этой книге, например, уже после всех благодарностей, в самом-самом конце, вместе с именем дизайнера обложки и макета и шрифтом, есть и другая статистика и информация:\nАвторов: 1\nПорций фо бо съедено: 34\nЛюбимый виски: WhistlePig 15 year Rye\nЧерновиков: 4\nСлов написано написано / использовано: 65 тыс. / 30 тыс.\nSHIVA-мир\nУвлекательно и содержательно! Про то, почему 2019 стал летом целого века или даже эпохи и какие стратегии возможны во времена перемен. На одном дыхании. Отозвалось переживание автора по поводу следующего поколения, по поводу детей — мы успели пожить кто и в беспокойное время, и в благополучное, кто в основном в последнее, а текущий мир интересен автору как исследователю, но он беспокоится по поводу мира, в котором будут жить дети.",
+    "text": "Лучшие книги 2026\n\nTraining Essentials for Ultrarunning\nЗдоровенный талмуд - полтора, наверное, килограмма здравого смысла по поводу ультрамарафонов. Успокаивает и помогает в подготовке. Напишу материал по ней для одного из номеров журнала, очень уж много полезного тут.\nНе то чтобы мне нужно было еще одно подтверждение, что я могу и дальше спокойно забивать на растяжку, массаж и отслеживание пульса на тренировках, но от авторитета приятно услышать!\n\nЛучшие ультрамарафонцы имеют эмоциональную связь с гонками, которые они выбирают. Для них имеет значение сама гонка, сообщество, атмосфера. Это один из ключевых факторов успеха на ультрах, по мнению автора\n\nFaster\nЭто новинка 2027, так что немного забегаю вперед. Но мне довелось уже ознакомиться. И это явно будет одна из лучших беговых книг. Не меньше здравого смысла, чем в предыдущей (только дистанции более короткие, не ультра), от не менее авторитетного источника, и опыт бегунов мирового уровня, с которыми работал автор. \nОбязательно будет обзор и цитаты в журнале.\n\nThe Running Ground\nПодробный обзор в первом номере \"Бегать просто\".  Беговые мемуары CEO The Atlantic и бывшего главреда Wired. Томпсон победил рак, вернулся к бегу и бежит марафон за 2:29 — при работе и троих детях. Умеет писать автор, любит бег, вот и получилась одна из лучших книг про этот самый бег (и не только, как водится).\n\nDying to Run \nОбзор во втором номере журнала.\nМэт Фицджеральд бросает вызов болезни и участвует в ультрамарафоне (100 км в пустыне), борясь за возможность снова бегать и соревноваться - после длинного ковида и очень тяжелых последствий. \nВот 35 книг вышло про бег у одного автора, а каждую последующую читать все интереснее!\n\nКак построить великую жизнь\nМасштаб исследования в основе книги впечатляет. Герои американские только, было бы лучше с разными странами, но все равно получилось очень интересно и полезно. Как много автобиографий в одной. \n\nBit Rot\nНе новинка, в отличие от остальных, но я только добрался в этом году\nТысячу лет назад вы знали, что жизнь ваших внуков будет похожа на вашу. Сейчас в 2016 году мы знаем, что даже не 2026 — спустя десятилетие — а 2020 год будет совсем другим — и, возможно, довольно страшным.\nАвтор говорит, что термин Bit Rot (что-то вроде распада данных, распада бит) описывает то, что происходит с его мозгом с начала нового тысячелетия.\n\nЭссе понравились, это размышления о несбывшихся ожиданиях из прошлого, о современности и будущем.\nОбо всем понемногу. Фанатам автора можно прочитать.\nНо если вы не читали его книг, лучше начать с \"Поколения X\" и \"Мисс Вайоминг\" :)\n\nКасабланка навсегда\nКасабланка — это не только та самая песня из детства / юности, но и город фильм\n\nКнига очень хороша и интересна будет, думаю, и тем, кто далек от кино — как я. Вот история с мистификацией (читайте по ссылке мой пост) вполне могла бы быть и про книжный мир\n\nA World Appears: A Journey Into Consciousness\nНовая книга Майкла Поллана. Этим все сказано. Исследование сознания с разных сторон, написанное не менее увлекательно, чем его предыдущие. Смакую потихоньку, цитаты будут обязательно - но уже в следующем году\n\nКнига Уткина\nЧто тут говорить вообще... Купил себе и дарил друзьям. Книга достойна героя. Для меня, как и для многих других любителей футбола, после ухода Василия Уткина навсегда не стало важной части нашей любимой игры, необратимая и грустная потеря.\nЯ украл для рубрики в журнале \"Бег в России. Мы тут не бегаем, а жизнь живем\" фразу Василия. И поэтому обложка книги живет в первом номере. Но сначала согласовал это со Станиславом Гридасовым. У него, кстати, еще есть невероятного объема книга про саратовский хоккей, куда вложено просто не представляю сколько труда.\n\nВенчурное мышление\nХорошо написано, полезно для всех. Мне помогала в самом начале пути с журналом.\n\nРедкий случай (но такое уже было, например, с книгами про бег или выступления/презентации), когда российский автор пишет и издается на английском, а потом оттуда переводят на русский и издают у нас :)\n\n\"Я скорее инвестирую в отличную команду, работающую над неплохой идеей, чем в неплохую команду, работающую над отличной идеей.\"\n\nРусская промышленная революция\nОсновательная работа с источниками, ответственность перед читателем, вызывающий уважение подход автора к работе. Интересно и с точки зрения тайм-менеджмента и организации труда, и просто для расширения кругозора.\n\nHow to Live\nОдин из моих любимых авторов (обожаю его \"Откровения оратора\"). Как всегда с юмором. Правила жизни. Первое - постараться не умереть. А еще \"вы - не ваши мысли\", \"думайте медленно\", \"Задавайте вопросы\". \n\n\"не было комитета, состоявшего из лучших умов, обсуждавшего плюсы и минусы дней рождения или пятидневной рабочей недели\"\n\n\"80% людей, живущих сегодня, никогда не летали на самолете\"\n\n\"интеллект - это потенциал, а процесс мышления - действие\"\n\nНемного хулиганства еще никому не вредило даже в книгах. В этой книге, например, уже после всех благодарностей, в самом-самом конце, вместе с именем дизайнера обложки и макета и шрифтом, есть и другая статистика и информация:\nАвторов: 1\nПорций фо бо съедено: 34\nЛюбимый виски: WhistlePig 15 year Rye\nЧерновиков: 4\nСлов написано написано / использовано: 65 тыс. / 30 тыс.\nSHIVA-мир\nУвлекательно и содержательно! Про то, почему 2019 стал летом целого века или даже эпохи и какие стратегии возможны во времена перемен. На одном дыхании. Отозвалось переживание автора по поводу следующего поколения, по поводу детей — мы успели пожить кто и в беспокойное время, и в благополучное, кто в основном в последнее, а текущий мир интересен автору как исследователю, но он беспокоится по поводу мира, в котором будут жить дети.",
     "published_at": "2026-12-28T07:11:57+00:00",
     "media": null,
     "images": [],
@@ -1454,7 +1527,7 @@
     "published_at": "2026-12-28T07:12:45+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/Wt48fSIQHNo8y-gbvUUgPUXJ_bcxlnRvVypyfgKr_n0e2vY-vo9hGlMZ9xjmppT9cl5_9WWQxyGgFehYhbFhvYOkr_s3pKnmHi48nKgEhI4TT2uMCdr-RScFUTQHL8hLMvSpZ5IsFdEyU8JUBdm0Hh_CtYRe5kqUZKXXbvgfER05b_gdzKjkHW4O8_N5fafL6hhckMaHx4NGqtGaZU2jVyrV1sm4Nj-iLHNFefQcgn2Ut6_rlA8YKoNaSifYr1paW0zTy8x7pIVpCs1p87tUFag_0KpWjNfp5obU2-2FRywjxillDSxj6uyvnWVjd-aI8KlwayHiFlmwbvcrGYN7rw.jpg"
+      "https://cdn4.telesco.pe/file/lHgqYGg752kRRbGQk1MuYUCGCYDVd-pZS5GHjmf7lq1vSkaPdfK3CcSYUotXk68F8Z8LXBr9k-Ypa6JPHivdeOChFkcTfRQnlDYpeaqPa7DVhHIxSFqZ7_QBzCGNnNr7UwoZjWurtjxRQ2PytwjAwaV9BJgl6i9WvNGvtNnxCCkIszb77YH5qKGUo_1_yNixHU816_Xso_G5Ju5m9m6z64bSA5qGhghV25EJFkLA6mvn3LgKnUO7Yv1hZEGwDAXfT_mxu0PAgpG9V_OexA0MNSuEH-T7BL8AoMzqe2HN-zBtV3GeMFvE4kMoyLzRJiCD23irHfztgMONnz9tk8WfBw.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-28T07:45:23+00:00"
@@ -1478,8 +1551,8 @@
     "published_at": "2026-12-28T06:58:19+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/C_TmmbgG6aobBtAD1d3burSywhYFqqEcJzXbkGtvEek8gmMpCcqFMZsFupFjG74_IqrWoNzfx2deBYHhJdOwas6jVky5gv0VXkD8Tj5lvDjnS8Mi3YdhBw3XR5ioYQ-18yvQ6fotsly3iOGEe2HSiDSRCqJNCQ1t05MRBSHpcs2hMBnclM76OCBcGUB8WQxynLOgI2l88YRJpPYY9jTAcffcoHJHAgjG1d0DQU2F15FQn5xypRx59c_6PqSaCVixRVLCZanv5Nnci8D4J9DejF_Q-Nk3DTr7lxi-iN8QQZNUUhk1n15UPTIqspj1nGGKFsBVhS7H4zhWIj4hGZVOuw.jpg",
-      "https://cdn4.telesco.pe/file/cwRAHKXfIH3ZeIPLbFDd81uQnECCYIy3IUhrYqtUZRXYVT0kknU0YD1y3Vqv6HGf6h-DWqUmkE8wAnySFtK-yxA1n8-0Fi-sSoKii5s0tO_GOxIL1X_wmiwdHcTW2Gu0bhjkhoHrUnC_kkdUtsDskQ0_EToaBi-oA_svTnsqhvc4J8evTxRqGLQnlt2HfdxeHgKcBl68zN8Zf2vqeEt-auCsPA4z-jnrqU-3Mm_oaB9WB333z01_3xv1lu1SsQbCzJhuERufe7PtLW_Fkz4NiClkftgX9yGpJa01yuIa7hKHx2HslsZhhavCXl3FXKqTtqODh_R2M05Ta9yDviQ6wg.jpg"
+      "https://cdn4.telesco.pe/file/b9Wgi3gU0BvcTAhF2RfoypgF01tTRN2rSWyf0m1omGlfhCRSojAl2mSa4YmdtKw1Q3TXzQyZIyJLMvw0eKjrzzc2UtwaST5gEbVdc_jsNi9MBH9pPSePeuQwFds_LhDWydzS3KDKb5NFg8Xl-GjHXHzbi8PRqjUeIZnEVHtQTi8XflDAtCPcaA2cFCQoGTAVpj9ghEiHLVrN3CwZ5wugpZNMyUO9IIp6JfDHQEIxY7BOT-5kqbgErdQZNaW1DuKyBL5rL-n7tF0hVaS9L_rmzmkfp6V5VG1ln9KlxegZrAgUdqcU5MoeeWgm56Dly3ecIXsmpMCZ6d7hllhp1D3DeA.jpg",
+      "https://cdn4.telesco.pe/file/jvVDTcSC3aenN7Ps4E1gjyU6a_H-VBf8V4knCKPwLSrV_E6sUT2xndxXvM00fdzvtJK9ZwSUBxOx08ZhwYq6vbC9LXaz7lPvTUVB3RSn7GF1lD1PUSDb_HNJyep2IY_l9R-1hADe5R7UBAwH0uMqAaEWe9HpOaesmHxpEGWxEkW4ldI_THgQk2eR1LFrOpnQGV8hEw-PDpCHx8-RSuJa9fax-NuXQqmNHWOc3vIC0xGHOpHqeNfW3_IEnDyDuxSbpa83hGQp6tCblMI75ZQ3lY_XM36Fqd3ZVp-Gl_GBo64IhnEouyqsUP2E3fc0aARZgt4XkQ6kFmqVF_ge-eQ0sA.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-28T07:00:15+00:00"
@@ -1938,8 +2011,8 @@
     "first_seen": "2026-12-27T15:44:57+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/979189044_1045203018665400_2670270641287486545_n.png?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s590x590&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=kLpudznWiBAQ7kNvwGh_wBx&_nc_oc=AdpKDw4Ri5KKz-Yt0NclojxA0CbL7ho2Nx__1_hrFua0c13ZmFmxgSy9UE4XjRsh7Jo&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=xrhx-3CBezJ9EhrgSYW2kg&_nc_ss=7f389&oh=00_AQY0sXO5ggHbIB4zGswOD5PPKeF1m3vr5-E4OlRMHUFhcg&oe=6B392EE2",
-      "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/981271715_1123720614028294_8185661975970075642_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1920&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=5wTIfP3JAI8Q7kNvwHlqrMv&_nc_oc=AdqWhH1BWLhQd7PJAfwOq0tnX7giSTOFiumsM4v0eTSUsTevl_K069COzZzpRFRkbwA&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=xrhx-3CBezJ9EhrgSYW2kg&_nc_ss=7f389&oh=00_AQbuJ33432Hb3wls7rQDO6hAt3S2zkc4Ki2gPP4C-Vc2Pw&oe=6B390F8A"
+      "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/979189044_1045203018665400_2670270641287486545_n.png?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s590x590&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=kLpudznWiBAQ7kNvwHR7LrX&_nc_oc=AdogI7QATJDmDd_T9vMhTxfUl1gvhXxUTO-_aCtMpgRsjudPAjJ2E3rlsIjlmM8Ob4w&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=FdJn93ltVWC3Gn2Us-2jvg&_nc_ss=7f389&oh=00_AQa3iPcCq1bhnK_7Clk7cG-rz_DgrD9nBsSBEKZRI-BODg&oe=6B392EE2",
+      "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/981271715_1123720614028294_8185661975970075642_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1920&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=5wTIfP3JAI8Q7kNvwHaRvop&_nc_oc=AdptEdGly-gRBMvj0iv1Y4stj5UCeLefvqKqru3HhdIBZmR0cWMoCzCq7mjXuJVKJAk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=FdJn93ltVWC3Gn2Us-2jvg&_nc_ss=7f389&oh=00_AQaOcccX4rjQnhgYK1riBUvHgicq1pr3ebuXZYOhM5fB8A&oe=6B3947CA"
     ]
   },
   {
@@ -2153,7 +2226,7 @@
     "published_at": "2026-12-27T11:49:07+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/CAaa8CwpHVfu7-IgS6F1Qi-Ql5WnyeOrm5cECojUmoEXBd5Fp6jmuNE4HHj8TtAiKxGeGlv50MjWj15T1GBxHsJebPoBXdwlIMcOf0J9Z4zVMUzg17Jy_d_vbWJmhyNMgE6fxyOEcTZMtHfMRsUfx1Z1p6tuT2S-5M1OTcTisdWF-YwrPyRvfSQkI3663g3g31xmAx_DOHSvYHRf470kcj8UJ_3smGUFyFj0eo4ZoMuvb6Dt3OnObfbQM7UDT-5nkPDJKFzXZLByJHLWU6M2Fc9BZRE_W4qSiTIWaSMI7oI-JxR7PYjCyticeT5x7YNT5Y63EWASs0HhqAs2UYeOnw.jpg"
+      "https://cdn4.telesco.pe/file/GrLyAPIfgypLIMXb1RuTcd7Rml0Q6K7qKhLnHMsjp1b-QlotNjaFErJTYFIM4p6Dta2Qp3AgLZHzgG9iUqEjm9u9gRw6PJ1z0fwSYjTTiDRBuwYMidZomX859a8dsh6EFfEOLc4qhGKCAUdFwpcivhmx-wEzye9r8r38tMBE6o8XJmGTtxt3tizEcjFE5jtg73bGYKhOg00eMQNlC-hcX88tU1DWfRNmT60VBB0GBr7mQzJOH6WTCP8k3jO3ZPzI4FHIlWYgVRJX8eRzUfye6e1oQ3GzqDRyhCtn_VgO2mPmP93UNCfUs9Nj39HxeEsbgW6UbEyC55F9EFu_k9XLyw.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T13:45:50+00:00"
@@ -2343,7 +2416,7 @@
     "first_seen": "2026-12-27T09:25:29+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/939781641_4673035173017200_6340702109045804115_n.png?stp=dst-jpg_tt6&cstp=mx1802x1186&ctp=p180x540&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sH8YS5g6AfMQ7kNvwESDCvP&_nc_oc=AdpiLtt44yQxjqHFGkZytV9c_79ThSqnfCKaeUN6rWZzWDd9Glf9Cr-Kda75_-p9alQ&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=nKaeA6WOXA_KItXKXaf88Q&_nc_ss=7f389&oh=00_AQa5tI1SrdVK2w2UXbqXmJae_ieKNFEcMdTaYDXpl6y3kQ&oe=6B38F2D1"
+      "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/939781641_4673035173017200_6340702109045804115_n.png?stp=dst-jpg_tt6&cstp=mx1802x1186&ctp=p180x540&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sH8YS5g6AfMQ7kNvwEbtmUM&_nc_oc=Adra9VNH8KWU0isEHZ44uyX6e87DeXseGDfwJTUlkj-8cDQDunjmd0fpTDB6u-HJ10Y&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=kfsSmO-fRNwZRaNkUDPzIg&_nc_ss=7f389&oh=00_AQYtE0DMFC5D5wCkfdd2QccRwNEx3-J62303Mhc8Yp74yA&oe=6B392B11"
     ]
   },
   {
@@ -2353,7 +2426,7 @@
     "first_seen": "2026-12-27T09:25:29+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/978050005_1731223215227716_1246453535180243722_n.avif?stp=dst-jpg_tt6&cstp=mx640x799&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6bceCnUDKWwQ7kNvwGT8Qui&_nc_oc=AdrP-Mu6UtJrYItrvndtzDK-04bJiJTcODyuI_2l9xHwoefg5JSo6PcCXW5qZC0LeVg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=6hc8hWa0jSpUi0TEAiivbA&_nc_ss=7f389&oh=00_AQbpBrNZVDSJz6u-BEuGAJgmzy9WIhRILcy3sIaC4qvykQ&oe=6B390D9A"
+      "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/978050005_1731223215227716_1246453535180243722_n.avif?stp=dst-jpg_tt6&cstp=mx640x799&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6bceCnUDKWwQ7kNvwHL1f6N&_nc_oc=AdpLpFfw4B6KJFppoDPbtNENaRldYQZmwSPJIu_r4dCXYg7f69Vhyg_sK7Bv6xqPAoQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=FoqW3zbm86cqIa4UobZ7zg&_nc_ss=7f389&oh=00_AQZPlFtN6UpnsffeIlnxAQPRG9zpKyJHDILx4WEXI9T1VA&oe=6B3945DA"
     ]
   },
   {
@@ -2442,7 +2515,7 @@
     "first_seen": "2026-12-27T09:00:46+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-sea5-1.xx.fbcdn.net/v/t51.82787-15/880963934_18648685690012633_7819730993839860421_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x960&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZnJIVS1ToEUQ7kNvwHzIdhD&_nc_oc=Adpg2Poo11qeBsj6inX3lxsEoKpiuU1Rq6215G15jAFuwPSX3bv93w53sV3SGC1gDmU&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=5x7rukZuUVeDiJB43isSAQ&_nc_ss=7f389&oh=00_AQbhRPWAhd__XIV58mibFdlTN8Ib6QUDyKPwU3WVvPMZ1w&oe=6B3912E1"
+      "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/880963934_18648685690012633_7819730993839860421_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x960&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZnJIVS1ToEUQ7kNvwEEBIid&_nc_oc=AdpCM_oNLhXrFUu29fQefOYv4KD37PrygRyZjkFq8EfNfj6aoVNl9ECBXevFLg1zeDA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=B8NTuuaTw5hmOif6-X4tZw&_nc_ss=7f389&oh=00_AQZtZiDYj5L0CToWhHYBSSeZMvbq5NVU6TXz7_ds0n0yUw&oe=6B394B21"
     ]
   },
   {
@@ -2464,7 +2537,7 @@
     "published_at": "2026-12-27T08:07:01+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/W-YY8MAdxoXixg_OaR1hVqC9SkSVBFM7d4O4fjXYnxEZdIXhHPoIHbaMJGN4uyi1TgpI8KJAScMavaafJWrRi0bBbhHsyDVfPZyd0hPdtJrMiMccoxylJ8yuuJBy1MW61-akWDHA1q8SWAlQhyCFm8K3BK0pvKZgwE_2hzia3k_09Pbj5Ty0RzMav5w0o_tIhsLGZELisduCVv1M0v3TZ-4KlQNWMpXRvUEkk6CTdat0G7sPJdkl8gsrFgVmNDHAH-n-tcirikfJESJhKuWFnO-CwKscBpWmRTOWJwHj55_MBuwy_KRC3q6jpOWqyHyv5ubohZROL-2Y4_KvXoTCag.jpg"
+      "https://cdn4.telesco.pe/file/RZVzl8qafTkaIUko4wgrFaIrtaafpghiGQhlCpBzXBOlifA_HB4ixOi_RrdmY5yL8t-xblLzykFsurorJdJhqgXNWboj9fyRirn-QQJrw9PVYJxch3-NQWm4QGIbN0h_3yvH5EsLGxzLSFC4KRfVcTVxvH3vebYWWw4S6TbWEY5EaanTxxHLTInPYhzfJXfgGrtwZloiG-Uvt4D9KyIOou0r_kiX-H5gfPRRdTnXG8LaGShJYzpXUcu5dxbOoc_kvbLu_F0nYT395po0JL9FjIoHULnQTU2UdkbfeU8qkl8G0srlH9InyBQqbjO9d_WpndOLiuSLPU-43IUmt0w4Ng.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -2532,7 +2605,7 @@
     "published_at": "2026-12-17T09:46:52+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/AYanUvuFvcaYcbp4RhFwleaeONsevjVyMLHY9vEQnrvJnFg-o9pxv5J845B06pyGhNaq7Svo9GGPNIHu96PejN_rhTPvqQN6ez2rjVtIypDwDPDDDPtv2f0ULaKHCSDccFMcfsRVnKjBiY-8kAV4AYdV5K2PyWBofgA1TcVLwsejtgJ4Kz8w0Fvwi9HfBQKVOM6yW-lM0bRlW87Yh8R6w4_HDz4xUy8-of69LsVtnrkCB2I_GRfSKsETsuLiSopRYD7iDrvqlp2KEIGVqx2gp52giEWbz_kT06tqMgBlRrKvzn7PaOSw7lx1jt9FF8DydEO1uehaFUHa5m7c61NkqQ.jpg"
+      "https://cdn4.telesco.pe/file/UCkJ3QkxVyPb_h4YSNjMjvYktsO4WILdphQ07H71N-TOfEtjZiZPKjaSIXYe4MMl3zsYJKbdJiQoGpObd7M9yLHD4UpfNWksmgLCC8TD8mjk9DWTPTjaGQyDoWX0yUpydXQeEV4d0_jiy7JEJvS31LFnpjqU7-YvX1NSEW-92VexKySWhOIyUAmETAquqoIX4dCyn00u8HCet9iLOazc_DNWBB70901QMJ7xnMGKIv5MHevzH6aqNEt3zPw1eKNL-RESBvyS3PEa4kxbLFCukPN1xIyxJVBf5gwMsXiuEV4PtHgjPXf2preDzF9kc5peCWfKaRNSg0B90i9KVoe-dQ.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -3898,7 +3971,7 @@
     "published_at": "2026-12-18T10:09:58+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/S63XgeLetcZp2_muMwoKaapgsBatuEkaOzivCxeVCV4S1oCw6vKaeC3vYVZPH5b9gMzoBYzUjxqZr10xNrd6xikB0gk1sWAVsF76Wh0aUzfXHhWYQAG2imEErF_tZc-Pbp25nHDkMYSZoxPUSpVB-RfhM26wrO8sLDf34GjUoPx8Yvic3yEbHDQCHL1F33bsHc3Vct2pUe6FDAd_tLbD-HunAkRqe17fgxpsZ6GGUqeOKvFlk-XoDxSQg9k6a_YXEfcEF4XcaqQDwHLStRNMzKA_jm0rOFtY5UXEy8KEm21SVz-xnS5umPjCkwhWdhpSgelzx2VX8NiauFMP0j3SgQ.jpg"
+      "https://cdn4.telesco.pe/file/gDCoUPqAod1gC-zmCt5LrymDWt1h7h2VABm2K-KAqF82KXkUGhXvEIMXg5DNUO_BpK00sFjsqAC-_yklh4a3ckVjb-NWzSeI-LJKWKU0A7vMhSexYw3YvhdfkyJToBC0eH7GiSiqaaPMzr2h9FV585Nz1az5JpN3exdKKdEY4t9dCwfiO3uZV0khYRRMeYytXRTJ0E116gAc4zh7ZeVb6jW7VVk1tC7pvDfHIXYxD_aFkHvnAqoUebGRBcontJBLUMPPYF34yMVXfKuZawhhUmc1jqgscASDRE--0c5KvpqFYGn2S0GoZaFYAiOYHVOqSePChCpEbfVwYvohb4bNgg.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -4082,7 +4155,7 @@
     "published_at": "2026-12-26T07:31:10+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/pGiX28Qf-addLSqyzFwWNNzob-y1rpGYt84sdXRa4wm7R9Fkww4hNXmgnpugmZXsfeQ92vrxJkWrcHD056IU5iy2B9GnBYOLbt7QY-frVwwIaEaKsIIlD5zfeivqqh6qUjNZi3ce1Hi5P2H6c6vp4WnJCllJ8_8X-f4Iq6HyNTA7QKyu9tH9lqrMYQIh6TK-WS0NqCthwgb66wAdusufjHlNZGUjsq2c1gmsMVyYUOsi5I5larj6wX9YDuua_wMkY8iBaQd3-b9LQypriYMakmAPG0OKqWcx8OcCn37721ZSdrN7hcCagEzRlbNkMTAVcHOW8EJTtqapTGR8QqJcuw.jpg"
+      "https://cdn4.telesco.pe/file/unbe44ebz0TPzm-c4ExACJknUfdQ0X1EoZ-BZbRJpMdmkmzyy0Pr0blMUiyflwzxtpWiWBjxVnllNXNXU5VAGq8UPlq6GACkU0s7uT3yDbHpmwhjpuExIZZK-_feTKKo9qFHieaq_cD0qhbQAiYq4-ukHbdCBhHzVRjYnQdh6FRRjxsgAR5uR3OwAAH9RP0PZeAzu7uI4dum58yQuLCCxaFdSeVQlI9kY9O81HOHPgDsHdCsZL4qhvhKLH6_1Y-dyMaDCAl8LEdTT-7_k3Hi0oXURcz7vqDaxxdgYfGDVpC4OtVV-ouXmrOhx2IxY4AHlmcXcZUN8sYAsSL8r5y43A.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -4328,7 +4401,7 @@
     "published_at": "2026-12-08T12:28:01+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/p9fNCC8VAejsTmaTPFLBBAR1W10FjrentRwkrC05Z4QISAFyD0yY9LnbFpCZO7sy8OuXhfCSdW1tkSM3JWv1SnaxM1YKxd2e0uYI4tsxliyLJ8eNblGVg3OYLJLyWBWY3jtpMgKYpCu8LMzkj-vlTZ6qdH60U1NjBejaTaIBGTBWyXhWEBezF2b7DoRNuZl00sQ6sMU6sHJ_qeXQ_GklasgYEC7AZqg8vAJTQQbEwWUWK8_u78N0lQI4atbenW4Um7ZNd7KSD3cXrauoyU_QleRjAUbwWsdklfxyiOSApQ4DqhxKfPXV_NdO-U6s1hC7y5awXEhbQjmV73x2zMvetg.jpg"
+      "https://cdn4.telesco.pe/file/Rm9LrZyT4LESSz_ec6Va1dK9-vOe1EtPdYrwSiWu56eSAINrvxjDYW6kuf9NYfyRm95BV0gOc5kUYBp9Yoy5GFzS6vZ5MubbpY8FPYG6bECnQr_yqTNqT6pI7lKI8FTzL0-xvujae_ZxFTIAlwvHxb7rBWxfAQeFzCE91bEHXUkRdzWld0HW-y47xVGSMwZY6E4GyCHgNOeW3iYhke98RyfrAYx3AN7AeWnibrG1tfnjmzG8Tr-UhLbqltgrYlcVYclWy01dQzIF_gp8bP0-JSP9VQZrfhz8xYgAQlSDEhj2mlzYilFjowIUCncgNaC8R3NLpS0qQTX4_F-4xKI6mQ.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -4342,7 +4415,7 @@
     "published_at": "2026-12-10T11:36:01+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/WwPh5iyBG3HHOG3DcX3w3W7evRAwvTHPhQU6SR53nogXrdYFhQdtVUol77kbQejeVpcWmsHPcLWjKUD1hSukVAiAUGRnAujkls2iT_6Ma6ANF8sTj-4fp_vcRLhUgkGZztEKOrKB6mHnyI7soksehAJCUUlVFh9rq4BaWz6U6APWfFogw-xIIiRVIphBJ7TKKoQpXzEQsO_x_qg9bsa3FNQ2TaOo6BIRFSi2jKxoq_xJsKTzYEIRSCDz2pzIB-jot_kUAzIvWz_bbHFAG56Zrh_phU89SbbDRySF01GYS2ubvve50ZTWmRy-aTLsIkKfitzxy-5bX2gT4IQHJ62BlA.jpg"
+      "https://cdn4.telesco.pe/file/XDZU3vCpn2Q3TDzMXrBZJDbRv9UZ8BVWcpCAb9B-K3RsTVtK7Sg3iUGGyyECn4Pnuo2Bvta6y9plwatER9ObIiU49ITudTGnZ69MnHSQ4DEXLSl7nJB2xskOqJAYZFUFqKJIRS0eR1BlBKoo4K79n5W1NjgEYJdOy8K9lgRwCN2bH1C02b1EqJZ2uBB3BzoIhyEV7p74478VHO1N-gfJuI-XQGkRktCbksVLSIJhG24SnkLvsBHJsAQQ-fUm9CYcVjXF0yY8t64VNx_ZJc9dJRFGWzB7tWxX0n3x5FgiWgnSbpdGliGRWoLWy9eC2gNlipWWszx1vfH4Pug79rypug.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -5310,7 +5383,7 @@
     "published_at": "2026-12-13T11:43:36+00:00",
     "media": "Видео",
     "images": [
-      "https://cdn4.telesco.pe/file/FwsoqZ0vE7ggK-ZSSfKqcuqIqhmKMTMX3_JHN27BOuAzvH2vV8ObeQySf-_dfXSfs5TwEQAGtyIsCLQagV2kekuxCGXhULkZP0PrKM1Dn2wTe5irbaFO6VdudKlmhwRiI5zV8P6c0DhJJgMFV2pVchyKY4wK2Je3Ylc_WX1wLlaaKlrH5c676sdZ_GbqUeIFy07l1gHTMeB3fLg8LfkBS_VjfP4--SxFFeVRJPuqJ1psThB0Vh-YQ7eO36ZPViwcoHrUCqd4rq-S20xuIiuqastA67X0fwdZhTXxqny4RGml3nPjQoUfWIvnQUlBkRhfc4IkDyzxk_-dTAeDrKxYoQ"
+      "https://cdn4.telesco.pe/file/Y7szCV5TMGoEg7PUjBJNZNG6kJI5kO7i86r_8j4N9p_0DAyDAuX-3nV1ubK2LXE4vaXxl3lj1fQgZ7tOu72NWpsdptbGzSEeg05P5JUmdiTP_G-llZFs_4BCyHtu914ob9RXltX1IZfC7YjhuCfCWyOiZHal4nzM67MXURZMbld4P-mV-7lr5UlyNvftFZAyuHAM4_JLoUkdqg8-d6Xh-JilKM1jSUASF-wO9RvkX7KvR8_xiWZjkRlLHGS4f7aOJgfjMbeYZZCB-cdQJW9sPLwSpitnByY2zN6MJUdn4QSciZpvePKd9UHnFKh8OCF4M1iF8OGoqoWojb9ZqF0nzA"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -5392,7 +5465,7 @@
     "published_at": "2026-12-22T08:57:01+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/j31kwOSXD2A5IhA6bjTScI8iD_793knVsYGBikgHE1bjTg1pdbRtdjHqPGSlJczV4IAFslVSZ4Znx4iz96yVsiPs3dqQ6UFpIzFyHv_8sZjKL-hjx7a-t21gW94iaCOCJnrc7-1yRHXSYkDn4AcDIJd36_OUeWU5iKoFDbJGatf1ugBaYsb4pEPp7CRjwQXJIx7jepDY9AWEAXyLX3KQI_2ToeEsesoTvnJkm6QIuHNJx7thm9k0TWkwi9srsoTY6ivtp6RAmJCOS22mlDVONMk7HzaRLdG0QVtVL5WjwYT2mSVtGEB1JrEjYfQy2PlGISzix24j-k1dPWAulsjYeg.jpg"
+      "https://cdn4.telesco.pe/file/VGd1YFKOqc34R_qx7rU70ojj-EvyYCP98aSEaAh85268SWRYbzIrzKGiwwrJPk1QfjQWPuT60XnGxsG1dzM59cMpNQOeJusuBkSo4QRungVoVO1dsG_C4xl66PMjzD_ScPqEg92jeNcK7Or8FUryfw86DvaWKaA5UNc5tXTkRjDa_xDkO2vYIMUsbw2vWZ95IHM-ltQjpJozXD2VA8sAhL8gI1f-7uk8z8vnurj5s_YKDc2RO7Aqaclg4OOPSZF1B-mMTBsClQgJEEXeoHYb6vLVz5s4LDvSgcxbi4QK6OOoV5Hph7IPxhQM7xtyuiE2VFW_Ve1fcHFxr4CHlWR2kA.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -5617,7 +5690,7 @@
     "published_at": "2026-11-22T12:46:22+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/XFwfK1GLul1PmP3mSfKFnqc7VHLL3sYa2ZReUXYZlt1necPHR8KIxCZ7KuMSDE20MnykqN2QNtHk489jKLd1ZU9DdrBVua9nAoUhF_Z6iE4CpDRZljcpGRr615tAHwpr4NdTxAoYwWbKHn5NaY_2AbnjKBh6v2DrCQtd1zB0CQTBBuxwf3FwPRo94AgjSLKgIInunCctZFiBL1jf6LEuCC0sLu2f0DEabzepRM3JbcwkMlc_vCZsOXaDo8gA6dBxFUO_c4Loj0DA42HYdFoDMaQwVbiPYC1pnif5ixRD3Bj-wQp1JKx7hTwP3J7LC4_qYV8gZI4J79txvRcbRg8vgA.jpg"
+      "https://cdn4.telesco.pe/file/DggqYj__AGXsfkCEk_F0iIUYOZgVDWBn7bG0ALHMngPZTq1fsihMgwSls2O16UG3R5euz5BQ-xfQ5m0PU6DJZz0LlUzTHpA1NlQza18nN5yChbmdMnGVW1HZV0Nilg02h0V30maUVp9RlxhDcM1htrCOVe-2ZPaenGMQr9zxDtqCiWRj-3gHxfCAL9TbAmumDn_IdsmfWxXcrySsan-2fAlxGgvgZLJ3nSLUd8kGBn_BWPjzkjmMbmjymIkw5BBNP1FBH4Q_fNdsKUu89WDKfmG0OG17WJzZviseouM5xdj9GR2rPiTuhXdVkhwQdHJByhQJzWVVxBqNkmgXtDpwFA.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -6067,7 +6140,7 @@
     "published_at": "2026-12-14T13:14:03+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/V6FESbqdluwtXH9w50n2wnNoFx2ILZUV33ye0cU13Io5PWue6tcxjIpsp23iXHAnfrPPPjfQMZCDNsQsuM5BaEBfKsRGPiDazg3oGWI7IFe2WjStGqmyRUj0-w2XvIohhHusLzmck5RAsG1owOZf1ZVV9BjkOaX53bvFCTmF4OnxgWK_9yimTy_FUBtpoAf5L98m5FB9pcuCl8O-m--F3k-zV6AzDBVBX3VntwX6az_qeBfgsP1gHARSSlX3IAHdNd_N0k3KQoJTdOpr7gGrKFbWE7PYtVT7JUPPdSBxsTDAtCTDKVHwryvGCAdgvSY7zZpraWJNFd9lFHr9IXf2PA.jpg"
+      "https://cdn4.telesco.pe/file/SP-PXRkreuAGPsLO0DZnCPwjLCg0CI5wLSuTozZSwKQaBVpg1PVigLCrDkl9Nr4xofchb8cTVTm15PYyZsY1IrZajQ19MAGhaHkwmAwlOVv0AsQnq4vMP9ABs_bssLas_V1V61AowRnMJ8ZDZ4Dt1DNayPekW-4mgB_UtzAPAG2iDQ4veS-s8WbTHOKdtnhJZVo2IeekGmKPkRJaNLxEiJYOZofvkpA9WKhceFNgxRxLhZ0UzPeFtmb9_p74Kuu5rsudv0MNx0TF-cxuQI53nLH7dDhL4xNcdW-OkF0n88Dw5n_P1Y06oyn1ZFFNIMD_SpmkEQkvz1Ugb5zCv64PMQ.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -6081,7 +6154,7 @@
     "published_at": "2026-12-14T13:42:31+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/Rxd-lnt5DHcqNnvWtSo_SN6HWJk7xiGCVMA76sTl4N4Q_2OmLjBHVPUuxZ5R3fE3f8RIf1bDO2t8KCI3sX26kGx0hThk3tyEDSOCoL2Zx6-TYMLPQFH7ayUB-H6zbIOkUrtlwLMqgVLe2a7krlmdUJk-cyZsCpq9Gsazctp5VkV35H9OLTVskbf1jUyTM_eM9zLnky7euu3ckC7EH6AnTTz5qwmTMqGqjgpTkdKyY517JllD0160YfLUUEM5kkdSf4lKKry2hbBAJwKk_cemnuB6lGZ_BCS62OD8jjRUzGAWb8nLuM-ltpUmKDJ2G2L8vspl37UYabEn31jSAPDn1g.jpg"
+      "https://cdn4.telesco.pe/file/dYHAELbwCpV0iUaEqAN0bEZ49y4ilHqebDj7Gyyu1HHcDUNZbKo6A2bulcjIp5q_FE0kcuyvc-knTj4qQIFICmO4k0yweDLG77nd1AHHeCo9loYolk2PA7XdRiHbxXDlzWmS8W06Dp_Ib9iCg7p9IfBEABZ4GOvrnk6UvszhoMoKZ8DI7Bb75LVj9-K1V1LgfgrT4EmS8Pl-gUSDyxSFd9qf892i9MHGqkhoIceKnV2YU3MR6-j1vjlIITnKIxMwzX68PcjbXNz41lxxuZX9AVz5HDTvaAFhp8LhBwcdslEPwqtOmtjO7-z2j-B4bYx_95vLR-uTdfe1ZJz5qyaluA.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -6107,7 +6180,7 @@
     "published_at": "2026-12-19T12:45:16+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/hzuJFxOYqqvQi_8cuqUt8mtiCbPsXe27njBqgaq086QmygxKogiSRWgkyoNSivtv1bH5EtVbtkdt0f-hdlHYzBqf40Bgkzxe4078Q8h6G0fGFxbZTUzqmky4BymEAV_9tMr1jgxmAiTY_JULtKMR7hP6QThwRAyGa9bw4EFLbXEX13WeJVkY7itTJekie2yylMm-zODKKDjl0UbKEhnxIbhYL1jowZfw398ycZrTVKCwJdyutsh1dN0YIPZ-XT5FsPkYUwwfxpm_bR_5S4nI44ZTrv2WgKYQm3Qrebuc8s8Vagzq35xHizw9AuwrNGv4zjXhoDfcYdAK01Yro9A_uA.jpg"
+      "https://cdn4.telesco.pe/file/jhpbJaDNm2YE91YLJD0UhZb6oJIWxwD_RMjniNljb0u6SrYiarwyFXpN3PaI6AE3v5hJQyZPLp1q8jPG9vBPMcKIckQMNT3EBAjQidwIMwbxHCvEirGkEsILMUHEBs_A97q7e_cB2L-0t6E0HiUUp6AWhyaBSwai74tO5NXxu_frk3PNmTrpqVAuj-Upk-BgChiVuYXTGXKMqcb9Ez0JCS7q8DcsrjoiUDsX5FfFwIXSRP7sU3vLcmoLUz57FiD1e7Pwm4igclTHuZCvgqXkdG0NtVtL_Q5xVpy0Lqq9_Xzr5EyAfW59BhclztnSR1AvCxUIuN31Akkx2VFedXEsFA.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -6121,7 +6194,7 @@
     "published_at": "2026-12-20T11:04:21+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/HX_6n7WSCn4JevzyLgZd6edz2j6dyeIm5NNs5IVeqil3sC8PX-s5HoetHLhlQ3yOlhNfo_--I_GPWZ9k7nR65Z_VXF-wfB0e2V5Lx9bZJsgLM1BLnFHQuysnRZAhYKrTvoghMdw4wUsj8XjaJbsv4W74rHYvkGMi7N9e4fvRNcIE_flWT9L9S6X4ybfA6GKs3MyXzqHjYYsadGTI2waggQEEVtYX-d0p6xsbkex26vWI6uEs2niCv91e5R0WaZ5wYaDc2upEGhPphptJHyr-ISd78Y4LTd35qOfsjyshAIZwcA7oxJ6IC8OnLchPoKeKMDKqnw464XsuMpZyyY02dg.jpg"
+      "https://cdn4.telesco.pe/file/gsU7P_wE_Zbvm51qu9tmYk30hUX6_fUaK0uBmZ7U742ql0IT9N09AcB11c604RRaN0eTdTHQS2l_sy63St8eu9lVCoX6gXQDk1wjQ3dYrO7xT3D7LK_mDUM0pwpESM6bVisko-bLq-l9XFpCWhOGwrnTlE-7GSffIEW4Rz0VX7yRm0z6B68frN5RNDIIKR377j75woXjw0bGaXzeIELhR9WpFyVssnBxycTr-U5ys4j2zptDacH65z2jxL-ej9ldP1e4eaBjXCouPgwX5W6OMcfyzOC_lOrXai58Di_s4kJ1Wdwmfq7po9bAImFdg-iMSNdd2DiBcRZjVzxG2MzbQA.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -6135,7 +6208,7 @@
     "published_at": "2026-12-20T11:06:41+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/X4lyqJW15kL_EZM7SxTa5747m8uOtiHjZ0bSOEVTbTBgqOAPgwGuAAr0jIRD1MaMuvWQgUmdY_S4Jhs_uNq0lmm7cHzLM_mDTNuXdv2nHvLkEDdXdozgltg8Py7fMTph7uROpyajg6V_98u0W2jM-ULhUZn8ueLL6KvzkVT4MnfAmQC2uqYy5dbDd6qsBzV72v9jjtBkdt9dBDkYblkCo8In_BbiQBb4oUdbzOpF5DWgDKBPUQ6vBA9nXDMW3wktWHBT1uJpUU7wRPIqqgXeHcJWgISkTntgFEHhmCZLfZSlCS2iA-5hpIcC3fRFG5wqSvy13zhGMCeyEJyPN81TJg.jpg"
+      "https://cdn4.telesco.pe/file/GxhjTQaDcmXdZJpb1F2kXItglJib5S3IFODJQszmKr_AAB-4Mmn4GNYgQ6MpTbwBNJh4umbO6-8JTxD2bnXsGXPRRFKcsgvGCrkBnSlxEqMAg8YFV9-v6-BiAcIyQHvfoldom45PaX92DB_Co86L3yC2bDHp9yNmo3h8B-4iypiYMganIWByjX7R4lj9XtGkRIxADthSs65bGPdRbD8x9lDWY7n3aDUd3tr51BpddUJNy2ZL-GovzV_VHXsIlglxZb4tjPl2v7x-Fnrg45ijikmJJ8oksFwAuuPYoDbSeBl56OmB-SaZdKQuo-SeyLckmuUmlkDG6BJ8KrmUeFxc2w.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -6149,8 +6222,8 @@
     "published_at": "2026-12-20T11:12:35+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/JTJpLJQ0kF6oQwdCVzXc89yY4EimjzfJtT8yDaArh7Ull8Ht2oMkNGLejGB5_RkC2O6Jg8prjj4MCiCZNekyFzxf2QE3LCXfW685eY2FgwUxPaX2tugDkp1oHMbj4uc52thUgu59qLAnR5gVbZhaMEOuQSk0tBsmb4qG40rRr-HIcFNQ--VTnh5Hj3TQHqwTf8DWucYj4icy3SU9Vtss64IMGx7tvYO2bRa2ePkp0QEBe4ejwOXt2ni0_8OFq-KwUHbHx0bc9swUY9MM5s3vM35sLi2TYNWAD8FCVn3s6YWMonPQCuKvs2qpElpvW5mcmJUE2mBuuWLw6y7U8CvHvw.jpg",
-      "https://cdn4.telesco.pe/file/USeQjDMsewqrlmjuz6YkYd0YVD2ntKmyR6kteFSCh4BSslsFfnQgLVTT6H6RQ2o3BCH4ksmzl8UjWU7qeQ2ICXDlKX057C-gyVB_mHZtYe3c2Z2wEyrZjHkD9DT_5XK1wD9reAnRYLMbZt6-A9YlWfV_MQodMhkZ7fJQERN8_8CfoPsd2yI4Coctk5DNaAS8gO6HZEdpvp_apvJeC97nJ-jPmaqugyMeGdeYDS_J7uwS-bUbShdSrZZ2Vl42fLS1gL-iBFUz0tctsolrrSwo_QIQjaopQvu2GDbuMrhU0u50li-NhLEGP2yvcWQcAZ0XO5xDxY5XZDhzy553yOmkrQ.jpg"
+      "https://cdn4.telesco.pe/file/Um7oxpN4_k0AHJelUa5ridTCzivXZwLuJBwJTfzKhlxMKpHeNIBip6-w7HfZ8_5RsbWkIobwRnFkfg0nmQR2QAaj8gUSzpT0RkMKrAvcashgcvJNbNq9VRA3Y8cQ9GK-nlRcCiUD_ZO6Yd_9mmiiC-AqvbDIWIjjO66XA7CvdNlASkd56nVj94qCtp2GmviYqDbe3y5b6UlgkPX3KSy2abS71OEBX5DeywyBDBZfxDWvFwEKDUPDoQ1DgAG6kZXvULdklmvBO4G3qFgAjHuanhfigmn28TUBHLg1odhS3dEfI5jZ94rYcJ-IsoZ_EZGWnJAq_JrDgFwb4n1ZtFOnmg.jpg",
+      "https://cdn4.telesco.pe/file/nBuS3WYMNC6alUwBpgSB40micoYwq8MOQlaSpWVkRCALXGqApTgIz-f1sI0nhLFpfLqL29RDklkVtNEdWJlPXgxArOsmoq1XGAXleK-QOgKI8lAULAneu8Y3E4wNNZ9Xk8mXG6SHxdmezWE7-qc9m-RzQ7KnCt-nG0hBL-hNfMA3DmbqrEd6gFkv6baXkxKjmNCLZ-BIPUmiaZvocRm9b-HZd4Vlx76s_DUfcn5SiCrOLK0xEzQHB8-i8gH1aXpzA_sOLV2Ag9kHcNQhIfEn1V8sPh8SHGqBK5dVUax-oENRtflfB6xcMGc4dQNySa2aLRjalGrLYIx9eZN2_mYRsQ.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -6164,7 +6237,7 @@
     "published_at": "2026-12-21T15:33:43+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/b2b3mcjJmx4huajXzbFm9j-wgwmuiOPBoDxXyagOmIZe8y2fkFdrqkQyyvt1ptnt8zn531x-7MtXp9zaTkTQfvKfufA_UVjgBDBP5Wt1QDL6M_4mhq10rRUVD4TspjNoL5Kuez6Q2i9SnH2ViMtj7l2LOGeGry_9ijJ1eVNkrx2Dc5eriLfpZdf-HZ2xsxFLnzzdl9zpAbqE500CCdZ51eV_eeRYs85c7CVTq3fIc9llQNNGmlwSnRaMQ_hHX0GNWGgDzQjlbiPN4aPG1z1TSweDwdG76Nmowu6ySbewDZTk3hrTOToKBM256EYA1YMqEecmYb_d72ftmJoHocuM4A.jpg"
+      "https://cdn4.telesco.pe/file/b_nBsKL1ntu4LuNq2GEXRQgZVC0PuNsa10Ze1sMdAErfJAnTsj6KIBEKsT_fbJ2yz3iiR9YCuxUnUVH4aQe6S_Dt1EJdYG2Wxv6ZaPbWH02k9P1o2HyJFPDWkX5i9gV3V9I-9Hkr7E9hXTGH36lGEMD6nMuLFO2PCh7j5CSuFoUic9K0Tu_kbTScfgrZgV0S3V8Qmk3zRPPB_hHlhFyms5Mu241g6fXg7Wbhf5FHXrdZM1bBYnwsdMnnH9O9awhiy3mtVFIHm4PYKjtZYGImDiXrrlx4afl3Cr6dZ2Xew5SMYItRhebgAvSsE90Y9Zy4xNbk-xkHmcl7-RXDjx_3wA.jpg"
     ],
     "videos": [],
     "first_seen": "2026-12-27T08:28:49+00:00"
@@ -6308,7 +6381,7 @@
     "first_seen": "2026-12-27T07:39:29+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935044467_29776490475343684_5636576112529656208_n.jpg?stp=cp6_dst-jpegr_tt6&cstp=mx2048x1153&ctp=s960x960&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zdtuUHJwoJkQ7kNvwFXvhOv&_nc_oc=Adq3Xv55TLdRtuRBT5UtQULRFwWcaH84DN03XvmNWuZdyXPzXJL49I8yAcMPHCC9WjI&_nc_zt=23&se=-1&_nc_ht=scontent-sea5-1.xx&_nc_gid=J_BwPkzsx2BC3YqjX6mN5g&_nc_ss=7f389&oh=00_AQbfO4hq7Mll6K67ee_JbZ0Ep1KQdtVQVT26f6BRFOMSmA&oe=6B38FEA0"
+      "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935044467_29776490475343684_5636576112529656208_n.jpg?stp=cp6_dst-jpegr_tt6&cstp=mx2048x1153&ctp=s960x960&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MI_cXri9JnUQ7kNvwFoaNsK&_nc_oc=AdqgyR6EFQ0cuJQnGLG4eLPLpbiIxeDBzkdgVNzZpbifQuCp31osIoryTUVK2eV5vEk&_nc_zt=23&se=-1&_nc_ht=scontent-iad3-1.xx&_nc_gid=lFfULNgXma8cjBkfzc9izA&_nc_ss=7f389&oh=00_AQYujCR7malZzwTw_W6FXZyJCLqNiCBlTwt-D3Osy_k4lg&oe=6B3936E0"
     ]
   },
   {
@@ -7512,7 +7585,7 @@
     "published_at": "2026-12-11T09:07:02+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/OJC0vs1AE50BOucuhBpftPxuL0CBamualgTuqzm2LAeTOaYNrhVvX5HbUtcOvtV18b9dBOxZ9IEbdjmthvyFnJY5IOxZ4aSFK6maH1JAV9HIHzN8nYIqWee-la5dLL8OGg-yJo9aE_P9jW_DOvsH5sh8SHm6UsX5K124wIhNfPSh_Z8yKkax6vtwyHjA_tEmXdH3Oe7-gDKSdE-cghyUf1WEbt2ocU23jS0D8W_oCOm3rQDpaxOViXkcHsjpXZbDsPFZBFnYt5OvLgEzXAx-OMROIbQXNg7PSF1Esxb79R_6QJvZJU1DWqekiB1-TSihfOYNqkORBrvUMBEqZa6IUw.jpg"
+      "https://cdn4.telesco.pe/file/QpjYblYP_3KLtzwPfihhaLGbaZ6Y03Xf2i3CzOudY7nHa9pTPdNVEzsdCDAgKiUcV2McIMfipa1EUPeeXSa76WRRI3l-4fz3i2RjyQy-YwQyQVT9pQt34_KOBFv7b7aJv3MaZx8RBFaI8IBdPIahL4AU7nHn7ADD9kMt4ZnUu2dtahhg_oSkgamBdkG6d7Cz3lESYEhstdJiXfdhbCjUnkFstRAMkdTKBinm3BEhRh_yxmGNKFc5OwhiR9RitAvmT4TjFI--p2XrG7z-zLwEAv4eTFozLPnxePvFoBONUjov9cBvWFGFoCITu6ekgon_hsZ6VT3jRYmcuXmGpL2ZHw.jpg"
     ],
     "first_seen": "2026-12-26T22:08:25+00:00",
     "videos": []
@@ -7665,7 +7738,7 @@
     "first_seen": "2026-12-26T13:39:08+00:00",
     "message_only": true,
     "images": [
-      "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/980796615_3753534791463173_4253701845838832042_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx720x960&ctp=p526x296&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TRpz_jycPFIQ7kNvwFlVCvn&_nc_oc=AdrB2Y4SCIZVtbuJxi-rsisRqKAnO36y-AOMWHL-qS9ogevWOI-dXrwrXEn3ntecmVo&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=6u5o5Tco4brXMjcbDUhutQ&_nc_ss=7f389&oh=00_AQbabKw-uYBuvcuba2wUP_HLGfpsDdZmpLn-cIDZm3WO5g&oe=6B391750"
+      "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/980796615_3753534791463173_4253701845838832042_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx720x960&ctp=p526x296&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TRpz_jycPFIQ7kNvwE5F3L4&_nc_oc=AdoauzMN3FTqKdRhYrRAITLNqTBcbINnAWt61z8nqJfEdQ86hfNtZSua4L6KlDGpLhg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=SMEUdfI8758mQhJSw-IT0w&_nc_ss=7f389&oh=00_AQbaHoEfd50zEeZXdBwetD5T1ZQy7Z522RjfaBSsmuu8_A&oe=6B394F90"
     ]
   },
   {
@@ -8475,9 +8548,9 @@
     "published_at": "2026-12-26T07:54:45+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/jk6ZmXdsT-gm5yAlPt6tVrlmMpWhKyzfduOvGUmu-TY2RmkBnIWl0lJltGolpnrVufX01YX6BdUdTgYTSLLweMR2MgwVabKIpvp8YSrmK3F2GCfFrRxram6V80DTAsaQHShrzRb62s5Mfm4voRe6NkL79VdDVRrA9-vTCG9gF_hPsXiD-UaOpX4p3LQ8AChdYm8UCPVSOAwJ9h7WpEkQFqp6ygKVNzO3QIoPIF_SFC7GG948AR63bEN9xJfpzeHqNy9a_czI2TXZ04AACpUlx2F_dCIijXa1o7MEs6XZzztJsWNa72FnF8B_SktS7bT7pMbx8urQKmxge7_rtedbjw.jpg",
-      "https://cdn4.telesco.pe/file/SbFlZ0dAmuEhaF8DQkxfCcB_5tGSmnLM1NrXaCuD6idXxHOfUBYDAUolXfPoy8c8f63MKebi5GEi8NGHPCHYhfehu04PZvsKNTHzVJtGZgPld-Yc3UGcbiKZi0KG_PyDudIYadFT2F7mgNsmYD-vXQbbULIpw65K7U1Nxf7kMtzd_nPHUPaKJEMZvGIArI8tz64VGyWxQRcOEaMF5On5QUzlCrQrnepwDP4k8kg2biqsgQ5VsLMsLzF50kwP9rYEFGpjOfBRddWnzB9n89pm9sKWYtamQsSG_mr-5X8rTSEBJPdOobTzMOWs7r6LeNjfOzCDd-rISPDgwGHnS56raA.jpg",
-      "https://cdn4.telesco.pe/file/ez-qgnoRTdL5GjHFNPKYVbDBABoxB2wXc0yb535nXG5S5j4UTrHr1DHd9RYTBxeoPluYvajarQvQ__B2QIouaeMTR7gdwYVuY9Aqm69YwT1sHcAK3R4uuju9uZoVJDaz2r5zArQw9x22VN6nNfv4xK7snt9FKPCjlM3DZCOSIph52odYpyhd16MiCot5Ox2THs737qZAZOenhE0LxIapkkWqsRwmyhrsc9NUv9vff26nwf9UpuL4U9v0Ia9QrsR64p1WGhixtFbTLL2C0qyN4ZnJhF1os9oybjztWwiqCLljiei9he7oAhLRI_limbAvvLMG5eUFwYzdy1Agh0t8Xw.jpg"
+      "https://cdn4.telesco.pe/file/nDFYvWDlZay2l62iWLmMMzZo1ebetSazSg29sVpByh7t-NyUBgy9fRK_c9ji2E1eeQCqJoIyyQR2OoxNWyyKA8Aqb8cyCfDZtPGgl-nXJ05Qdw_4_oqDN0AsLXpat0IlMH2fcHEmDztdRt4KT3w1qDCqB7W2RMVt-3tte4LjuwlLzaU1yid-grdik1d_j2VjrT6o0KU5o_cQoC-BaVHwRZxl4yg6Ly7RhknjLlcxv2MHiDNigRvCVXtg5znrSyymeqZQVmUwrZSA4j_S_LrcG9irkg8jjTdOcxi7YxdIIUsFR5eACY3Fn2iFAQ7Npou1XwTqfu113wwfOC-XZM_Syw.jpg",
+      "https://cdn4.telesco.pe/file/aOVnTCMladi0OuEjA9IYNCYkzHmp6ZunegD38seiPqTksLw5moPUIhfoLnFxhlETYT-d2eaz1y43Cx_p-1Kzf3PMtHwMK6af6M3dW4M8IZ1Hw_jl80iJHTEWq-19jsZfO0XwLIb7Frrh-Z-S1-R9jY4U2vXFOn5cq-6Av7UtfDx-g7rwu3jPuRv3PFBU2khJLW1n_Rx5LAwt5lufg9mgSppLFVN3GEuI93DwnTZwaOkRRLOcmy2X9YQNFhZh7GiOHTA4I6xDOkgfVLymkf9pKOK6WPjp3eFjto8M_Qn_EsoGZ5KqoMvtPKkQ-Gz_OB7Yg_cfHQo9Sshge4Oa6PFA_w.jpg",
+      "https://cdn4.telesco.pe/file/VR9fLgmfO-82Xn-XiGpu-xZSo3nRmYBQcKVOgk7g3IUJBJ_3vBaAnot2bTR9qBMrX8idhvkqv32OVNKmMAuc_pB8DVUmMCIu1z7c84d2ietoN7ChRhcz1NhoShDAN4kJShSjcgksTyKgNu0T7ssi6n69-J4xCPBcG3UTtANiOyhDSaGsHRkldxyEhHtKcZTtZ-CmGE48ATxZWCOeB_hAv56kp-_HffkNXBhYos9KJEpCOs7D-rnUMou8p4NDDdsvPhjoxErIVshJhlaYD_95f6hsMTLKoAL6mZL4iT_wC9U679vsmO74oODRb8X23gVFYJ3T4luLmQ2N6M6LZezdCA.jpg"
     ],
     "first_seen": "2026-12-26T12:05:28+00:00",
     "videos": []
@@ -9202,7 +9275,7 @@
     "published_at": "2026-12-25T07:56:56+00:00",
     "media": "Фото",
     "images": [
-      "https://cdn4.telesco.pe/file/Cme9SGStb_-f6LieIfxWjkWQ2mSM5LARWBqr5sR3Sb1ueh9Lp3jCjeuoMQZB68e5xp2AkGLAuNQdpUXuFjXpvbVI_9Gi1kLaWv9yr3gnYMyx0n8wAg3jY7GhyjItH0kM1MhQ9t0LolHzNV0INx3ovLzuCo8WnZoUpkHnkJJRYWTMbZOalQ_e1W4A6geVP0h2i8h6cFQL_rwtV1xMXolAfE7N0nZilM8Xpyh3wALIf6mUBz76ibW3srbf-j9IHd8UAzTXp3RygBPYP45GVn60rKEpuIIdIMe385NNIa34Wq4FU2OeOw3tJ_W90LNKVDtGRMIyfn5MRVcMdwvTAdFJvQ.jpg"
+      "https://cdn4.telesco.pe/file/cWYWYXEm1skkY_dk4F6OZN2cad7HRHap2FsR8bLplDoGbe8CxPcUBTqLE6E1F1ClEcisbikxwsEPpGZsxs79_-OnzsmDmYfQPrm82sE8ayEY8eHFiZMU7ggBpFrxbAh1CK_5tpwb8MCVYhGpPMOikLmtmSa14nG21xAVG7o881WCr_a6xyC52j91bntxmq-9tmv4zXzTQ5U3EZkswrGFEgg8pJ5Yt-S4hO6pupbRkSzYrCRQulY5YWTVSdPZoqW82m1LSMMyrwol7FBTKZMfhkP4uIjc5pXjLD4rz94G1QHCg7aUFXYO41aktCPn8sUkuYc29C3oblbgrZgy3O-Jcg.jpg"
     ],
     "first_seen": "2026-12-25T11:00:56+00:00",
     "videos": []
