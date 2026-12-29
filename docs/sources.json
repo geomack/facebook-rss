@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-29T14:32:24+00:00",
-  "run_id": "52540522654",
+  "built_at": "2026-12-29T15:45:32+00:00",
+  "run_id": "52554200841",
   "sources": [
     {
       "feed": "facebook",
@@ -215,18 +215,18 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 4,
+      "found": 3,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 3,
+      "in_feed": 4,
       "latest": {
-        "url": "https://www.facebook.com/reel/4801467316799620",
-        "date": "2026-12-28T21:45:50+00:00",
-        "title": "Белый Ангел"
+        "url": "https://www.facebook.com/ellaromm/posts/pfbid02z7Fiy3KNhN1gZAFx9cjrSkKtcu1PR91J5oh7SvZPjvvErjiRbicyxcHshSYHYgdal",
+        "date": "2026-12-29T15:45:32+00:00",
+        "title": "Неужели стукнуло шестьдесят?"
       },
       "error": null
     },
@@ -301,7 +301,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -389,11 +389,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 7,
-      "selected": 2,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -403,7 +404,7 @@
         "date": "2026-12-27T09:07:25+00:00",
         "title": "Я прошел Камино-де-Cантьяго четвертый раз."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -453,7 +454,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -520,7 +521,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -551,13 +552,13 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 3,
+      "in_feed": 4,
       "latest": {
-        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02dPwegTbNnsbYwHQtMXaN7G5tZhpnKyvZQ646d2UPRo9oEsqQQEDpiQ1zxen9fmDSl&id=61572178700547",
-        "date": "2026-12-28T11:45:25+00:00",
-        "title": "Будем надеяться, что удар США по Кубе не приведет к масштабной войне."
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Pk4WqPHkruYujrwWYpRcenN78ews41MoBoQMGqCR9Gkx9q7QreboYJP3hzh53JgRl&id=61572178700547",
+        "date": "2026-12-29T15:45:32+00:00",
+        "title": "Как правило, реакция на бомбарировку Кубы следующая:"
       },
       "error": null
     },
@@ -587,7 +588,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
+      "login_failures": 3,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -612,12 +613,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -627,7 +628,7 @@
         "date": "2026-12-27T09:25:29+00:00",
         "title": "Крошка, у нас с тобой все как в песне: между нами города, взлетные огни аэродромов, синие метели и…"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -643,7 +644,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 5,
       "latest": {
@@ -689,7 +690,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 42,
+      "in_feed": 39,
       "latest": {
         "url": "https://t.me/murex77/12797",
         "date": "2026-12-29T04:06:08+00:00",
@@ -710,7 +711,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 11,
       "latest": {
         "url": "https://t.me/drunken_masta/7904",
@@ -755,7 +756,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 17,
+      "in_feed": 15,
       "latest": {
         "url": "https://t.me/kaostap/10187",
         "date": "2026-12-28T20:39:27+00:00",
@@ -816,7 +817,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/new_yorko_times/428",
@@ -892,7 +893,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -910,7 +911,7 @@
       "selected": 7,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 13,
       "latest": {
         "url": "https://t.me/runforhealth/4324",
@@ -976,7 +977,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 8,
       "latest": {
         "url": "https://t.me/leadership_position/1290",
@@ -998,7 +999,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 1,
       "in_feed": 7,
       "latest": {
         "url": "https://t.me/honestmarketing/7456",
@@ -1020,7 +1021,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 1,
       "in_feed": 5,
       "latest": {
         "url": "https://t.me/kubikitv/6465",
@@ -1043,11 +1044,11 @@
       "access_attempts": [],
       "new": 2,
       "updated": 0,
-      "in_feed": 84,
+      "in_feed": 86,
       "latest": {
-        "url": "https://t.me/bezsmuzi/22147",
-        "date": "2026-12-29T14:16:33+00:00",
-        "title": "Разработчик собрал семь ИИ-агентов на Claude Sonnet 4.6 и Claude Code Router, которые сами продают…"
+        "url": "https://t.me/bezsmuzi/22150",
+        "date": "2026-12-29T15:31:12+00:00",
+        "title": "В соцсетях хвастаются: ребята такие штуки покупают для запуска локальных ИИ."
       },
       "error": null
     },
@@ -1103,13 +1104,13 @@
       "found": 10,
       "selected": 10,
       "access_attempts": [],
-      "new": 1,
-      "updated": 0,
-      "in_feed": 22,
+      "new": 2,
+      "updated": 2,
+      "in_feed": 24,
       "latest": {
-        "url": "https://t.me/russ_orientalist/24627",
-        "date": "2026-12-29T14:22:06+00:00",
-        "title": "Девочка из Харькова испугалась хлопушки на соревнованиях по гимнастке и упала на пол."
+        "url": "https://t.me/russ_orientalist/24629",
+        "date": "2026-12-29T14:33:17+00:00",
+        "title": "Кроме настроя элит, тогда же, к концу 1990-х, методологи – на дымящихся руинах странах – создают…"
       },
       "error": null
     },
@@ -1147,13 +1148,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 5,
+      "in_feed": 6,
       "latest": {
-        "url": "https://t.me/postpsychiatry/3069",
-        "date": "2026-12-27T16:23:00+00:00",
-        "title": "Новый месяц (Новый год!) — новый поток Soberest!"
+        "url": "https://t.me/postpsychiatry/3070",
+        "date": "2026-12-29T15:33:30+00:00",
+        "title": "https://youtu.be/HaCYkNn2ny4?si=_RUAhylGU_TuhiXH"
       },
       "error": null
     },
@@ -1188,7 +1189,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/vipsauna/824",
@@ -1254,7 +1255,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/undisrupt/1717",
@@ -1276,7 +1277,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/mnogosdelal/1171",
@@ -1297,7 +1298,7 @@
       "found": 10,
       "selected": 10,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 4,
       "latest": {
@@ -1342,7 +1343,7 @@
       "selected": 11,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/salvelatina/2471",
@@ -1364,7 +1365,7 @@
       "selected": 6,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/enduranscience/3751",
@@ -1387,7 +1388,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 3,
+      "in_feed": 2,
       "latest": {
         "url": "https://t.me/bez_seo/1428",
         "date": "2026-12-28T07:05:07+00:00",
@@ -1407,13 +1408,13 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 1,
-      "in_feed": 5,
+      "new": 1,
+      "updated": 0,
+      "in_feed": 6,
       "latest": {
-        "url": "https://t.me/deniskazansky/4604",
-        "date": "2026-12-28T09:09:33+00:00",
-        "title": "А вот за что хоккей накажет."
+        "url": "https://t.me/deniskazansky/4605",
+        "date": "2026-12-29T15:18:35+00:00",
+        "title": "Это очевидное невероятное."
       },
       "error": null
     },
@@ -1430,7 +1431,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1484,7 +1485,7 @@
       "selected": 8,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/shagabutdinov_r/1753",
