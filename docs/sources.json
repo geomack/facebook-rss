@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-30T15:46:40+00:00",
-  "run_id": "52782571412",
+  "built_at": "2026-12-30T17:44:37+00:00",
+  "run_id": "52804104846",
   "sources": [
     {
       "feed": "facebook",
@@ -119,18 +119,18 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 4,
+      "found": 3,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
       "new": 1,
       "updated": 0,
-      "in_feed": 43,
+      "in_feed": 44,
       "latest": {
-        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid0bd4yrUT9DcWewjUXe3A9zjbpvgb63PojCSL1QXcyhE4EqcZLzvSiYtXENetU49Wzl",
-        "date": "2026-12-30T15:46:40+00:00",
-        "title": "На раёне"
+        "url": "https://www.facebook.com/sasa.kac.126165/posts/pfbid02Jhbb7skQXgwwXmW2jVLf3Mvwfu4HoqP8Qp6tEyUF2ebiJw3LPvTsA68HmgfZsWorl",
+        "date": "2026-12-30T17:44:37+00:00",
+        "title": "Фото"
       },
       "error": null
     },
@@ -166,11 +166,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -180,7 +181,7 @@
         "date": "2026-12-30T11:45:16+00:00",
         "title": "Я фанат аніме, — Буданов"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -190,11 +191,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -204,7 +206,7 @@
         "date": "2026-12-30T07:44:50+00:00",
         "title": "Фото"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -214,11 +216,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -228,7 +231,7 @@
         "date": "2026-12-29T23:45:47+00:00",
         "title": "60 лет за 2 минуты."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -305,7 +308,6 @@
       "found": 3,
       "selected": 1,
       "access_attempts": [
-        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -351,7 +353,6 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
-        "login_required",
         "no_articles"
       ],
       "new": 0,
@@ -391,8 +392,9 @@
       "auto_disabled": false,
       "login_failures": 0,
       "found": 7,
-      "selected": 1,
+      "selected": 2,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -437,6 +439,7 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
+        "login_required",
         "no_articles"
       ],
       "new": 0,
@@ -548,13 +551,13 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 5,
+      "in_feed": 6,
       "latest": {
-        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02GXBRBSJEoQVTxiqps7nA9daqRGym5gPywA5qVZh7utFFxonJzxHwtumGiAYuETcl&id=61572178700547",
-        "date": "2026-12-29T19:45:56+00:00",
-        "title": "Сегодня опубликовал пост о Святом Томасе Бекетте."
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0swvNmc1ABQZ9BjAMFwxfJLcGqUuAE25PdtybHZfWG4TSUrcJoKWnjaj5NVe8mBEGl&id=61572178700547",
+        "date": "2026-12-30T17:44:37+00:00",
+        "title": "Осенние псы. Automn Dogs"
       },
       "error": null
     },
@@ -660,13 +663,13 @@
       "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
       "in_feed": 10,
       "latest": {
-        "url": "https://t.me/prykhodkopolska/658",
-        "date": "2026-12-30T09:48:47+00:00",
-        "title": "Новий старий трансфер під кінець року."
+        "url": "https://t.me/prykhodkopolska/659",
+        "date": "2026-12-30T15:48:32+00:00",
+        "title": "У «Конфедерації» відреагували на трансфер Берковича."
       },
       "error": null
     },
@@ -704,7 +707,7 @@
       "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 10,
       "latest": {
@@ -746,7 +749,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 12,
+      "in_feed": 11,
       "latest": {
         "url": "https://t.me/kaostap/10189",
         "date": "2026-12-30T13:40:53+00:00",
@@ -807,7 +810,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/new_yorko_times/429",
@@ -865,7 +868,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 4,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -883,7 +886,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -900,9 +903,9 @@
       "found": 8,
       "selected": 8,
       "access_attempts": [],
-      "new": 1,
-      "updated": 1,
-      "in_feed": 12,
+      "new": 0,
+      "updated": 0,
+      "in_feed": 11,
       "latest": {
         "url": "https://t.me/runforhealth/4330",
         "date": "2026-12-30T15:02:19+00:00",
@@ -924,12 +927,8 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 1,
-      "latest": {
-        "url": "https://t.me/whalesgohigh/5992",
-        "date": "2026-12-26T11:42:01+00:00",
-        "title": "С вами регулярная рубрика «новости отмены»."
-      },
+      "in_feed": 0,
+      "latest": null,
       "error": null
     },
     {
@@ -989,7 +988,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 8,
       "latest": {
         "url": "https://t.me/honestmarketing/7459",
@@ -1011,7 +1010,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/kubikitv/6465",
@@ -1032,13 +1031,13 @@
       "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 3,
+      "new": 2,
       "updated": 0,
-      "in_feed": 116,
+      "in_feed": 118,
       "latest": {
-        "url": "https://t.me/bezsmuzi/22182",
-        "date": "2026-12-30T15:40:11+00:00",
-        "title": "В 2035 году в мире отгрузят 6,5 млн гуманоидных роботов (по прогнозу Goldman Sachs)."
+        "url": "https://t.me/bezsmuzi/22185",
+        "date": "2026-12-30T16:44:01+00:00",
+        "title": "Вчера вышло исследование."
       },
       "error": null
     },
@@ -1055,7 +1054,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 3,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/eventsinkrakow/1658",
@@ -1094,8 +1093,8 @@
       "found": 13,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 2,
+      "new": 0,
+      "updated": 1,
       "in_feed": 19,
       "latest": {
         "url": "https://t.me/russ_orientalist/24631",
@@ -1179,7 +1178,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 2,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/vipsauna/825",
@@ -1201,7 +1200,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/delovsky/2278",
@@ -1245,7 +1244,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/undisrupt/1718",
@@ -1267,7 +1266,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/mnogosdelal/1172",
@@ -1285,16 +1284,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 10,
-      "selected": 10,
+      "found": 11,
+      "selected": 11,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 1,
-      "in_feed": 3,
+      "in_feed": 4,
       "latest": {
-        "url": "https://t.me/rzhivopis1/2280",
-        "date": "2026-12-29T14:21:11+00:00",
-        "title": "П.А. Шкапина. «Миньонмаш»"
+        "url": "https://t.me/rzhivopis1/2281",
+        "date": "2026-12-30T16:28:33+00:00",
+        "title": "Генри Ребёрн. «Новогоднее вращение президента»"
       },
       "error": null
     },
@@ -1328,8 +1327,8 @@
       "found": 11,
       "selected": 11,
       "access_attempts": [],
-      "new": 1,
-      "updated": 2,
+      "new": 0,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/salvelatina/2472",
@@ -1351,7 +1350,7 @@
       "selected": 6,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/enduranscience/3751",
@@ -1417,7 +1416,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1435,7 +1434,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 4,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1471,7 +1470,7 @@
       "selected": 8,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/shagabutdinov_r/1754",
