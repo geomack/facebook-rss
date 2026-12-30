@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-30T03:45:25+00:00",
-  "run_id": "52672369153",
+  "built_at": "2026-12-30T05:45:59+00:00",
+  "run_id": "52688089619",
   "sources": [
     {
       "feed": "facebook",
@@ -28,11 +28,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -42,7 +43,7 @@
         "date": "2026-12-28T19:18:54+00:00",
         "title": "Що читати на дивані після олів'є?"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -70,11 +71,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -84,7 +86,7 @@
         "date": "2026-12-29T11:45:12+00:00",
         "title": "Лувр из-за  рождественских каникул превратился в пересадочную станцию часа пик."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -94,11 +96,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -108,7 +111,7 @@
         "date": "2026-12-29T11:45:12+00:00",
         "title": "Однажды Георгий узрел нечто феерическое."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -118,7 +121,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -143,7 +146,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -168,7 +171,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -193,7 +196,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
+      "login_failures": 3,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -218,7 +221,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -306,7 +309,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -394,7 +397,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -460,7 +463,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -527,7 +530,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
+      "login_failures": 3,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -594,7 +597,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
+      "login_failures": 3,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -619,7 +622,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -691,16 +694,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 17,
+      "found": 14,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 1,
-      "in_feed": 31,
+      "new": 8,
+      "updated": 4,
+      "in_feed": 39,
       "latest": {
-        "url": "https://t.me/murex77/12797",
-        "date": "2026-12-29T04:06:08+00:00",
-        "title": "Специально решил опубликовать сет про оливье сегодня, что бы вы успели забрать себе этот рецепт."
+        "url": "https://t.me/murex77/12811",
+        "date": "2026-12-30T04:09:14+00:00",
+        "title": "Дорогие подписчики, кто что готовит к завтрашнему празднеству?"
       },
       "error": null
     },
@@ -718,7 +721,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 11,
+      "in_feed": 10,
       "latest": {
         "url": "https://t.me/drunken_masta/7904",
         "date": "2026-12-29T12:15:11+00:00",
@@ -740,7 +743,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 4,
+      "in_feed": 1,
       "latest": {
         "url": "https://t.me/KhavrHistory/11297",
         "date": "2026-12-26T10:06:41+00:00",
@@ -762,7 +765,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 16,
+      "in_feed": 15,
       "latest": {
         "url": "https://t.me/kaostap/10188",
         "date": "2026-12-29T20:14:07+00:00",
@@ -784,7 +787,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 10,
+      "in_feed": 9,
       "latest": {
         "url": "https://t.me/disruptors_official/4266",
         "date": "2026-12-29T07:33:26+00:00",
@@ -863,7 +866,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -899,7 +902,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -917,7 +920,7 @@
       "selected": 7,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 12,
       "latest": {
         "url": "https://t.me/runforhealth/4324",
@@ -957,16 +960,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 7,
-      "selected": 7,
+      "found": 8,
+      "selected": 8,
       "access_attempts": [],
-      "new": 0,
-      "updated": 0,
+      "new": 1,
+      "updated": 3,
       "in_feed": 10,
       "latest": {
-        "url": "https://t.me/popscienceru/18945",
-        "date": "2026-12-29T10:49:26+00:00",
-        "title": "Средневековая миниатюра начала XV века: нимфа Дафна, спасаясь от домогательств Аполлона,…"
+        "url": "https://t.me/popscienceru/18946",
+        "date": "2026-12-30T04:10:04+00:00",
+        "title": "Вкус мандаринов "
       },
       "error": null
     },
@@ -983,8 +986,8 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
-      "in_feed": 7,
+      "updated": 4,
+      "in_feed": 6,
       "latest": {
         "url": "https://t.me/leadership_position/1290",
         "date": "2026-12-29T12:02:49+00:00",
@@ -1027,7 +1030,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 5,
       "latest": {
         "url": "https://t.me/kubikitv/6465",
@@ -1112,7 +1115,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 24,
+      "in_feed": 23,
       "latest": {
         "url": "https://t.me/russ_orientalist/24629",
         "date": "2026-12-29T14:33:17+00:00",
@@ -1155,7 +1158,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 6,
       "latest": {
         "url": "https://t.me/postpsychiatry/3070",
@@ -1239,7 +1242,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 5,
       "latest": {
         "url": "https://t.me/latinpopacanski/5345",
@@ -1305,7 +1308,7 @@
       "selected": 10,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/rzhivopis1/2280",
@@ -1349,7 +1352,7 @@
       "selected": 11,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/salvelatina/2471",
@@ -1473,7 +1476,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1491,7 +1494,7 @@
       "selected": 8,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/shagabutdinov_r/1753",
@@ -1531,7 +1534,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 11,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/probasport/413",
