@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-31T17:45:29+00:00",
-  "run_id": "53009735651",
+  "built_at": "2026-12-31T18:04:19+00:00",
+  "run_id": "53012464419",
   "sources": [
     {
       "feed": "facebook",
@@ -190,13 +190,14 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 34,
       "latest": {
@@ -204,7 +205,7 @@
         "date": "2026-12-31T17:45:29+00:00",
         "title": "Фото"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -214,11 +215,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -228,7 +230,7 @@
         "date": "2026-12-30T21:45:46+00:00",
         "title": "Друзья, огромное спасибо всем за поздравления!"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -301,12 +303,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
         "login_required",
-        "articles_visible"
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -316,7 +318,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "Tanya Malkina updated her profile picture."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -389,7 +391,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -455,12 +457,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
         "login_required",
-        "articles_visible"
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -470,7 +472,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "«Новая газета» закрыта именем государства."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -526,7 +528,6 @@
       "found": 5,
       "selected": 1,
       "access_attempts": [
-        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -593,7 +594,6 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
-        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -618,7 +618,6 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
-        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -667,7 +666,7 @@
       "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 9,
       "latest": {
@@ -689,9 +688,9 @@
       "found": 17,
       "selected": 12,
       "access_attempts": [],
-      "new": 2,
+      "new": 0,
       "updated": 0,
-      "in_feed": 41,
+      "in_feed": 40,
       "latest": {
         "url": "https://t.me/murex77/12827",
         "date": "2026-12-31T16:03:12+00:00",
@@ -711,7 +710,7 @@
       "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 12,
       "latest": {
@@ -773,7 +772,7 @@
       "found": 15,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 9,
       "latest": {
@@ -876,7 +875,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 4,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1039,13 +1038,13 @@
       "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 2,
+      "new": 1,
       "updated": 0,
-      "in_feed": 107,
+      "in_feed": 108,
       "latest": {
-        "url": "https://t.me/bezsmuzi/22208",
-        "date": "2026-12-31T16:14:23+00:00",
-        "title": "В моем городе в профильной фирме у сварщиков от 8 до 14 тыс в смену 12 часов."
+        "url": "https://t.me/bezsmuzi/22209",
+        "date": "2026-12-31T17:52:06+00:00",
+        "title": "Вот так и входим в 2027-м :) С Наступающим НГ!"
       },
       "error": null
     },
@@ -1061,8 +1060,8 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 2,
+      "new": 0,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/eventsinkrakow/1659",
@@ -1102,7 +1101,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 18,
       "latest": {
         "url": "https://t.me/russ_orientalist/24638",
@@ -1123,7 +1122,7 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 6,
       "latest": {
@@ -1146,7 +1145,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 1,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/postpsychiatry/3072",
@@ -1186,7 +1185,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/vipsauna/825",
@@ -1229,7 +1228,7 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 5,
       "latest": {
@@ -1251,7 +1250,7 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 4,
       "latest": {
@@ -1296,7 +1295,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 5,
       "latest": {
         "url": "https://t.me/rzhivopis1/2283",
@@ -1401,8 +1400,8 @@
       "found": 16,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 0,
+      "new": 0,
+      "updated": 1,
       "in_feed": 8,
       "latest": {
         "url": "https://t.me/deniskazansky/4613",
@@ -1442,7 +1441,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 4,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1500,7 +1499,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/chumandriy/479",
@@ -1522,7 +1521,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 12,
+      "updated": 0,
       "in_feed": 7,
       "latest": {
         "url": "https://t.me/probasport/417",
