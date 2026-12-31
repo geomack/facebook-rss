@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-31T03:45:09+00:00",
-  "run_id": "52895134317",
+  "built_at": "2026-12-31T05:46:08+00:00",
+  "run_id": "52909764648",
   "sources": [
     {
       "feed": "facebook",
@@ -142,11 +142,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 5,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -156,7 +157,7 @@
         "date": "2026-12-30T19:46:08+00:00",
         "title": "О секретах советской кулинарии."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -166,12 +167,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -181,7 +182,7 @@
         "date": "2026-12-30T11:45:16+00:00",
         "title": "Я фанат аніме, — Буданов"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -191,7 +192,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
+      "login_failures": 3,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -304,7 +305,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
+      "login_failures": 3,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -392,12 +393,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 7,
+      "selected": 2,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -407,7 +408,7 @@
         "date": "2026-12-27T09:07:25+00:00",
         "title": "Я прошел Камино-де-Cантьяго четвертый раз."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -458,12 +459,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -473,7 +474,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "«Новая газета» закрыта именем государства."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -525,7 +526,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
+      "login_failures": 3,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -592,7 +593,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
+      "login_failures": 3,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -617,12 +618,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 3,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -632,7 +633,7 @@
         "date": "2026-12-27T09:25:29+00:00",
         "title": "Крошка, у нас с тобой все как в песне: между нами города, взлетные огни аэродромов, синие метели и…"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -672,7 +673,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 8,
+      "in_feed": 7,
       "latest": {
         "url": "https://t.me/prykhodkopolska/659",
         "date": "2026-12-30T15:48:32+00:00",
@@ -689,16 +690,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 14,
+      "found": 15,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 3,
-      "in_feed": 34,
+      "new": 12,
+      "updated": 0,
+      "in_feed": 40,
       "latest": {
-        "url": "https://t.me/murex77/12812",
-        "date": "2026-12-30T06:44:01+00:00",
-        "title": "Вот вам почти тринадцать минут японского приджазованного хип-хопа, стабильный ритм которого поможет…"
+        "url": "https://t.me/murex77/12824",
+        "date": "2026-12-31T04:13:10+00:00",
+        "title": "Ну что, все уже ёлочку нарядили?"
       },
       "error": null
     },
@@ -756,7 +757,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 14,
+      "in_feed": 13,
       "latest": {
         "url": "https://t.me/kaostap/10192",
         "date": "2026-12-30T23:12:05+00:00",
@@ -857,7 +858,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 2,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -893,7 +894,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 1,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -947,16 +948,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 8,
-      "selected": 8,
+      "found": 9,
+      "selected": 9,
       "access_attempts": [],
-      "new": 0,
-      "updated": 0,
-      "in_feed": 9,
+      "new": 2,
+      "updated": 4,
+      "in_feed": 11,
       "latest": {
-        "url": "https://t.me/popscienceru/18947",
-        "date": "2026-12-30T05:46:08+00:00",
-        "title": "Озеро Кызорен или Кызоренский провал — карстовое озеро, расположенное в границах района Каратай, в…"
+        "url": "https://t.me/popscienceru/18951",
+        "date": "2026-12-31T05:22:26+00:00",
+        "title": "Удивительный и прекрасный заснеженный Акрополь и античный театр Одеон Герода Аттика, Афины, Греция."
       },
       "error": null
     },
@@ -973,7 +974,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 4,
       "in_feed": 6,
       "latest": {
         "url": "https://t.me/leadership_position/1291",
@@ -1017,8 +1018,8 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
-      "in_feed": 4,
+      "updated": 1,
+      "in_feed": 2,
       "latest": {
         "url": "https://t.me/kubikitv/6465",
         "date": "2026-12-29T09:04:54+00:00",
@@ -1040,7 +1041,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 116,
+      "in_feed": 114,
       "latest": {
         "url": "https://t.me/bezsmuzi/22188",
         "date": "2026-12-30T19:53:13+00:00",
@@ -1062,7 +1063,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 2,
+      "in_feed": 1,
       "latest": {
         "url": "https://t.me/eventsinkrakow/1658",
         "date": "2026-12-27T20:31:14+00:00",
@@ -1100,13 +1101,13 @@
       "found": 13,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 19,
+      "in_feed": 18,
       "latest": {
-        "url": "https://t.me/russ_orientalist/24633",
-        "date": "2026-12-30T20:27:46+00:00",
-        "title": "Недоедим, но вывезем. "
+        "url": "https://t.me/russ_orientalist/24634",
+        "date": "2026-12-31T04:29:01+00:00",
+        "title": "Основатель Microsoft Билл Гейтс озвучил сроки вступления мира в масштабный социально-экономический…"
       },
       "error": null
     },
@@ -1145,7 +1146,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/postpsychiatry/3071",
@@ -1229,7 +1230,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/latinpopacanski/5346",
@@ -1295,7 +1296,7 @@
       "selected": 11,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/rzhivopis1/2281",
@@ -1335,7 +1336,7 @@
       "selected": 11,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/salvelatina/2472",
@@ -1423,7 +1424,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1459,7 +1460,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 3,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1477,7 +1478,7 @@
       "selected": 8,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/shagabutdinov_r/1754",
@@ -1521,7 +1522,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 9,
+      "updated": 10,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/probasport/413",
