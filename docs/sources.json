@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-31T18:04:19+00:00",
-  "run_id": "53012464419",
+  "built_at": "2026-12-31T19:47:37+00:00",
+  "run_id": "53026578396",
   "sources": [
     {
       "feed": "facebook",
@@ -190,22 +190,21 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 34,
+      "in_feed": 35,
       "latest": {
-        "url": "https://www.facebook.com/duhovnosti/posts/pfbid02gcoZqQ9GRnFf6fJ54s2AN1JaU6giPG4sB9T8N86PGkzX4QY7Qh9d61NrEspvPMMJl",
-        "date": "2026-12-31T17:45:29+00:00",
+        "url": "https://www.facebook.com/duhovnosti/posts/pfbid032SEsrUjDX7NwwWpDLgBCdxYJdrEzFrMbzLE2suPaYtHn6cVnTNr8ubLw11QmyeeXl",
+        "date": "2026-12-31T19:47:37+00:00",
         "title": "Фото"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -215,12 +214,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -230,7 +228,7 @@
         "date": "2026-12-30T21:45:46+00:00",
         "title": "Друзья, огромное спасибо всем за поздравления!"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -303,12 +301,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 3,
+      "selected": 1,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -318,7 +315,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "Tanya Malkina updated her profile picture."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -353,7 +350,6 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
-        "login_required",
         "no_articles"
       ],
       "new": 0,
@@ -391,12 +387,11 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 7,
+      "selected": 2,
       "access_attempts": [
-        "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -406,7 +401,7 @@
         "date": "2026-12-27T09:07:25+00:00",
         "title": "Я прошел Камино-де-Cантьяго четвертый раз."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -457,12 +452,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -472,7 +467,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "«Новая газета» закрыта именем государства."
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -524,11 +519,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 5,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -538,7 +534,7 @@
         "date": "2026-12-27T09:25:29+00:00",
         "title": "АЛЬБОМ 2026 ГОДА?"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -594,6 +590,7 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -618,6 +615,7 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -690,7 +688,7 @@
       "access_attempts": [],
       "new": 0,
       "updated": 0,
-      "in_feed": 40,
+      "in_feed": 37,
       "latest": {
         "url": "https://t.me/murex77/12827",
         "date": "2026-12-31T16:03:12+00:00",
@@ -751,7 +749,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 12,
       "latest": {
         "url": "https://t.me/kaostap/10195",
@@ -813,7 +811,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/new_yorko_times/429",
@@ -893,7 +891,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1017,7 +1015,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/kubikitv/6465",
@@ -1035,16 +1033,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 18,
+      "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 2,
       "updated": 0,
-      "in_feed": 108,
+      "in_feed": 110,
       "latest": {
-        "url": "https://t.me/bezsmuzi/22209",
-        "date": "2026-12-31T17:52:06+00:00",
-        "title": "Вот так и входим в 2027-м :) С Наступающим НГ!"
+        "url": "https://t.me/bezsmuzi/22211",
+        "date": "2026-12-31T19:40:43+00:00",
+        "title": "Настроение под конец года :) С Наступающим, друзья!"
       },
       "error": null
     },
@@ -1061,7 +1059,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 3,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/eventsinkrakow/1659",
@@ -1145,7 +1143,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/postpsychiatry/3072",
@@ -1185,7 +1183,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/vipsauna/825",
@@ -1229,7 +1227,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 5,
       "latest": {
         "url": "https://t.me/latinpopacanski/5348",
@@ -1378,13 +1376,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 1,
+      "in_feed": 2,
       "latest": {
-        "url": "https://t.me/bez_seo/1428",
-        "date": "2026-12-28T07:05:07+00:00",
-        "title": "Подарочные 27 промо-кодов закончились слишком быстро 😭"
+        "url": "https://t.me/bez_seo/1429",
+        "date": "2026-12-31T18:42:45+00:00",
+        "title": "Родня, поздравляю вас с Новым Годом!"
       },
       "error": null
     },
@@ -1521,7 +1519,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 12,
       "in_feed": 7,
       "latest": {
         "url": "https://t.me/probasport/417",
