@@ -56,7 +56,7 @@
       "name": "Ella Romm",
       "url": "https://www.facebook.com/ella.romm",
       "enabled": true,
-      "login_failures": 3
+      "login_failures": 0
     },
     {
       "name": "Алексей Калинчев",
@@ -149,7 +149,7 @@
       "name": "Александр Баунов",
       "url": "https://www.facebook.com/alexander.baunov",
       "enabled": true,
-      "login_failures": 3
+      "login_failures": 0
     },
     {
       "name": "Алексей Навальный",
