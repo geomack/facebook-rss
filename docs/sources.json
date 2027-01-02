@@ -1,6 +1,6 @@
 {
-  "built_at": "2027-01-02T05:44:54+00:00",
-  "run_id": "53255089467",
+  "built_at": "2027-01-02T06:46:58+00:00",
+  "run_id": "53261290079",
   "sources": [
     {
       "feed": "facebook",
@@ -100,7 +100,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 9,
       "latest": {
@@ -196,7 +196,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 40,
       "latest": {
@@ -218,6 +218,7 @@
       "found": 4,
       "selected": 1,
       "access_attempts": [
+        "login_required",
         "articles_visible"
       ],
       "new": 0,
@@ -301,12 +302,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
         "login_required",
-        "articles_visible"
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -316,7 +317,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "Tanya Malkina updated her profile picture."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -389,12 +390,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 7,
-      "selected": 2,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
         "login_required",
-        "articles_visible"
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -404,7 +405,7 @@
         "date": "2026-12-27T09:07:25+00:00",
         "title": "Я прошел Камино-де-Cантьяго четвертый раз."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -455,12 +456,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
         "login_required",
-        "articles_visible"
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -470,7 +471,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "«Новая газета» закрыта именем государства."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -484,6 +485,7 @@
       "found": 0,
       "selected": 0,
       "access_attempts": [
+        "login_required",
         "no_articles"
       ],
       "new": 0,
@@ -521,11 +523,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
-        "articles_visible"
+        "login_required",
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -535,7 +538,7 @@
         "date": "2026-12-27T09:25:29+00:00",
         "title": "АЛЬБОМ 2026 ГОДА?"
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -587,7 +590,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -612,7 +615,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -666,7 +669,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 9,
       "latest": {
         "url": "https://t.me/prykhodkopolska/662",
@@ -687,7 +690,7 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 8,
+      "new": 0,
       "updated": 0,
       "in_feed": 51,
       "latest": {
@@ -852,7 +855,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/anxious_productivity/769",
@@ -874,7 +877,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -892,7 +895,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -906,16 +909,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 10,
-      "selected": 10,
+      "found": 11,
+      "selected": 11,
       "access_attempts": [],
-      "new": 0,
-      "updated": 0,
-      "in_feed": 10,
+      "new": 1,
+      "updated": 2,
+      "in_feed": 11,
       "latest": {
-        "url": "https://t.me/runforhealth/4333",
-        "date": "2026-12-31T12:03:31+00:00",
-        "title": "Итоги 2026-го с каналом «Бегать просто» 🎄"
+        "url": "https://t.me/runforhealth/4334",
+        "date": "2027-01-02T06:35:06+00:00",
+        "title": "570 человек пробежали 1 января традиционный забег по Садовому кольцу в Москве при поддержке Уралхим…"
       },
       "error": null
     },
@@ -949,13 +952,13 @@
       "found": 11,
       "selected": 10,
       "access_attempts": [],
-      "new": 0,
-      "updated": 5,
-      "in_feed": 8,
+      "new": 1,
+      "updated": 0,
+      "in_feed": 9,
       "latest": {
-        "url": "https://t.me/popscienceru/18955",
-        "date": "2027-01-01T10:39:07+00:00",
-        "title": "«Новогодняя бутылка», подарок на Новый год жрецу по имени Аменхотеп, Египет, Поздний период,…"
+        "url": "https://t.me/popscienceru/18958",
+        "date": "2027-01-02T06:36:49+00:00",
+        "title": "Артефакт дня: «Ан = Анум» — древний HR-справочник богов, где даже у привратника есть имя"
       },
       "error": null
     },
@@ -972,7 +975,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 4,
+      "updated": 0,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/leadership_position/1293",
@@ -1037,13 +1040,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 113,
+      "in_feed": 110,
       "latest": {
-        "url": "https://t.me/bezsmuzi/22236",
-        "date": "2027-01-01T20:50:25+00:00",
-        "title": "Оставлю цитатой, говорят что это и есть будущее ИИ - локальные модели:"
+        "url": "https://t.me/bezsmuzi/22237",
+        "date": "2027-01-02T06:03:01+00:00",
+        "title": "Уважаемые коллеги, прошлый год был продуктивным :) Мда."
       },
       "error": null
     },
@@ -1100,7 +1103,7 @@
       "selected": 9,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 23,
       "latest": {
         "url": "https://t.me/russ_orientalist/24656",
@@ -1121,13 +1124,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 3,
+      "in_feed": 4,
       "latest": {
-        "url": "https://t.me/v_pastukhov/2104",
-        "date": "2027-01-01T23:04:00+00:00",
-        "title": "ГОД ПОЛИТИЧЕСКОЙ МЯСОРУБКИ"
+        "url": "https://t.me/v_pastukhov/2105",
+        "date": "2027-01-02T06:29:11+00:00",
+        "title": "Когда я вечером написал полушутливый пост про «год политической мясорубки», я не имел в виду, что…"
       },
       "error": null
     },
@@ -1144,7 +1147,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/postpsychiatry/3079",
@@ -1206,7 +1209,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/delovsky/2278",
@@ -1272,7 +1275,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/mnogosdelal/1174",
@@ -1334,7 +1337,7 @@
       "selected": 11,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/salvelatina/2473",
@@ -1476,7 +1479,7 @@
       "selected": 8,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/shagabutdinov_r/1754",
