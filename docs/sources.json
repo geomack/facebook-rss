@@ -1,6 +1,6 @@
 {
-  "built_at": "2027-01-02T09:45:38+00:00",
-  "run_id": "53279357131",
+  "built_at": "2027-01-02T11:45:27+00:00",
+  "run_id": "53291874980",
   "sources": [
     {
       "feed": "facebook",
@@ -95,18 +95,18 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 3,
+      "found": 4,
       "selected": 1,
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 9,
+      "in_feed": 10,
       "latest": {
-        "url": "https://www.facebook.com/reel/3832961213570997",
-        "date": "2027-01-02T05:44:54+00:00",
-        "title": "Этот фрагмент из новогоднего хита \"Один дома 2\" лучше всего подходит к ситуации, когда нефтяные…"
+        "url": "https://www.facebook.com/george.zotov.5/posts/pfbid036gwrUmxJPDbvmbeKrQqGZkF87fD5Q58rQsfVgLAoqatetuxoiAxx1eY5tvgmrqRQl",
+        "date": "2027-01-02T11:45:27+00:00",
+        "title": "Однажды Георгий отмечал Новый Год в Колумбии."
       },
       "error": null
     },
@@ -124,7 +124,7 @@
       "access_attempts": [
         "articles_visible"
       ],
-      "new": 1,
+      "new": 0,
       "updated": 0,
       "in_feed": 50,
       "latest": {
@@ -166,7 +166,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -191,7 +191,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -216,12 +216,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 2,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -231,7 +231,7 @@
         "date": "2027-01-02T01:45:23+00:00",
         "title": "Новый год, 19 лет вместе, 75 роз и немного дождя!"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -304,12 +304,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 3,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
         "login_required",
-        "articles_visible"
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -319,7 +319,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "Tanya Malkina updated her profile picture."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -392,7 +392,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 3,
+      "login_failures": 4,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -458,12 +458,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 0,
-      "found": 4,
-      "selected": 1,
+      "login_failures": 1,
+      "found": 0,
+      "selected": 0,
       "access_attempts": [
         "login_required",
-        "articles_visible"
+        "login_required"
       ],
       "new": 0,
       "updated": 0,
@@ -473,7 +473,7 @@
         "date": "2026-12-27T09:00:46+00:00",
         "title": "«Новая газета» закрыта именем государства."
       },
-      "error": null
+      "error": "FACEBOOK_LOGIN_REQUIRED"
     },
     {
       "feed": "facebook",
@@ -525,12 +525,12 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 3,
-      "found": 0,
-      "selected": 0,
+      "login_failures": 0,
+      "found": 4,
+      "selected": 1,
       "access_attempts": [
         "login_required",
-        "login_required"
+        "articles_visible"
       ],
       "new": 0,
       "updated": 0,
@@ -540,7 +540,7 @@
         "date": "2026-12-27T09:25:29+00:00",
         "title": "АЛЬБОМ 2026 ГОДА?"
       },
-      "error": "FACEBOOK_LOGIN_REQUIRED"
+      "error": null
     },
     {
       "feed": "facebook",
@@ -592,7 +592,7 @@
       "enabled": true,
       "checked": true,
       "auto_disabled": false,
-      "login_failures": 1,
+      "login_failures": 2,
       "found": 0,
       "selected": 0,
       "access_attempts": [
@@ -670,7 +670,7 @@
       "found": 18,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
+      "new": 0,
       "updated": 1,
       "in_feed": 9,
       "latest": {
@@ -693,8 +693,8 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 4,
-      "in_feed": 51,
+      "updated": 0,
+      "in_feed": 47,
       "latest": {
         "url": "https://t.me/murex77/12851",
         "date": "2027-01-02T04:09:09+00:00",
@@ -715,7 +715,7 @@
       "selected": 8,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 11,
       "latest": {
         "url": "https://t.me/drunken_masta/7915",
@@ -754,13 +754,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
       "in_feed": 13,
       "latest": {
-        "url": "https://t.me/kaostap/10199",
-        "date": "2027-01-01T10:29:47+00:00",
-        "title": "Итоги новогодней ночи в Праге:"
+        "url": "https://t.me/kaostap/10200",
+        "date": "2027-01-02T10:42:56+00:00",
+        "title": "Очень интересный разбор нынешних ударов по Ирану."
       },
       "error": null
     },
@@ -776,13 +776,13 @@
       "found": 17,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 2,
-      "in_feed": 9,
+      "in_feed": 10,
       "latest": {
-        "url": "https://t.me/disruptors_official/4274",
-        "date": "2027-01-01T12:48:05+00:00",
-        "title": "Если вы проснулись и обнаружили, что из контента в Телеге только итоги года, уже прошлогодние…"
+        "url": "https://t.me/disruptors_official/4275",
+        "date": "2027-01-02T10:46:29+00:00",
+        "title": "Лучший подарочек мы дарим себе сами, и компании придумали, как на этом заработать"
       },
       "error": null
     },
@@ -799,7 +799,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 2,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -817,7 +817,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/new_yorko_times/430",
@@ -857,7 +857,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/anxious_productivity/769",
@@ -879,7 +879,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -897,7 +897,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 3,
+      "updated": 1,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -954,7 +954,7 @@
       "found": 11,
       "selected": 10,
       "access_attempts": [],
-      "new": 2,
+      "new": 0,
       "updated": 2,
       "in_feed": 11,
       "latest": {
@@ -977,7 +977,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/leadership_position/1293",
@@ -999,7 +999,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 2,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/honestmarketing/7459",
@@ -1042,13 +1042,13 @@
       "found": 19,
       "selected": 12,
       "access_attempts": [],
-      "new": 3,
+      "new": 2,
       "updated": 0,
-      "in_feed": 109,
+      "in_feed": 110,
       "latest": {
-        "url": "https://t.me/bezsmuzi/22243",
-        "date": "2027-01-02T09:10:28+00:00",
-        "title": "В демо показали, как реальные объекты можно копировать и вставлять буквально через Ctrl+C и Ctrl+V."
+        "url": "https://t.me/bezsmuzi/22245",
+        "date": "2027-01-02T11:31:01+00:00",
+        "title": "Фото"
       },
       "error": null
     },
@@ -1065,7 +1065,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 1,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/eventsinkrakow/1659",
@@ -1105,7 +1105,7 @@
       "selected": 9,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "in_feed": 20,
       "latest": {
         "url": "https://t.me/russ_orientalist/24656",
@@ -1126,13 +1126,13 @@
       "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "in_feed": 4,
+      "in_feed": 5,
       "latest": {
-        "url": "https://t.me/v_pastukhov/2105",
-        "date": "2027-01-02T06:29:11+00:00",
-        "title": "Когда я вечером написал полушутливый пост про «год политической мясорубки», я не имел в виду, что…"
+        "url": "https://t.me/v_pastukhov/2106",
+        "date": "2027-01-02T10:39:20+00:00",
+        "title": "Ну, в общем, соскучиться не успели."
       },
       "error": null
     },
@@ -1148,8 +1148,8 @@
       "found": 14,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 0,
+      "new": 0,
+      "updated": 1,
       "in_feed": 5,
       "latest": {
         "url": "https://t.me/postpsychiatry/3080",
@@ -1189,7 +1189,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/vipsauna/825",
@@ -1207,16 +1207,16 @@
       "checked": true,
       "auto_disabled": false,
       "login_failures": 0,
-      "found": 19,
+      "found": 20,
       "selected": 12,
       "access_attempts": [],
-      "new": 0,
-      "updated": 2,
-      "in_feed": 1,
+      "new": 1,
+      "updated": 0,
+      "in_feed": 2,
       "latest": {
-        "url": "https://t.me/delovsky/2278",
-        "date": "2026-12-30T13:30:34+00:00",
-        "title": "Невероятно, но факт. Декабрь 2019 года. Зеленский и Путин поздравляют друг друга с Новым годом."
+        "url": "https://t.me/delovsky/2279",
+        "date": "2027-01-02T10:27:01+00:00",
+        "title": "Вылезаем из новогодней спячки и сразу в чкп."
       },
       "error": null
     },
@@ -1233,7 +1233,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 2,
       "in_feed": 3,
       "latest": {
         "url": "https://t.me/latinpopacanski/5348",
@@ -1255,7 +1255,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/undisrupt/1719",
@@ -1277,7 +1277,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 4,
+      "updated": 2,
       "in_feed": 4,
       "latest": {
         "url": "https://t.me/mnogosdelal/1174",
@@ -1298,8 +1298,8 @@
       "found": 13,
       "selected": 12,
       "access_attempts": [],
-      "new": 1,
-      "updated": 1,
+      "new": 0,
+      "updated": 6,
       "in_feed": 5,
       "latest": {
         "url": "https://t.me/rzhivopis1/2284",
@@ -1321,7 +1321,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1339,7 +1339,7 @@
       "selected": 11,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/salvelatina/2473",
@@ -1405,7 +1405,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 1,
       "in_feed": 6,
       "latest": {
         "url": "https://t.me/deniskazansky/4613",
@@ -1427,7 +1427,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1463,7 +1463,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 2,
+      "updated": 1,
       "in_feed": 0,
       "latest": null,
       "error": null
@@ -1481,7 +1481,7 @@
       "selected": 8,
       "access_attempts": [],
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "in_feed": 2,
       "latest": {
         "url": "https://t.me/shagabutdinov_r/1754",
@@ -1503,7 +1503,7 @@
       "selected": 12,
       "access_attempts": [],
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "in_feed": 1,
       "latest": {
         "url": "https://t.me/chumandriy/479",
